@@ -1,15 +1,16 @@
 <!doctype html>
 <html class="no-js" lang="en" data-content_root="./">
-  <head><meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="genindex.html" /><link rel="search" title="Search" href="search.html" /><link rel="next" title="Internationalization" href="i18n.html" /><link rel="prev" title="Kajiki Text Templates" href="text-templates.html" />
+<link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html"><link rel="next" title="Internationalization" href="i18n.html"><link rel="prev" title="Kajiki Text Templates" href="text-templates.html">
+        <link rel="prefetch" href="_static/marlin.png" as="image">
 
-    <link rel="shortcut icon" href="_static/favicon.ico"/><!-- Generated with Sphinx 8.2.3 and Furo 2024.08.06 -->
+    <link rel="shortcut icon" href="_static/favicon.ico"><!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
         <title>Migrating from Genshi - Kajiki 1.0.2 documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=354aac6f" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=302659d7" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
     
     
 
@@ -144,14 +145,10 @@
   </symbol>
 </svg>
 
-<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation">
-<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc">
-<label class="overlay sidebar-overlay" for="__navigation">
-  <div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-  <div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 
 <a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
 
@@ -161,8 +158,7 @@
   <header class="mobile-header">
     <div class="header-left">
       <label class="nav-overlay-icon" for="__navigation">
-        <div class="visually-hidden">Toggle site navigation sidebar</div>
-        <i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
       </label>
     </div>
     <div class="header-center">
@@ -170,8 +166,7 @@
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
-        <button class="theme-toggle">
-          <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
           <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
           <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
           <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -179,8 +174,7 @@
         </button>
       </div>
       <label class="toc-overlay-icon toc-header-icon" for="__toc">
-        <div class="visually-hidden">Toggle table of contents sidebar</div>
-        <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
       </label>
     </div>
   </header>
@@ -188,7 +182,6 @@
     <div class="sidebar-container">
       
       <div class="sidebar-sticky"><a class="sidebar-brand" href="index.html">
-  
   <div class="sidebar-logo-container">
     <img class="sidebar-logo" src="_static/marlin.png" alt="Logo"/>
   </div>
@@ -235,13 +228,12 @@
     <span class="visually-hidden">View this page</span>
   </a>
 </div><div class="edit-this-page">
-  <a class="muted-link" href="https://github.com/jackrosenthal/kajiki/edit/master/docs/migrating_from_genshi.rst" title="Edit this page">
+  <a class="muted-link" href="https://github.com/jackrosenthal/kajiki/edit/master/docs/migrating_from_genshi.rst" rel="edit" title="Edit this page">
     <svg><use href="#svg-pencil"></use></svg>
     <span class="visually-hidden">Edit this page</span>
   </a>
 </div><div class="theme-toggle-container theme-toggle-content">
-            <button class="theme-toggle">
-              <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
               <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
               <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
               <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -249,8 +241,7 @@
             </button>
           </div>
           <label class="toc-overlay-icon toc-content-icon" for="__toc">
-            <div class="visually-hidden">Toggle table of contents sidebar</div>
-            <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
           </label>
         </div>
         <article role="main" id="furo-main-content">
@@ -323,47 +314,47 @@ output), though Kajiki prefers to call this <code class="docutils literal notran
 and one of which is <code class="docutils literal notranslate"><span class="pre">index.html</span></code>.  (TurboGears developers may recognize these
 files as slightly modified versions of the default templates deposited in a TG
 quickstarted project.)  The contents of <code class="docutils literal notranslate"><span class="pre">master.html</span></code> are:</p>
-<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="cp">&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot;</span>
-<span class="linenos"> 2</span><span class="cp">                      &quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;</span>
-<span class="linenos"> 3</span><span class="p">&lt;</span><span class="nt">html</span> <span class="na">xmlns</span><span class="o">=</span><span class="s">&quot;http://www.w3.org/1999/xhtml&quot;</span>
-<span class="linenos"> 4</span>      <span class="na">xmlns:py</span><span class="o">=</span><span class="s">&quot;http://genshi.edgewall.org/&quot;</span>
-<span class="linenos"> 5</span>      <span class="na">xmlns:xi</span><span class="o">=</span><span class="s">&quot;http://www.w3.org/2001/XInclude&quot;</span>
-<span class="linenos"> 6</span>      <span class="na">py:strip</span><span class="o">=</span><span class="s">&quot;&quot;</span><span class="p">&gt;</span>
-<span class="linenos"> 7</span>    <span class="p">&lt;</span><span class="nt">xi:include</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;header.html&quot;</span> <span class="p">/&gt;</span>
-<span class="linenos"> 8</span>    <span class="p">&lt;</span><span class="nt">xi:include</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;sidebars.html&quot;</span> <span class="p">/&gt;</span>
-<span class="linenos"> 9</span>    <span class="p">&lt;</span><span class="nt">xi:include</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;footer.html&quot;</span> <span class="p">/&gt;</span>
-<span class="linenos">10</span><span class="p">&lt;</span><span class="nt">head</span> <span class="na">py:match</span><span class="o">=</span><span class="s">&quot;head&quot;</span> <span class="na">py:attrs</span><span class="o">=</span><span class="s">&quot;select(&#39;@*&#39;)&quot;</span><span class="p">&gt;</span>
-<span class="linenos">11</span>    <span class="p">&lt;</span><span class="nt">meta</span> <span class="na">content</span><span class="o">=</span><span class="s">&quot;text/html; charset=UTF-8&quot;</span> <span class="na">http-equiv</span><span class="o">=</span><span class="s">&quot;content-type&quot;</span> <span class="na">py:replace</span><span class="o">=</span><span class="s">&quot;&#39;&#39;&quot;</span><span class="p">/&gt;</span>
-<span class="linenos">12</span>    <span class="p">&lt;</span><span class="nt">title</span> <span class="na">py:replace</span><span class="o">=</span><span class="s">&quot;&#39;&#39;&quot;</span><span class="p">&gt;</span>Your title goes here<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
-<span class="linenos">13</span>    <span class="p">&lt;</span><span class="nt">meta</span> <span class="na">py:replace</span><span class="o">=</span><span class="s">&quot;select(&#39;*&#39;)&quot;</span><span class="p">/&gt;</span>
-<span class="linenos">14</span>    <span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">&quot;stylesheet&quot;</span> <span class="na">type</span><span class="o">=</span><span class="s">&quot;text/css&quot;</span> <span class="na">media</span><span class="o">=</span><span class="s">&quot;screen&quot;</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;${tg.url(&#39;/css/style.css&#39;)}&quot;</span> <span class="p">/&gt;</span>
-<span class="linenos">15</span>    <span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">&quot;stylesheet&quot;</span> <span class="na">type</span><span class="o">=</span><span class="s">&quot;text/css&quot;</span> <span class="na">media</span><span class="o">=</span><span class="s">&quot;screen&quot;</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;${tg.url(&#39;/css/admin.css&#39;)}&quot;</span> <span class="p">/&gt;</span>
+<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="cp">&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"</span>
+<span class="linenos"> 2</span><span class="cp">                      "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;</span>
+<span class="linenos"> 3</span><span class="p">&lt;</span><span class="nt">html</span> <span class="na">xmlns</span><span class="o">=</span><span class="s">"http://www.w3.org/1999/xhtml"</span>
+<span class="linenos"> 4</span>      <span class="na">xmlns:py</span><span class="o">=</span><span class="s">"http://genshi.edgewall.org/"</span>
+<span class="linenos"> 5</span>      <span class="na">xmlns:xi</span><span class="o">=</span><span class="s">"http://www.w3.org/2001/XInclude"</span>
+<span class="linenos"> 6</span>      <span class="na">py:strip</span><span class="o">=</span><span class="s">""</span><span class="p">&gt;</span>
+<span class="linenos"> 7</span>    <span class="p">&lt;</span><span class="nt">xi:include</span> <span class="na">href</span><span class="o">=</span><span class="s">"header.html"</span> <span class="p">/&gt;</span>
+<span class="linenos"> 8</span>    <span class="p">&lt;</span><span class="nt">xi:include</span> <span class="na">href</span><span class="o">=</span><span class="s">"sidebars.html"</span> <span class="p">/&gt;</span>
+<span class="linenos"> 9</span>    <span class="p">&lt;</span><span class="nt">xi:include</span> <span class="na">href</span><span class="o">=</span><span class="s">"footer.html"</span> <span class="p">/&gt;</span>
+<span class="linenos">10</span><span class="p">&lt;</span><span class="nt">head</span> <span class="na">py:match</span><span class="o">=</span><span class="s">"head"</span> <span class="na">py:attrs</span><span class="o">=</span><span class="s">"select('@*')"</span><span class="p">&gt;</span>
+<span class="linenos">11</span>    <span class="p">&lt;</span><span class="nt">meta</span> <span class="na">content</span><span class="o">=</span><span class="s">"text/html; charset=UTF-8"</span> <span class="na">http-equiv</span><span class="o">=</span><span class="s">"content-type"</span> <span class="na">py:replace</span><span class="o">=</span><span class="s">"''"</span><span class="p">/&gt;</span>
+<span class="linenos">12</span>    <span class="p">&lt;</span><span class="nt">title</span> <span class="na">py:replace</span><span class="o">=</span><span class="s">"''"</span><span class="p">&gt;</span>Your title goes here<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<span class="linenos">13</span>    <span class="p">&lt;</span><span class="nt">meta</span> <span class="na">py:replace</span><span class="o">=</span><span class="s">"select('*')"</span><span class="p">/&gt;</span>
+<span class="linenos">14</span>    <span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">"stylesheet"</span> <span class="na">type</span><span class="o">=</span><span class="s">"text/css"</span> <span class="na">media</span><span class="o">=</span><span class="s">"screen"</span> <span class="na">href</span><span class="o">=</span><span class="s">"${tg.url('/css/style.css')}"</span> <span class="p">/&gt;</span>
+<span class="linenos">15</span>    <span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">"stylesheet"</span> <span class="na">type</span><span class="o">=</span><span class="s">"text/css"</span> <span class="na">media</span><span class="o">=</span><span class="s">"screen"</span> <span class="na">href</span><span class="o">=</span><span class="s">"${tg.url('/css/admin.css')}"</span> <span class="p">/&gt;</span>
 <span class="linenos">16</span><span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
 <span class="linenos">17</span>
-<span class="linenos">18</span><span class="p">&lt;</span><span class="nt">body</span> <span class="na">py:match</span><span class="o">=</span><span class="s">&quot;body&quot;</span> <span class="na">py:attrs</span><span class="o">=</span><span class="s">&quot;select(&#39;@*&#39;)&quot;</span><span class="p">&gt;</span>
+<span class="linenos">18</span><span class="p">&lt;</span><span class="nt">body</span> <span class="na">py:match</span><span class="o">=</span><span class="s">"body"</span> <span class="na">py:attrs</span><span class="o">=</span><span class="s">"select('@*')"</span><span class="p">&gt;</span>
 <span class="linenos">19</span>  ${header()}
-<span class="linenos">20</span>  <span class="p">&lt;</span><span class="nt">ul</span> <span class="na">id</span><span class="o">=</span><span class="s">&quot;mainmenu&quot;</span><span class="p">&gt;</span>
-<span class="linenos">21</span>    <span class="p">&lt;</span><span class="nt">li</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;first&quot;</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;${tg.url(&#39;/&#39;)}&quot;</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;${(&#39;&#39;, &#39;active&#39;)[defined(&#39;page&#39;) and page==&#39;index&#39;]}&quot;</span><span class="p">&gt;</span>Welcome<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
-<span class="linenos">22</span>        <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;${tg.url(&#39;/about&#39;)}&quot;</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;${(&#39;&#39;, &#39;active&#39;)[defined(&#39;page&#39;) and page==&#39;about&#39;]}&quot;</span><span class="p">&gt;</span>About<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
-<span class="linenos">23</span>        <span class="p">&lt;</span><span class="nt">li</span> <span class="na">py:if</span><span class="o">=</span><span class="s">&quot;tg.auth_stack_enabled&quot;</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;${tg.url(&#39;/auth&#39;)}&quot;</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;${(&#39;&#39;, &#39;active&#39;)[defined(&#39;page&#39;) and page==&#39;auth&#39;]}&quot;</span><span class="p">&gt;</span>Authentication<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
-<span class="linenos">24</span>        <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;${tg.url(&#39;/environ&#39;)}&quot;</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;${(&#39;&#39;, &#39;active&#39;)[defined(&#39;page&#39;) and page==&#39;environ&#39;]}&quot;</span><span class="p">&gt;</span>WSGI Environment<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
-<span class="linenos">25</span>        <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;http://groups.google.com/group/turbogears&quot;</span><span class="p">&gt;</span>Contact<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
-<span class="linenos">26</span>    <span class="p">&lt;</span><span class="nt">span</span> <span class="na">py:if</span><span class="o">=</span><span class="s">&quot;tg.auth_stack_enabled&quot;</span> <span class="na">py:strip</span><span class="o">=</span><span class="s">&quot;True&quot;</span><span class="p">&gt;</span>
-<span class="linenos">27</span>        <span class="p">&lt;</span><span class="nt">li</span> <span class="na">py:if</span><span class="o">=</span><span class="s">&quot;not request.identity&quot;</span> <span class="na">id</span><span class="o">=</span><span class="s">&quot;login&quot;</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;loginlogout&quot;</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;${tg.url(&#39;/login&#39;)}&quot;</span><span class="p">&gt;</span>Login<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
-<span class="linenos">28</span>        <span class="p">&lt;</span><span class="nt">li</span> <span class="na">py:if</span><span class="o">=</span><span class="s">&quot;request.identity&quot;</span> <span class="na">id</span><span class="o">=</span><span class="s">&quot;login&quot;</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;loginlogout&quot;</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;${tg.url(&#39;/logout_handler&#39;)}&quot;</span><span class="p">&gt;</span>Logout<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
-<span class="linenos">29</span>        <span class="p">&lt;</span><span class="nt">li</span> <span class="na">py:if</span><span class="o">=</span><span class="s">&quot;request.identity&quot;</span> <span class="na">id</span><span class="o">=</span><span class="s">&quot;admin&quot;</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;loginlogout&quot;</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;${tg.url(&#39;/admin&#39;)}&quot;</span><span class="p">&gt;</span>Admin<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+<span class="linenos">20</span>  <span class="p">&lt;</span><span class="nt">ul</span> <span class="na">id</span><span class="o">=</span><span class="s">"mainmenu"</span><span class="p">&gt;</span>
+<span class="linenos">21</span>    <span class="p">&lt;</span><span class="nt">li</span> <span class="na">class</span><span class="o">=</span><span class="s">"first"</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"${tg.url('/')}"</span> <span class="na">class</span><span class="o">=</span><span class="s">"${('', 'active')[defined('page') and page=='index']}"</span><span class="p">&gt;</span>Welcome<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+<span class="linenos">22</span>        <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"${tg.url('/about')}"</span> <span class="na">class</span><span class="o">=</span><span class="s">"${('', 'active')[defined('page') and page=='about']}"</span><span class="p">&gt;</span>About<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+<span class="linenos">23</span>        <span class="p">&lt;</span><span class="nt">li</span> <span class="na">py:if</span><span class="o">=</span><span class="s">"tg.auth_stack_enabled"</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"${tg.url('/auth')}"</span> <span class="na">class</span><span class="o">=</span><span class="s">"${('', 'active')[defined('page') and page=='auth']}"</span><span class="p">&gt;</span>Authentication<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+<span class="linenos">24</span>        <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"${tg.url('/environ')}"</span> <span class="na">class</span><span class="o">=</span><span class="s">"${('', 'active')[defined('page') and page=='environ']}"</span><span class="p">&gt;</span>WSGI Environment<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+<span class="linenos">25</span>        <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"http://groups.google.com/group/turbogears"</span><span class="p">&gt;</span>Contact<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+<span class="linenos">26</span>    <span class="p">&lt;</span><span class="nt">span</span> <span class="na">py:if</span><span class="o">=</span><span class="s">"tg.auth_stack_enabled"</span> <span class="na">py:strip</span><span class="o">=</span><span class="s">"True"</span><span class="p">&gt;</span>
+<span class="linenos">27</span>        <span class="p">&lt;</span><span class="nt">li</span> <span class="na">py:if</span><span class="o">=</span><span class="s">"not request.identity"</span> <span class="na">id</span><span class="o">=</span><span class="s">"login"</span> <span class="na">class</span><span class="o">=</span><span class="s">"loginlogout"</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"${tg.url('/login')}"</span><span class="p">&gt;</span>Login<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+<span class="linenos">28</span>        <span class="p">&lt;</span><span class="nt">li</span> <span class="na">py:if</span><span class="o">=</span><span class="s">"request.identity"</span> <span class="na">id</span><span class="o">=</span><span class="s">"login"</span> <span class="na">class</span><span class="o">=</span><span class="s">"loginlogout"</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"${tg.url('/logout_handler')}"</span><span class="p">&gt;</span>Logout<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+<span class="linenos">29</span>        <span class="p">&lt;</span><span class="nt">li</span> <span class="na">py:if</span><span class="o">=</span><span class="s">"request.identity"</span> <span class="na">id</span><span class="o">=</span><span class="s">"admin"</span> <span class="na">class</span><span class="o">=</span><span class="s">"loginlogout"</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"${tg.url('/admin')}"</span><span class="p">&gt;</span>Admin<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
 <span class="linenos">30</span>    <span class="p">&lt;/</span><span class="nt">span</span><span class="p">&gt;</span>
 <span class="linenos">31</span>  <span class="p">&lt;/</span><span class="nt">ul</span><span class="p">&gt;</span>
-<span class="linenos">32</span>  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">id</span><span class="o">=</span><span class="s">&quot;content&quot;</span><span class="p">&gt;</span>
-<span class="linenos">33</span>    <span class="p">&lt;</span><span class="nt">py:if</span> <span class="na">test</span><span class="o">=</span><span class="s">&quot;defined(&#39;page&#39;)&quot;</span><span class="p">&gt;</span>
-<span class="linenos">34</span>    <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;currentpage&quot;</span><span class="p">&gt;</span>
-<span class="linenos">35</span>     Now Viewing: <span class="p">&lt;</span><span class="nt">span</span> <span class="na">py:replace</span><span class="o">=</span><span class="s">&quot;page&quot;</span><span class="p">/&gt;</span>
+<span class="linenos">32</span>  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">id</span><span class="o">=</span><span class="s">"content"</span><span class="p">&gt;</span>
+<span class="linenos">33</span>    <span class="p">&lt;</span><span class="nt">py:if</span> <span class="na">test</span><span class="o">=</span><span class="s">"defined('page')"</span><span class="p">&gt;</span>
+<span class="linenos">34</span>    <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"currentpage"</span><span class="p">&gt;</span>
+<span class="linenos">35</span>     Now Viewing: <span class="p">&lt;</span><span class="nt">span</span> <span class="na">py:replace</span><span class="o">=</span><span class="s">"page"</span><span class="p">/&gt;</span>
 <span class="linenos">36</span>     <span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
 <span class="linenos">37</span>    <span class="p">&lt;/</span><span class="nt">py:if</span><span class="p">&gt;</span>
-<span class="linenos">38</span>    <span class="p">&lt;</span><span class="nt">py:with</span> <span class="na">vars</span><span class="o">=</span><span class="s">&quot;flash=tg.flash_obj.render(&#39;flash&#39;, use_js=False)&quot;</span><span class="p">&gt;</span>
-<span class="linenos">39</span>        <span class="p">&lt;</span><span class="nt">div</span> <span class="na">py:if</span><span class="o">=</span><span class="s">&quot;flash&quot;</span> <span class="na">py:content</span><span class="o">=</span><span class="s">&quot;XML(flash)&quot;</span> <span class="p">/&gt;</span>
+<span class="linenos">38</span>    <span class="p">&lt;</span><span class="nt">py:with</span> <span class="na">vars</span><span class="o">=</span><span class="s">"flash=tg.flash_obj.render('flash', use_js=False)"</span><span class="p">&gt;</span>
+<span class="linenos">39</span>        <span class="p">&lt;</span><span class="nt">div</span> <span class="na">py:if</span><span class="o">=</span><span class="s">"flash"</span> <span class="na">py:content</span><span class="o">=</span><span class="s">"XML(flash)"</span> <span class="p">/&gt;</span>
 <span class="linenos">40</span>    <span class="p">&lt;/</span><span class="nt">py:with</span><span class="p">&gt;</span>
-<span class="linenos">41</span>    <span class="p">&lt;</span><span class="nt">div</span> <span class="na">py:replace</span><span class="o">=</span><span class="s">&quot;select(&#39;*|text()&#39;)&quot;</span><span class="p">/&gt;</span>
+<span class="linenos">41</span>    <span class="p">&lt;</span><span class="nt">div</span> <span class="na">py:replace</span><span class="o">=</span><span class="s">"select('*|text()')"</span><span class="p">/&gt;</span>
 <span class="linenos">42</span>    <span class="cm">&lt;!-- End of main_content --&gt;</span>
 <span class="linenos">43</span>    ${footer()}
 <span class="linenos">44</span>  <span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
@@ -372,43 +363,43 @@ quickstarted project.)  The contents of <code class="docutils literal notranslat
 </pre></div>
 </div>
 <p>Likewise, the contents of <code class="docutils literal notranslate"><span class="pre">index.html</span></code> are as follows:</p>
-<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="cp">&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot; </span>
-<span class="linenos"> 2</span><span class="cp">                      &quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;</span>
-<span class="linenos"> 3</span><span class="p">&lt;</span><span class="nt">html</span> <span class="na">xmlns</span><span class="o">=</span><span class="s">&quot;http://www.w3.org/1999/xhtml&quot;</span>
-<span class="linenos"> 4</span>      <span class="na">xmlns:py</span><span class="o">=</span><span class="s">&quot;http://genshi.edgewall.org/&quot;</span>
-<span class="linenos"> 5</span>      <span class="na">xmlns:xi</span><span class="o">=</span><span class="s">&quot;http://www.w3.org/2001/XInclude&quot;</span><span class="p">&gt;</span>
+<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="cp">&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" </span>
+<span class="linenos"> 2</span><span class="cp">                      "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;</span>
+<span class="linenos"> 3</span><span class="p">&lt;</span><span class="nt">html</span> <span class="na">xmlns</span><span class="o">=</span><span class="s">"http://www.w3.org/1999/xhtml"</span>
+<span class="linenos"> 4</span>      <span class="na">xmlns:py</span><span class="o">=</span><span class="s">"http://genshi.edgewall.org/"</span>
+<span class="linenos"> 5</span>      <span class="na">xmlns:xi</span><span class="o">=</span><span class="s">"http://www.w3.org/2001/XInclude"</span><span class="p">&gt;</span>
 <span class="linenos"> 6</span>
-<span class="linenos"> 7</span>  <span class="p">&lt;</span><span class="nt">xi:include</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;master.html&quot;</span> <span class="p">/&gt;</span>
+<span class="linenos"> 7</span>  <span class="p">&lt;</span><span class="nt">xi:include</span> <span class="na">href</span><span class="o">=</span><span class="s">"master.html"</span> <span class="p">/&gt;</span>
 <span class="linenos"> 8</span>
 <span class="linenos"> 9</span><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
-<span class="linenos">10</span>  <span class="p">&lt;</span><span class="nt">meta</span> <span class="na">content</span><span class="o">=</span><span class="s">&quot;text/html; charset=UTF-8&quot;</span> <span class="na">http-equiv</span><span class="o">=</span><span class="s">&quot;content-type&quot;</span> <span class="na">py:replace</span><span class="o">=</span><span class="s">&quot;&#39;&#39;&quot;</span><span class="p">/&gt;</span>
+<span class="linenos">10</span>  <span class="p">&lt;</span><span class="nt">meta</span> <span class="na">content</span><span class="o">=</span><span class="s">"text/html; charset=UTF-8"</span> <span class="na">http-equiv</span><span class="o">=</span><span class="s">"content-type"</span> <span class="na">py:replace</span><span class="o">=</span><span class="s">"''"</span><span class="p">/&gt;</span>
 <span class="linenos">11</span>  <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Welcome to TurboGears 2.0, standing on the 
 <span class="linenos">12</span>  shoulders of giants, since 2007<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
 <span class="linenos">13</span><span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
 <span class="linenos">14</span>
 <span class="linenos">15</span><span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
 <span class="linenos">16</span>    ${sidebar_top()}
-<span class="linenos">17</span>  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">id</span><span class="o">=</span><span class="s">&quot;getting_started&quot;</span><span class="p">&gt;</span>
+<span class="linenos">17</span>  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">id</span><span class="o">=</span><span class="s">"getting_started"</span><span class="p">&gt;</span>
 <span class="linenos">18</span>    <span class="p">&lt;</span><span class="nt">h2</span><span class="p">&gt;</span>Presentation<span class="p">&lt;/</span><span class="nt">h2</span><span class="p">&gt;</span>
 <span class="linenos">19</span>    <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span>TurboGears 2 is rapid web application development toolkit designed to make your life easier.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
-<span class="linenos">20</span>    <span class="p">&lt;</span><span class="nt">ol</span> <span class="na">id</span><span class="o">=</span><span class="s">&quot;getting_started_steps&quot;</span><span class="p">&gt;</span>
-<span class="linenos">21</span>      <span class="p">&lt;</span><span class="nt">li</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;getting_started&quot;</span><span class="p">&gt;</span>
+<span class="linenos">20</span>    <span class="p">&lt;</span><span class="nt">ol</span> <span class="na">id</span><span class="o">=</span><span class="s">"getting_started_steps"</span><span class="p">&gt;</span>
+<span class="linenos">21</span>      <span class="p">&lt;</span><span class="nt">li</span> <span class="na">class</span><span class="o">=</span><span class="s">"getting_started"</span><span class="p">&gt;</span>
 <span class="linenos">22</span>        <span class="p">&lt;</span><span class="nt">h3</span><span class="p">&gt;</span>Code your data model<span class="p">&lt;/</span><span class="nt">h3</span><span class="p">&gt;</span>
 <span class="linenos">23</span>        <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span> Design your data model, Create the database, and Add some bootstrap data.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
 <span class="linenos">24</span>      <span class="p">&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
-<span class="linenos">25</span>      <span class="p">&lt;</span><span class="nt">li</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;getting_started&quot;</span><span class="p">&gt;</span>
+<span class="linenos">25</span>      <span class="p">&lt;</span><span class="nt">li</span> <span class="na">class</span><span class="o">=</span><span class="s">"getting_started"</span><span class="p">&gt;</span>
 <span class="linenos">26</span>        <span class="p">&lt;</span><span class="nt">h3</span><span class="p">&gt;</span>Design your URL architecture<span class="p">&lt;/</span><span class="nt">h3</span><span class="p">&gt;</span>
 <span class="linenos">27</span>        <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span> Decide your URLs, Program your controller methods, Design your 
 <span class="linenos">28</span>            templates, and place some static files (CSS and/or JavaScript). <span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
 <span class="linenos">29</span>      <span class="p">&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
-<span class="linenos">30</span>      <span class="p">&lt;</span><span class="nt">li</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;getting_started&quot;</span><span class="p">&gt;</span>
+<span class="linenos">30</span>      <span class="p">&lt;</span><span class="nt">li</span> <span class="na">class</span><span class="o">=</span><span class="s">"getting_started"</span><span class="p">&gt;</span>
 <span class="linenos">31</span>        <span class="p">&lt;</span><span class="nt">h3</span><span class="p">&gt;</span>Distribute your app<span class="p">&lt;/</span><span class="nt">h3</span><span class="p">&gt;</span>
 <span class="linenos">32</span>        <span class="p">&lt;</span><span class="nt">p</span><span class="p">&gt;</span> Test your source, Generate project documents, Build a distribution.<span class="p">&lt;/</span><span class="nt">p</span><span class="p">&gt;</span>
 <span class="linenos">33</span>      <span class="p">&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
 <span class="linenos">34</span>    <span class="p">&lt;/</span><span class="nt">ol</span><span class="p">&gt;</span>
 <span class="linenos">35</span>  <span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
-<span class="linenos">36</span>  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;clearingdiv&quot;</span> <span class="p">/&gt;</span>
-<span class="linenos">37</span>  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;notice&quot;</span><span class="p">&gt;</span> Thank you for choosing TurboGears. 
+<span class="linenos">36</span>  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"clearingdiv"</span> <span class="p">/&gt;</span>
+<span class="linenos">37</span>  <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"notice"</span><span class="p">&gt;</span> Thank you for choosing TurboGears. 
 <span class="linenos">38</span>  <span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
 <span class="linenos">39</span><span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
 <span class="linenos">40</span><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
@@ -417,40 +408,40 @@ quickstarted project.)  The contents of <code class="docutils literal notranslat
 <p>In order to perform our kajiki migration, we begin by creating two empty
 templates.  The first one will replace our <code class="docutils literal notranslate"><span class="pre">master.html</span></code>, and we will call it
 <code class="docutils literal notranslate"><span class="pre">layout.html</span></code>:</p>
-<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="cp">&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot;</span>
-<span class="linenos"> 2</span><span class="cp">                      &quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;</span>
+<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="cp">&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"</span>
+<span class="linenos"> 2</span><span class="cp">                      "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;</span>
 <span class="linenos"> 3</span><span class="p">&lt;</span><span class="nt">html</span><span class="p">&gt;</span>
-<span class="linenos"> 4</span>    <span class="p">&lt;</span><span class="nt">py:include</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;header&quot;</span> <span class="p">/&gt;</span>
-<span class="linenos"> 5</span>    <span class="p">&lt;</span><span class="nt">py:include</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;footer&quot;</span> <span class="p">/&gt;</span>
+<span class="linenos"> 4</span>    <span class="p">&lt;</span><span class="nt">py:include</span> <span class="na">href</span><span class="o">=</span><span class="s">"header"</span> <span class="p">/&gt;</span>
+<span class="linenos"> 5</span>    <span class="p">&lt;</span><span class="nt">py:include</span> <span class="na">href</span><span class="o">=</span><span class="s">"footer"</span> <span class="p">/&gt;</span>
 <span class="linenos"> 6</span>
 <span class="linenos"> 7</span>    <span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
-<span class="linenos"> 8</span>      <span class="p">&lt;</span><span class="nt">title</span> <span class="na">py:block</span><span class="o">=</span><span class="s">&quot;title&quot;</span><span class="p">&gt;</span>Your title goes here<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
-<span class="linenos"> 9</span>      <span class="p">&lt;</span><span class="nt">py:block</span> <span class="na">name</span><span class="o">=</span><span class="s">&quot;head_content&quot;</span><span class="p">&gt;</span>
-<span class="linenos">10</span>        <span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">&quot;stylesheet&quot;</span> <span class="na">type</span><span class="o">=</span><span class="s">&quot;text/css&quot;</span> <span class="na">media</span><span class="o">=</span><span class="s">&quot;screen&quot;</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;${tg.url(&#39;/css/style.css&#39;)}&quot;</span> <span class="p">/&gt;</span>
-<span class="linenos">11</span>        <span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">&quot;stylesheet&quot;</span> <span class="na">type</span><span class="o">=</span><span class="s">&quot;text/css&quot;</span> <span class="na">media</span><span class="o">=</span><span class="s">&quot;screen&quot;</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;${tg.url(&#39;/css/admin.css&#39;)}&quot;</span> <span class="p">/&gt;</span>
+<span class="linenos"> 8</span>      <span class="p">&lt;</span><span class="nt">title</span> <span class="na">py:block</span><span class="o">=</span><span class="s">"title"</span><span class="p">&gt;</span>Your title goes here<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<span class="linenos"> 9</span>      <span class="p">&lt;</span><span class="nt">py:block</span> <span class="na">name</span><span class="o">=</span><span class="s">"head_content"</span><span class="p">&gt;</span>
+<span class="linenos">10</span>        <span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">"stylesheet"</span> <span class="na">type</span><span class="o">=</span><span class="s">"text/css"</span> <span class="na">media</span><span class="o">=</span><span class="s">"screen"</span> <span class="na">href</span><span class="o">=</span><span class="s">"${tg.url('/css/style.css')}"</span> <span class="p">/&gt;</span>
+<span class="linenos">11</span>        <span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">"stylesheet"</span> <span class="na">type</span><span class="o">=</span><span class="s">"text/css"</span> <span class="na">media</span><span class="o">=</span><span class="s">"screen"</span> <span class="na">href</span><span class="o">=</span><span class="s">"${tg.url('/css/admin.css')}"</span> <span class="p">/&gt;</span>
 <span class="linenos">12</span>      <span class="p">&lt;/</span><span class="nt">py:block</span><span class="p">&gt;</span>
 <span class="linenos">13</span>    <span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
 <span class="linenos">14</span>
 <span class="linenos">15</span>    <span class="p">&lt;</span><span class="nt">body</span><span class="p">&gt;</span>
-<span class="linenos">16</span>      <span class="p">&lt;</span><span class="nt">py:block</span> <span class="na">name</span><span class="o">=</span><span class="s">&quot;body_header&quot;</span><span class="p">&gt;&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>My Header<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;&lt;/</span><span class="nt">py:block</span><span class="p">&gt;</span>
-<span class="linenos">17</span>      <span class="p">&lt;</span><span class="nt">ul</span> <span class="na">py:block</span><span class="o">=</span><span class="s">&quot;mainmenu&quot;</span> <span class="na">id</span><span class="o">=</span><span class="s">&quot;mainmenu&quot;</span><span class="p">&gt;</span>
-<span class="linenos">18</span>        <span class="p">&lt;</span><span class="nt">li</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;first&quot;</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;${tg.url(&#39;/&#39;)}&quot;</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;${(&#39;&#39;, &#39;active&#39;)[defined(&#39;page&#39;) and page==&#39;index&#39;]}&quot;</span><span class="p">&gt;</span>Welcome<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
-<span class="linenos">19</span>        <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;${tg.url(&#39;/about&#39;)}&quot;</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;${(&#39;&#39;, &#39;active&#39;)[defined(&#39;page&#39;) and page==&#39;about&#39;]}&quot;</span><span class="p">&gt;</span>About<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
-<span class="linenos">20</span>        <span class="p">&lt;</span><span class="nt">li</span> <span class="na">py:if</span><span class="o">=</span><span class="s">&quot;tg.auth_stack_enabled&quot;</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;${tg.url(&#39;/auth&#39;)}&quot;</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;${(&#39;&#39;, &#39;active&#39;)[defined(&#39;page&#39;) and page==&#39;auth&#39;]}&quot;</span><span class="p">&gt;</span>Authentication<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
-<span class="linenos">21</span>        <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;${tg.url(&#39;/environ&#39;)}&quot;</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;${(&#39;&#39;, &#39;active&#39;)[defined(&#39;page&#39;) and page==&#39;environ&#39;]}&quot;</span><span class="p">&gt;</span>WSGI Environment<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
-<span class="linenos">22</span>        <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;http://groups.google.com/group/turbogears&quot;</span><span class="p">&gt;</span>Contact<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+<span class="linenos">16</span>      <span class="p">&lt;</span><span class="nt">py:block</span> <span class="na">name</span><span class="o">=</span><span class="s">"body_header"</span><span class="p">&gt;&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>My Header<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;&lt;/</span><span class="nt">py:block</span><span class="p">&gt;</span>
+<span class="linenos">17</span>      <span class="p">&lt;</span><span class="nt">ul</span> <span class="na">py:block</span><span class="o">=</span><span class="s">"mainmenu"</span> <span class="na">id</span><span class="o">=</span><span class="s">"mainmenu"</span><span class="p">&gt;</span>
+<span class="linenos">18</span>        <span class="p">&lt;</span><span class="nt">li</span> <span class="na">class</span><span class="o">=</span><span class="s">"first"</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"${tg.url('/')}"</span> <span class="na">class</span><span class="o">=</span><span class="s">"${('', 'active')[defined('page') and page=='index']}"</span><span class="p">&gt;</span>Welcome<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+<span class="linenos">19</span>        <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"${tg.url('/about')}"</span> <span class="na">class</span><span class="o">=</span><span class="s">"${('', 'active')[defined('page') and page=='about']}"</span><span class="p">&gt;</span>About<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+<span class="linenos">20</span>        <span class="p">&lt;</span><span class="nt">li</span> <span class="na">py:if</span><span class="o">=</span><span class="s">"tg.auth_stack_enabled"</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"${tg.url('/auth')}"</span> <span class="na">class</span><span class="o">=</span><span class="s">"${('', 'active')[defined('page') and page=='auth']}"</span><span class="p">&gt;</span>Authentication<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+<span class="linenos">21</span>        <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"${tg.url('/environ')}"</span> <span class="na">class</span><span class="o">=</span><span class="s">"${('', 'active')[defined('page') and page=='environ']}"</span><span class="p">&gt;</span>WSGI Environment<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
+<span class="linenos">22</span>        <span class="p">&lt;</span><span class="nt">li</span><span class="p">&gt;&lt;</span><span class="nt">a</span> <span class="na">href</span><span class="o">=</span><span class="s">"http://groups.google.com/group/turbogears"</span><span class="p">&gt;</span>Contact<span class="p">&lt;/</span><span class="nt">a</span><span class="p">&gt;&lt;/</span><span class="nt">li</span><span class="p">&gt;</span>
 <span class="linenos">23</span>      <span class="p">&lt;/</span><span class="nt">ul</span><span class="p">&gt;</span>
-<span class="linenos">24</span>      <span class="p">&lt;</span><span class="nt">div</span> <span class="na">id</span><span class="o">=</span><span class="s">&quot;content&quot;</span><span class="p">&gt;</span>
-<span class="linenos">25</span>        <span class="p">&lt;</span><span class="nt">py:if</span> <span class="na">test</span><span class="o">=</span><span class="s">&quot;defined(&#39;page&#39;)&quot;</span><span class="p">&gt;</span>
-<span class="linenos">26</span>          <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">&quot;currentpage&quot;</span><span class="p">&gt;</span>
-<span class="linenos">27</span>            Now Viewing: <span class="p">&lt;</span><span class="nt">span</span> <span class="na">py:replace</span><span class="o">=</span><span class="s">&quot;page&quot;</span><span class="p">/&gt;</span>
+<span class="linenos">24</span>      <span class="p">&lt;</span><span class="nt">div</span> <span class="na">id</span><span class="o">=</span><span class="s">"content"</span><span class="p">&gt;</span>
+<span class="linenos">25</span>        <span class="p">&lt;</span><span class="nt">py:if</span> <span class="na">test</span><span class="o">=</span><span class="s">"defined('page')"</span><span class="p">&gt;</span>
+<span class="linenos">26</span>          <span class="p">&lt;</span><span class="nt">div</span> <span class="na">class</span><span class="o">=</span><span class="s">"currentpage"</span><span class="p">&gt;</span>
+<span class="linenos">27</span>            Now Viewing: <span class="p">&lt;</span><span class="nt">span</span> <span class="na">py:replace</span><span class="o">=</span><span class="s">"page"</span><span class="p">/&gt;</span>
 <span class="linenos">28</span>          <span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
 <span class="linenos">29</span>        <span class="p">&lt;/</span><span class="nt">py:if</span><span class="p">&gt;</span>
-<span class="linenos">30</span>        <span class="p">&lt;</span><span class="nt">py:with</span> <span class="na">vars</span><span class="o">=</span><span class="s">&quot;flash=tg.flash_obj.render(&#39;flash&#39;, use_js=False)&quot;</span><span class="p">&gt;</span>
-<span class="linenos">31</span>          <span class="p">&lt;</span><span class="nt">div</span> <span class="na">py:if</span><span class="o">=</span><span class="s">&quot;flash&quot;</span> <span class="na">py:content</span><span class="o">=</span><span class="s">&quot;XML(flash)&quot;</span> <span class="p">/&gt;</span>
+<span class="linenos">30</span>        <span class="p">&lt;</span><span class="nt">py:with</span> <span class="na">vars</span><span class="o">=</span><span class="s">"flash=tg.flash_obj.render('flash', use_js=False)"</span><span class="p">&gt;</span>
+<span class="linenos">31</span>          <span class="p">&lt;</span><span class="nt">div</span> <span class="na">py:if</span><span class="o">=</span><span class="s">"flash"</span> <span class="na">py:content</span><span class="o">=</span><span class="s">"XML(flash)"</span> <span class="p">/&gt;</span>
 <span class="linenos">32</span>        <span class="p">&lt;/</span><span class="nt">py:with</span><span class="p">&gt;</span>
-<span class="linenos">33</span>        <span class="p">&lt;</span><span class="nt">py:block</span> <span class="na">name</span><span class="o">=</span><span class="s">&quot;body_text&quot;</span><span class="p">&gt;</span>Your body text goes here<span class="p">&lt;/</span><span class="nt">py:block</span><span class="p">&gt;</span>
-<span class="linenos">34</span>        <span class="p">&lt;</span><span class="nt">py:block</span> <span class="na">name</span><span class="o">=</span><span class="s">&quot;bodyfooter&quot;</span><span class="p">&gt;</span>${footer()}<span class="p">&lt;/</span><span class="nt">py:block</span><span class="p">&gt;</span>
+<span class="linenos">33</span>        <span class="p">&lt;</span><span class="nt">py:block</span> <span class="na">name</span><span class="o">=</span><span class="s">"body_text"</span><span class="p">&gt;</span>Your body text goes here<span class="p">&lt;/</span><span class="nt">py:block</span><span class="p">&gt;</span>
+<span class="linenos">34</span>        <span class="p">&lt;</span><span class="nt">py:block</span> <span class="na">name</span><span class="o">=</span><span class="s">"bodyfooter"</span><span class="p">&gt;</span>${footer()}<span class="p">&lt;/</span><span class="nt">py:block</span><span class="p">&gt;</span>
 <span class="linenos">35</span>      <span class="p">&lt;/</span><span class="nt">div</span><span class="p">&gt;</span>
 <span class="linenos">36</span>    <span class="p">&lt;/</span><span class="nt">body</span><span class="p">&gt;</span>
 <span class="linenos">37</span><span class="p">&lt;/</span><span class="nt">html</span><span class="p">&gt;</span>
@@ -461,27 +452,27 @@ templates.  The first one will replace our <code class="docutils literal notrans
 Jinja2 “blocks”, providing a name to a construct in a parent template which can be
 replaced by the contents of <code class="docutils literal notranslate"><span class="pre">py:block</span></code> -named constructs in child templates.  For
 instance, the “title” slot in <code class="docutils literal notranslate"><span class="pre">layout.html</span></code>:</p>
-<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span>      <span class="p">&lt;</span><span class="nt">title</span> <span class="na">py:block</span><span class="o">=</span><span class="s">&quot;title&quot;</span><span class="p">&gt;</span>Your title goes here<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span>      <span class="p">&lt;</span><span class="nt">title</span> <span class="na">py:block</span><span class="o">=</span><span class="s">"title"</span><span class="p">&gt;</span>Your title goes here<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
 </pre></div>
 </div>
 <p>can be replaced by a similarly-named slot in the child document <code class="docutils literal notranslate"><span class="pre">index_kajiki.html</span></code>:</p>
-<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="cp">&lt;!DOCTYPE html PUBLIC &quot;-//W3C//DTD XHTML 1.0 Transitional//EN&quot; </span>
-<span class="linenos">2</span><span class="cp">                      &quot;http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd&quot;&gt;</span>
-<span class="linenos">3</span><span class="p">&lt;</span><span class="nt">html</span> <span class="na">py:extends</span><span class="o">=</span><span class="s">&quot;layout&quot;</span><span class="p">&gt;</span>
-<span class="linenos">4</span>    <span class="p">&lt;</span><span class="nt">py:include</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;sidebars&quot;</span> <span class="p">/&gt;</span>
+<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="cp">&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" </span>
+<span class="linenos">2</span><span class="cp">                      "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;</span>
+<span class="linenos">3</span><span class="p">&lt;</span><span class="nt">html</span> <span class="na">py:extends</span><span class="o">=</span><span class="s">"layout"</span><span class="p">&gt;</span>
+<span class="linenos">4</span>    <span class="p">&lt;</span><span class="nt">py:include</span> <span class="na">href</span><span class="o">=</span><span class="s">"sidebars"</span> <span class="p">/&gt;</span>
 <span class="linenos">5</span>
-<span class="linenos">6</span>    <span class="p">&lt;</span><span class="nt">title</span> <span class="na">py:block</span><span class="o">=</span><span class="s">&quot;title&quot;</span><span class="p">&gt;</span>Welcome to TurboGears 2.0, standing on the 
+<span class="linenos">6</span>    <span class="p">&lt;</span><span class="nt">title</span> <span class="na">py:block</span><span class="o">=</span><span class="s">"title"</span><span class="p">&gt;</span>Welcome to TurboGears 2.0, standing on the 
 <span class="linenos">7</span>      shoulders of giants, since 2007<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
 </pre></div>
 </div>
 <p>We also provide a way of including the contents of the parent template’s slot in
 a child template’s slot using <code class="docutils literal notranslate"><span class="pre">${parent_block()}</span></code>.  The following slot in
 <code class="docutils literal notranslate"><span class="pre">layout.html</span></code>:</p>
-<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span>      <span class="p">&lt;</span><span class="nt">py:block</span> <span class="na">name</span><span class="o">=</span><span class="s">&quot;body_header&quot;</span><span class="p">&gt;&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>My Header<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;&lt;/</span><span class="nt">py:block</span><span class="p">&gt;</span>
+<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span>      <span class="p">&lt;</span><span class="nt">py:block</span> <span class="na">name</span><span class="o">=</span><span class="s">"body_header"</span><span class="p">&gt;&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>My Header<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;&lt;/</span><span class="nt">py:block</span><span class="p">&gt;</span>
 </pre></div>
 </div>
 <p>can be replaced in <code class="docutils literal notranslate"><span class="pre">include/index_kajiki.html</span></code> with:</p>
-<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span>    <span class="p">&lt;</span><span class="nt">py:block</span> <span class="na">name</span><span class="o">=</span><span class="s">&quot;body_header&quot;</span><span class="p">&gt;</span>
+<div class="highlight-html notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span>    <span class="p">&lt;</span><span class="nt">py:block</span> <span class="na">name</span><span class="o">=</span><span class="s">"body_header"</span><span class="p">&gt;</span>
 <span class="linenos">2</span>      ${parent_block()}
 <span class="linenos">3</span>      <span class="p">&lt;</span><span class="nt">h1</span><span class="p">&gt;</span>Some extra header data<span class="p">&lt;/</span><span class="nt">h1</span><span class="p">&gt;</span>
 <span class="linenos">4</span>    <span class="p">&lt;/</span><span class="nt">py:block</span><span class="p">&gt;</span>
@@ -564,8 +555,8 @@ a child template’s slot using <code class="docutils literal notranslate"><span
     </aside>
   </div>
 </div><script src="_static/documentation_options.js?v=1ed6394b"></script>
-    <script src="_static/doctools.js?v=9bcbadda"></script>
-    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
-    <script src="_static/scripts/furo.js?v=5fa4622c"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/scripts/furo.js?v=46bd48cc"></script>
     </body>
 </html>

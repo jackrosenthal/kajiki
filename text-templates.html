@@ -1,15 +1,16 @@
 <!doctype html>
 <html class="no-js" lang="en" data-content_root="./">
-  <head><meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="genindex.html" /><link rel="search" title="Search" href="search.html" /><link rel="next" title="Migrating from Genshi" href="migrating_from_genshi.html" /><link rel="prev" title="Kajiki XML Templates" href="xml-templates.html" />
+<link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html"><link rel="next" title="Migrating from Genshi" href="migrating_from_genshi.html"><link rel="prev" title="Kajiki XML Templates" href="xml-templates.html">
+        <link rel="prefetch" href="_static/marlin.png" as="image">
 
-    <link rel="shortcut icon" href="_static/favicon.ico"/><!-- Generated with Sphinx 8.2.3 and Furo 2024.08.06 -->
+    <link rel="shortcut icon" href="_static/favicon.ico"><!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
         <title>Kajiki Text Templates - Kajiki 1.0.2 documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=354aac6f" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=302659d7" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
     
     
 
@@ -144,14 +145,10 @@
   </symbol>
 </svg>
 
-<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation">
-<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc">
-<label class="overlay sidebar-overlay" for="__navigation">
-  <div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-  <div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 
 <a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
 
@@ -161,8 +158,7 @@
   <header class="mobile-header">
     <div class="header-left">
       <label class="nav-overlay-icon" for="__navigation">
-        <div class="visually-hidden">Toggle site navigation sidebar</div>
-        <i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
       </label>
     </div>
     <div class="header-center">
@@ -170,8 +166,7 @@
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
-        <button class="theme-toggle">
-          <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
           <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
           <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
           <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -179,8 +174,7 @@
         </button>
       </div>
       <label class="toc-overlay-icon toc-header-icon" for="__toc">
-        <div class="visually-hidden">Toggle table of contents sidebar</div>
-        <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
       </label>
     </div>
   </header>
@@ -188,7 +182,6 @@
     <div class="sidebar-container">
       
       <div class="sidebar-sticky"><a class="sidebar-brand" href="index.html">
-  
   <div class="sidebar-logo-container">
     <img class="sidebar-logo" src="_static/marlin.png" alt="Logo"/>
   </div>
@@ -235,13 +228,12 @@
     <span class="visually-hidden">View this page</span>
   </a>
 </div><div class="edit-this-page">
-  <a class="muted-link" href="https://github.com/jackrosenthal/kajiki/edit/master/docs/text-templates.rst" title="Edit this page">
+  <a class="muted-link" href="https://github.com/jackrosenthal/kajiki/edit/master/docs/text-templates.rst" rel="edit" title="Edit this page">
     <svg><use href="#svg-pencil"></use></svg>
     <span class="visually-hidden">Edit this page</span>
   </a>
 </div><div class="theme-toggle-container theme-toggle-content">
-            <button class="theme-toggle">
-              <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
               <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
               <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
               <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -249,8 +241,7 @@
             </button>
           </div>
           <label class="toc-overlay-icon toc-content-icon" for="__toc">
-            <div class="visually-hidden">Toggle table of contents sidebar</div>
-            <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
           </label>
         </div>
         <article role="main" id="furo-main-content">
@@ -267,22 +258,22 @@ code in templates.</p>
 <h2>Basic Expressions<a class="headerlink" href="#basic-expressions" title="Link to this heading">¶</a></h2>
 <p>Let’s start with a hello world template:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">kajiki</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">&#39;Hello, $name!&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">&#39;world&#39;</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">'Hello, $name!'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'world'</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">Hello, world!</span>
 </pre></div>
 </div>
 <p>By default, the $-syntax picks up any identifiers following it, as well as any
 periods.  If you want something more explicit, use the extended expression form
 as follows:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">&#39;Hello, 2+2 is ${2+2}&#39;</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">'Hello, 2+2 is ${2+2}'</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">Hello, 2+2 is 4</span>
 </pre></div>
 </div>
 <p>If you wish to include a literal $, simply double it:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">&#39;The price is $$$</span><span class="si">{price}</span><span class="s1">&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">price</span><span class="o">=</span><span class="s1">&#39;5.00&#39;</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">'The price is $$$</span><span class="si">{price}</span><span class="s1">'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">price</span><span class="o">=</span><span class="s1">'5.00'</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">The price is $5.00</span>
 </pre></div>
 </div>
@@ -306,7 +297,7 @@ never appear in the output, and neither they do not generate any whitespace.</p>
 <section id="if-else">
 <h3>%if, %else<a class="headerlink" href="#if-else" title="Link to this heading">¶</a></h3>
 <p>Only render the enclosed content if the expression evaluates to a truthy value:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">&#39;{</span><span class="si">%i</span><span class="s1">f foo %}bar{</span><span class="si">%e</span><span class="s1">lse%}baz{</span><span class="si">%e</span><span class="s1">nd%}&#39;</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">'{</span><span class="si">%i</span><span class="s1">f foo %}bar{</span><span class="si">%e</span><span class="s1">lse%}baz{</span><span class="si">%e</span><span class="s1">nd%}'</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">foo</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">bar</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">foo</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
@@ -318,8 +309,8 @@ never appear in the output, and neither they do not generate any whitespace.</p>
 <h3>%switch, %case, %else<a class="headerlink" href="#switch-case-else" title="Link to this heading">¶</a></h3>
 <p>Perform multiple tests to render one of several alternatives.  The first matching
 <cite>case</cite> is rendered, and if no <cite>case</cite> matches, the <cite>else</cite> branch is rendered:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;$i is </span><span class="se">\</span>
-<span class="gp">... </span><span class="s1">{</span><span class="si">%s</span><span class="s1">witch i % 2 %}{</span><span class="si">%c</span><span class="s1">ase 0%}even{</span><span class="si">%e</span><span class="s1">lse%}odd{</span><span class="si">%e</span><span class="s1">nd%}&#39;&#39;&#39;</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">'''$i is </span><span class="se">\</span>
+<span class="gp">... </span><span class="s1">{</span><span class="si">%s</span><span class="s1">witch i % 2 %}{</span><span class="si">%c</span><span class="s1">ase 0%}even{</span><span class="si">%e</span><span class="s1">lse%}odd{</span><span class="si">%e</span><span class="s1">nd%}'''</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">i</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">4 is even</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">i</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
@@ -330,10 +321,10 @@ never appear in the output, and neither they do not generate any whitespace.</p>
 <section id="for">
 <h3>%for<a class="headerlink" href="#for" title="Link to this heading">¶</a></h3>
 <p>Repeatedly render the content for each item in an iterable:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;</span><span class="si">%f</span><span class="s1">or i in range(3)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">'''</span><span class="si">%f</span><span class="s1">or i in range(3)</span>
 <span class="gp">... </span><span class="s1">$i</span>
-<span class="gp">... </span><span class="si">%e</span><span class="s1">nd&#39;&#39;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">(),</span> <span class="n">end</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">)</span>
+<span class="gp">... </span><span class="si">%e</span><span class="s1">nd'''</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">(),</span> <span class="n">end</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span>
 <span class="go">0</span>
 <span class="go">1</span>
 <span class="go">2</span>
@@ -343,13 +334,13 @@ never appear in the output, and neither they do not generate any whitespace.</p>
 <section id="def">
 <h3>%def<a class="headerlink" href="#def" title="Link to this heading">¶</a></h3>
 <p>Defines a function that can be used elsewhere in the template:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;</span><span class="si">%d</span><span class="s1">ef evenness(n)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">'''</span><span class="si">%d</span><span class="s1">ef evenness(n)</span>
 <span class="gp">... </span><span class="s1">    {</span><span class="si">%-i</span><span class="s1">f n % 2 == 0 %}even{</span><span class="si">%e</span><span class="s1">lse%}odd{</span><span class="si">%e</span><span class="s1">nd%}</span><span class="se">\\</span>
 <span class="gp">... </span><span class="si">%e</span><span class="s1">nd</span>
 <span class="gp">... </span><span class="si">%f</span><span class="s1">or i in range(2)</span>
 <span class="gp">... </span><span class="s1">$i is ${evenness(i)}</span>
-<span class="gp">... </span><span class="si">%e</span><span class="s1">nd&#39;&#39;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">(),</span> <span class="n">end</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">)</span>
+<span class="gp">... </span><span class="si">%e</span><span class="s1">nd'''</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">(),</span> <span class="n">end</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span>
 <span class="go">0 is even</span>
 <span class="go">1 is odd</span>
 </pre></div>
@@ -360,17 +351,17 @@ never appear in the output, and neither they do not generate any whitespace.</p>
 <p>Call a function, passing a block of template code as a ‘lambda’ parameter.  Note
 that this is a special case of calling when you wish to insert some templated text in the
 expansion of a function call.  In normal circumstances, you would just use <cite>${my_function(args)}</cite>.</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;</span><span class="si">%d</span><span class="s1">ef quote(caller, speaker)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">'''</span><span class="si">%d</span><span class="s1">ef quote(caller, speaker)</span>
 <span class="gp">... </span><span class="s1">    </span><span class="si">%f</span><span class="s1">or i in range(2)</span>
-<span class="gp">... </span><span class="s1">Quoth $speaker, &quot;${caller(i)}.&quot;</span>
+<span class="gp">... </span><span class="s1">Quoth $speaker, "${caller(i)}."</span>
 <span class="gp">... </span><span class="s1">    </span><span class="si">%e</span><span class="s1">nd</span>
 <span class="gp">... </span><span class="si">%e</span><span class="s1">nd</span>
-<span class="gp">... </span><span class="si">%c</span><span class="s1">all(n) quote(</span><span class="si">%c</span><span class="s1">aller, &#39;the raven&#39;)</span>
+<span class="gp">... </span><span class="si">%c</span><span class="s1">all(n) quote(</span><span class="si">%c</span><span class="s1">aller, 'the raven')</span>
 <span class="gp">... </span><span class="s1">Nevermore $n</span><span class="se">\\</span>
-<span class="gp">... </span><span class="si">%e</span><span class="s1">nd&#39;&#39;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">(),</span> <span class="n">end</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">)</span>
-<span class="go">Quoth the raven, &quot;Nevermore 0.&quot;</span>
-<span class="go">Quoth the raven, &quot;Nevermore 1.&quot;</span>
+<span class="gp">... </span><span class="si">%e</span><span class="s1">nd'''</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">(),</span> <span class="n">end</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span>
+<span class="go">Quoth the raven, "Nevermore 0."</span>
+<span class="go">Quoth the raven, "Nevermore 1."</span>
 </pre></div>
 </div>
 </section>
@@ -381,7 +372,7 @@ tag depend on the <cite>TemplateLoader</cite> being used, as the <cite>TemplateL
 parse the name of the template being included and render its contents into the
 current template.  For instance, with the <cite>FileLoader</cite>, you might use the
 following:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>%include &quot;path/to/base.txt&quot;
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>%include "path/to/base.txt"
 </pre></div>
 </div>
 <p>whereas in the <cite>PackageLoader</cite> you would use</p>
@@ -405,7 +396,7 @@ following template in a file <cite>lib.txt</cite>:</p>
 </div>
 <p>Then (using the <cite>FileLoader</cite>) we could write a template using the <cite>evenness</cite>
 function as follows:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>%import &quot;lib.txt&quot; as lib
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>%import "lib.txt" as lib
 %for i in range(5)
 %i is ${lib.evenness(i)}
 %end
@@ -437,14 +428,14 @@ ${sign(from_)}
 <p>This would render to the following (assuming a context of
 <cite>dict(to=Mark, from_=Rick)</cite>:</p>
 <p>Now we can extend “parent.txt” with “child.txt”:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>%extends &quot;parent.txt&quot;
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>%extends "parent.txt"
 %def greet(name)
 Dear $name:\
 %end
 %block body
 ${parent_block()}\
 
-And don&#39;t forget you owe me money!
+And don't forget you owe me money!
 %end
 </pre></div>
 </div>
@@ -453,7 +444,7 @@ And don&#39;t forget you owe me money!
 
 It was good seeing you last Friday! Thanks for the gift!
 
-And don&#39;t forget you owe me money!
+And don't forget you owe me money!
 
 Sincerely,
 Rick
@@ -469,7 +460,7 @@ available.  Kajiki also provides the special variables <cite>local</cite> (the t
 currently being defined) and <cite>self</cite> (the child-most template of an inheritance
 chain).  The following example illustrates these variables in a 3-level
 inheritance hierarchy:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">parent</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">parent</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">'''</span>
 <span class="gp">... </span><span class="si">%d</span><span class="s1">ef header()</span>
 <span class="gp">... </span><span class="s1"># Header name=$name</span>
 <span class="gp">... </span><span class="si">%e</span><span class="s1">nd</span>
@@ -486,13 +477,13 @@ inheritance hierarchy:</p>
 <span class="gp">... </span><span class="si">%d</span><span class="s1">ef id()</span>
 <span class="gp">... </span><span class="s1">parent</span><span class="se">\\</span>
 <span class="gp">... </span><span class="si">%e</span><span class="s1">nd</span>
-<span class="gp">... </span><span class="s1">${header()}${body()}${footer()}&#39;&#39;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">mid</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;</span><span class="si">%e</span><span class="s1">xtends &quot;parent.txt&quot;</span>
+<span class="gp">... </span><span class="s1">${header()}${body()}${footer()}'''</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">mid</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">'''</span><span class="si">%e</span><span class="s1">xtends "parent.txt"</span>
 <span class="gp">... </span><span class="si">%d</span><span class="s1">ef id()</span>
 <span class="gp">... </span><span class="s1">mid</span><span class="se">\\</span>
 <span class="gp">... </span><span class="si">%e</span><span class="s1">nd</span>
-<span class="gp">... </span><span class="s1">&#39;&#39;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">child</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;</span><span class="si">%e</span><span class="s1">xtends &quot;mid.txt&quot;</span>
+<span class="gp">... </span><span class="s1">'''</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">child</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">'''</span><span class="si">%e</span><span class="s1">xtends "mid.txt"</span>
 <span class="gp">... </span><span class="si">%d</span><span class="s1">ef id()</span>
 <span class="gp">... </span><span class="s1">child</span><span class="se">\\</span>
 <span class="gp">... </span><span class="si">%e</span><span class="s1">nd</span>
@@ -500,13 +491,13 @@ inheritance hierarchy:</p>
 <span class="gp">... </span><span class="s1">## Child Body</span>
 <span class="gp">... </span><span class="s1">${parent.body()}</span><span class="se">\\</span>
 <span class="gp">... </span><span class="si">%e</span><span class="s1">nd</span>
-<span class="gp">... </span><span class="s1">&#39;&#39;&#39;</span><span class="p">)</span>
+<span class="gp">... </span><span class="s1">'''</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">loader</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">MockLoader</span><span class="p">({</span>
-<span class="gp">... </span><span class="s1">&#39;parent.txt&#39;</span><span class="p">:</span><span class="n">parent</span><span class="p">,</span>
-<span class="gp">... </span><span class="s1">&#39;mid.txt&#39;</span><span class="p">:</span><span class="n">mid</span><span class="p">,</span>
-<span class="gp">... </span><span class="s1">&#39;child.txt&#39;</span><span class="p">:</span><span class="n">child</span><span class="p">})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">loader</span><span class="o">.</span><span class="n">import_</span><span class="p">(</span><span class="s1">&#39;child.txt&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">&#39;Rick&#39;</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">(),</span> <span class="n">end</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">)</span>
+<span class="gp">... </span><span class="s1">'parent.txt'</span><span class="p">:</span><span class="n">parent</span><span class="p">,</span>
+<span class="gp">... </span><span class="s1">'mid.txt'</span><span class="p">:</span><span class="n">mid</span><span class="p">,</span>
+<span class="gp">... </span><span class="s1">'child.txt'</span><span class="p">:</span><span class="n">child</span><span class="p">})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">loader</span><span class="o">.</span><span class="n">import_</span><span class="p">(</span><span class="s1">'child.txt'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'Rick'</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">(),</span> <span class="n">end</span><span class="o">=</span><span class="s1">''</span><span class="p">)</span>
 <span class="go"># Header name=Rick</span>
 <span class="go">## Child Body</span>
 <span class="go">## Parent Body</span>
@@ -600,8 +591,8 @@ inheritance hierarchy:</p>
     </aside>
   </div>
 </div><script src="_static/documentation_options.js?v=1ed6394b"></script>
-    <script src="_static/doctools.js?v=9bcbadda"></script>
-    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
-    <script src="_static/scripts/furo.js?v=5fa4622c"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/scripts/furo.js?v=46bd48cc"></script>
     </body>
 </html>

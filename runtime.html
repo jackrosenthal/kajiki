@@ -1,15 +1,16 @@
 <!doctype html>
 <html class="no-js" lang="en" data-content_root="./">
-  <head><meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="genindex.html" /><link rel="search" title="Search" href="search.html" /><link rel="next" title="CHANGES" href="changes.html" /><link rel="prev" title="Command Line Interface" href="cli.html" />
+<link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html"><link rel="next" title="CHANGES" href="changes.html"><link rel="prev" title="Command Line Interface" href="cli.html">
+        <link rel="prefetch" href="_static/marlin.png" as="image">
 
-    <link rel="shortcut icon" href="_static/favicon.ico"/><!-- Generated with Sphinx 8.2.3 and Furo 2024.08.06 -->
+    <link rel="shortcut icon" href="_static/favicon.ico"><!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
         <title>Kajiki Runtime - Kajiki 1.0.2 documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=354aac6f" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=302659d7" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
     
     
 
@@ -144,14 +145,10 @@
   </symbol>
 </svg>
 
-<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation">
-<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc">
-<label class="overlay sidebar-overlay" for="__navigation">
-  <div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-  <div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 
 <a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
 
@@ -161,8 +158,7 @@
   <header class="mobile-header">
     <div class="header-left">
       <label class="nav-overlay-icon" for="__navigation">
-        <div class="visually-hidden">Toggle site navigation sidebar</div>
-        <i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
       </label>
     </div>
     <div class="header-center">
@@ -170,8 +166,7 @@
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
-        <button class="theme-toggle">
-          <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
           <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
           <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
           <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -179,8 +174,7 @@
         </button>
       </div>
       <label class="toc-overlay-icon toc-header-icon" for="__toc">
-        <div class="visually-hidden">Toggle table of contents sidebar</div>
-        <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
       </label>
     </div>
   </header>
@@ -188,7 +182,6 @@
     <div class="sidebar-container">
       
       <div class="sidebar-sticky"><a class="sidebar-brand" href="index.html">
-  
   <div class="sidebar-logo-container">
     <img class="sidebar-logo" src="_static/marlin.png" alt="Logo"/>
   </div>
@@ -235,13 +228,12 @@
     <span class="visually-hidden">View this page</span>
   </a>
 </div><div class="edit-this-page">
-  <a class="muted-link" href="https://github.com/jackrosenthal/kajiki/edit/master/docs/runtime.rst" title="Edit this page">
+  <a class="muted-link" href="https://github.com/jackrosenthal/kajiki/edit/master/docs/runtime.rst" rel="edit" title="Edit this page">
     <svg><use href="#svg-pencil"></use></svg>
     <span class="visually-hidden">Edit this page</span>
   </a>
 </div><div class="theme-toggle-container theme-toggle-content">
-            <button class="theme-toggle">
-              <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
               <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
               <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
               <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -249,8 +241,7 @@
             </button>
           </div>
           <label class="toc-overlay-icon toc-content-icon" for="__toc">
-            <div class="visually-hidden">Toggle table of contents sidebar</div>
-            <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
           </label>
         </div>
         <article role="main" id="furo-main-content">
@@ -281,7 +272,7 @@ then render the template.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="kajiki.ir.TemplateNode">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">kajiki.ir.</span></span><span class="sig-name descname"><span class="pre">TemplateNode</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mod_py</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">defs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/ir.html#TemplateNode"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.ir.TemplateNode" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">kajiki.ir.</span></span><span class="sig-name descname"><span class="pre">TemplateNode</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mod_py</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">defs</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/ir.html#TemplateNode"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.ir.TemplateNode" title="Link to this definition">¶</a></dt>
 <dd><p>Represents the root Intermediate Representation node of a template.</p>
 <p>Iterating over this will generate the Python code for the class
 that provides all the functions that are part of the template including
@@ -302,21 +293,21 @@ function:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Example</span><span class="p">:</span>
     <span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">__main__</span><span class="p">():</span>
-        <span class="k">yield</span> <span class="s2">&quot;Hi&quot;</span>
+        <span class="k">yield</span> <span class="s2">"Hi"</span>
 
 
 <span class="n">t</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">Template</span><span class="p">(</span><span class="n">Example</span><span class="p">)</span>
 <span class="n">output</span> <span class="o">=</span> <span class="n">t</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">()</span>
 
 <span class="nb">print</span><span class="p">(</span><span class="n">output</span><span class="p">)</span>
-<span class="s2">&quot;Hi&quot;</span>
+<span class="s2">"Hi"</span>
 </pre></div>
 </div>
 </dd></dl>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="kajiki.template._Template">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">kajiki.template.</span></span><span class="sig-name descname"><span class="pre">_Template</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">context</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/template.html#_Template"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.template._Template" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">kajiki.template.</span></span><span class="sig-name descname"><span class="pre">_Template</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">context</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/template.html#_Template"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.template._Template" title="Link to this definition">¶</a></dt>
 <dd><p>Base Class for all compiled Kajiki Templates.</p>
 <p>All kajiki templates created from a <a class="reference internal" href="#kajiki.ir.TemplateNode" title="kajiki.ir.TemplateNode"><code class="xref py py-class docutils literal notranslate"><span class="pre">kajiki.ir.TemplateNode</span></code></a> will
 be subclasses of this class.</p>
@@ -353,7 +344,7 @@ or the gettext function used to translate text.</p></li>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="kajiki.xml_template._Compiler">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">kajiki.xml_template.</span></span><span class="sig-name descname"><span class="pre">_Compiler</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">filename</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">doc</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">is_fragment</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">autoblocks</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cdata_scripts</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/xml_template.html#_Compiler"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.xml_template._Compiler" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">kajiki.xml_template.</span></span><span class="sig-name descname"><span class="pre">_Compiler</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">filename</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">doc</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">is_fragment</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">autoblocks</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cdata_scripts</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/xml_template.html#_Compiler"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.xml_template._Compiler" title="Link to this definition">¶</a></dt>
 <dd><p>Compiles a DOM tree into IR <a class="reference internal" href="#kajiki.ir.TemplateNode" title="kajiki.ir.TemplateNode"><code class="xref py py-class docutils literal notranslate"><span class="pre">kajiki.ir.TemplateNode</span></code></a>.</p>
 <p>Intermediate Representation is a tree of nodes that represent
 Python Code that should be generated to execute the template.</p>
@@ -382,7 +373,7 @@ never be called twice or might lead to unexpected results.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="kajiki.xml_template._Parser">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">kajiki.xml_template.</span></span><span class="sig-name descname"><span class="pre">_Parser</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">filename</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">source</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/xml_template.html#_Parser"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.xml_template._Parser" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">kajiki.xml_template.</span></span><span class="sig-name descname"><span class="pre">_Parser</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">filename</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">source</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/xml_template.html#_Parser"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.xml_template._Parser" title="Link to this definition">¶</a></dt>
 <dd><p>Parse an XML template into a Tree of DOM Nodes.</p>
 <p>Nodes should then be passed to a <cite>_Compiler</cite> to be
 converted into the intermediate representation and
@@ -409,7 +400,7 @@ as with the startElement event.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="kajiki.xml_template._Parser.endElementNS">
-<em class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">endElementNS</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">qname</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/xml_template.html#_Parser.endElementNS"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.xml_template._Parser.endElementNS" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">endElementNS</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">qname</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/xml_template.html#_Parser.endElementNS"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.xml_template._Parser.endElementNS" title="Link to this definition">¶</a></dt>
 <dd><p>Signals the end of an element in namespace mode.</p>
 <p>The name parameter contains the name of the element type, just
 as with the startElementNS event.</p>
@@ -417,7 +408,7 @@ as with the startElementNS event.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="kajiki.xml_template._Parser.endPrefixMapping">
-<em class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">endPrefixMapping</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prefix</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/xml_template.html#_Parser.endPrefixMapping"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.xml_template._Parser.endPrefixMapping" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">endPrefixMapping</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prefix</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/xml_template.html#_Parser.endPrefixMapping"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.xml_template._Parser.endPrefixMapping" title="Link to this definition">¶</a></dt>
 <dd><p>End the scope of a prefix-URI mapping.</p>
 <p>See startPrefixMapping for details. This event will always
 occur after the corresponding endElement event, but the order
@@ -477,7 +468,7 @@ the element.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="kajiki.xml_template._Parser.startElementNS">
-<em class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">startElementNS</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">qname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">attrs</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/xml_template.html#_Parser.startElementNS"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.xml_template._Parser.startElementNS" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">startElementNS</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">qname</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">attrs</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/xml_template.html#_Parser.startElementNS"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.xml_template._Parser.startElementNS" title="Link to this definition">¶</a></dt>
 <dd><p>Signals the start of an element in namespace mode.</p>
 <p>The name parameter contains the name of the element type as a
 (uri, localname) tuple, the qname parameter the raw XML 1.0
@@ -490,7 +481,7 @@ no namespace.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="kajiki.xml_template._Parser.startPrefixMapping">
-<em class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">startPrefixMapping</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prefix</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">uri</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/xml_template.html#_Parser.startPrefixMapping"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.xml_template._Parser.startPrefixMapping" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">abstractmethod</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">startPrefixMapping</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prefix</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">uri</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/xml_template.html#_Parser.startPrefixMapping"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.xml_template._Parser.startPrefixMapping" title="Link to this definition">¶</a></dt>
 <dd><p>Begin the scope of a prefix-URI Namespace mapping.</p>
 <p>The information from this event is not necessary for normal
 Namespace processing: the SAX XML reader will automatically
@@ -515,7 +506,7 @@ not guaranteed.</p>
 
 <dl class="py class">
 <dt class="sig sig-object py" id="kajiki.xml_template._DomTransformer">
-<em class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">kajiki.xml_template.</span></span><span class="sig-name descname"><span class="pre">_DomTransformer</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">doc</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">strip_text</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/xml_template.html#_DomTransformer"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.xml_template._DomTransformer" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">kajiki.xml_template.</span></span><span class="sig-name descname"><span class="pre">_DomTransformer</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">doc</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">strip_text</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/kajiki/xml_template.html#_DomTransformer"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#kajiki.xml_template._DomTransformer" title="Link to this definition">¶</a></dt>
 <dd><p>Applies standard Kajiki transformations to a parsed document.</p>
 <p>Given a document generated by <code class="xref py py-class docutils literal notranslate"><span class="pre">Parser</span></code> it applies some
 node transformations that are necessary before applying the
@@ -541,7 +532,7 @@ and expanding <code class="docutils literal notranslate"><span class="pre">py:</
 <p>This converts to the equivalent Python:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">():</span>
-    <span class="k">yield</span> <span class="s1">&#39;Hello, World!</span><span class="se">\n</span><span class="s1">&#39;</span>
+    <span class="k">yield</span> <span class="s1">'Hello, World!</span><span class="se">\n</span><span class="s1">'</span>
 </pre></div>
 </div>
 <p>Slightly more verbose “hello_name.txt”:</p>
@@ -551,9 +542,9 @@ and expanding <code class="docutils literal notranslate"><span class="pre">py:</
 <p>This converts to the equivalent Python:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">():</span>
-     <span class="k">yield</span> <span class="s1">&#39;Hello, &#39;</span>
+     <span class="k">yield</span> <span class="s1">'Hello, '</span>
      <span class="k">yield</span> <span class="n">name</span>
-     <span class="k">yield</span> <span class="s1">&#39;!</span><span class="se">\n</span><span class="s1">&#39;</span>
+     <span class="k">yield</span> <span class="s1">'!</span><span class="se">\n</span><span class="s1">'</span>
 </pre></div>
 </div>
 <p>By default, the $-syntax picks up any identifiers following it, as well as any
@@ -565,9 +556,9 @@ as in “hello_arithmetic.txt”:</p>
 <p>This converts to:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">():</span>
-    <span class="k">yield</span> <span class="s1">&#39;Hello, 2 + 2 is &#39;</span>
+    <span class="k">yield</span> <span class="s1">'Hello, 2 + 2 is '</span>
     <span class="k">yield</span> <span class="mi">2</span><span class="o">+</span><span class="mi">2</span>
-    <span class="k">yield</span> <span class="s1">&#39;!&#39;</span>
+    <span class="k">yield</span> <span class="s1">'!'</span>
 </pre></div>
 </div>
 <p>If you wish to include a literal $, simply prefix it with a backslash.</p>
@@ -589,23 +580,23 @@ following template “control_flow.txt” illustrates:</p>
 <p>This yields the following Python:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">():</span>
-    <span class="k">yield</span> <span class="s1">&#39;A</span><span class="se">\n</span><span class="s1">&#39;</span> <span class="c1"># from the {%for... line</span>
+    <span class="k">yield</span> <span class="s1">'A</span><span class="se">\n</span><span class="s1">'</span> <span class="c1"># from the {%for... line</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">):</span>
-        <span class="k">yield</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">        &#39;</span> <span class="c1"># from the newline and initial indent of next line</span>
+        <span class="k">yield</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">        '</span> <span class="c1"># from the newline and initial indent of next line</span>
         <span class="k">if</span> <span class="n">i</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">:</span>
-            <span class="k">yield</span> <span class="s1">&#39;Low&#39;</span>
+            <span class="k">yield</span> <span class="s1">'Low'</span>
         <span class="k">elif</span> <span class="n">i</span> <span class="o">&lt;</span> <span class="mi">4</span><span class="p">:</span>
-            <span class="k">yield</span> <span class="s1">&#39;Mid&#39;</span>
+            <span class="k">yield</span> <span class="s1">'Mid'</span>
         <span class="k">else</span><span class="p">:</span>
-            <span class="k">yield</span> <span class="s1">&#39;High&#39;</span>
+            <span class="k">yield</span> <span class="s1">'High'</span>
         <span class="k">yield</span> <span class="n">i</span>
-        <span class="k">yield</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">        &#39;</span> <span class="c1"># from the {%if... newline and next indent</span>
+        <span class="k">yield</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">        '</span> <span class="c1"># from the {%if... newline and next indent</span>
         <span class="n">local</span><span class="o">.</span><span class="n">__kj__</span><span class="o">.</span><span class="n">push_switch</span><span class="p">(</span><span class="n">i</span><span class="o">%</span><span class="mi">2</span><span class="p">)</span>
         <span class="c1"># whitespace after {%switch is always stripped</span>
         <span class="k">if</span> <span class="n">local</span><span class="o">.</span><span class="n">__kj__</span><span class="o">.</span><span class="n">case</span><span class="p">(</span><span class="mi">0</span><span class="p">):</span>
-            <span class="k">yield</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">            even</span><span class="se">\n</span><span class="s1">        &#39;</span>
+            <span class="k">yield</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">            even</span><span class="se">\n</span><span class="s1">        '</span>
         <span class="k">else</span><span class="p">:</span>
-            <span class="k">yield</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">            odd</span><span class="se">\n</span><span class="s1">        &#39;</span>
+            <span class="k">yield</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">            odd</span><span class="se">\n</span><span class="s1">        '</span>
         <span class="n">local</span><span class="o">.</span><span class="n">__kj__</span><span class="o">.</span><span class="n">pop_switch</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -652,21 +643,21 @@ with whitespace removed, “control_flow_ws.txt”:</p>
 <p>This would generate the following Python:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">():</span>
-    <span class="k">yield</span> <span class="s1">&#39;A&#39;</span>
+    <span class="k">yield</span> <span class="s1">'A'</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">10</span><span class="p">):</span>
         <span class="k">if</span> <span class="n">i</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">:</span>
-            <span class="k">yield</span> <span class="s1">&#39;Low&#39;</span>
+            <span class="k">yield</span> <span class="s1">'Low'</span>
         <span class="k">elif</span> <span class="n">i</span> <span class="o">&lt;</span> <span class="mi">4</span><span class="p">:</span>
-            <span class="k">yield</span> <span class="s1">&#39;Mid&#39;</span>
+            <span class="k">yield</span> <span class="s1">'Mid'</span>
         <span class="k">else</span><span class="p">:</span>
-            <span class="k">yield</span> <span class="s1">&#39;High&#39;</span>
+            <span class="k">yield</span> <span class="s1">'High'</span>
         <span class="k">yield</span> <span class="n">i</span>
-        <span class="k">yield</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span>
+        <span class="k">yield</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span>
         <span class="n">local</span><span class="o">.</span><span class="n">__kj__</span><span class="o">.</span><span class="n">push_switch</span><span class="p">(</span><span class="n">i</span> <span class="o">%</span> <span class="mi">2</span><span class="p">)</span>
         <span class="k">if</span> <span class="n">local</span><span class="o">.</span><span class="n">__kj__</span><span class="o">.</span><span class="n">case</span><span class="p">(</span><span class="mi">0</span><span class="p">):</span>
-            <span class="k">yield</span> <span class="s1">&#39;even</span><span class="se">\n</span><span class="s1">&#39;</span>
+            <span class="k">yield</span> <span class="s1">'even</span><span class="se">\n</span><span class="s1">'</span>
         <span class="k">else</span><span class="p">:</span>
-            <span class="k">yield</span> <span class="s1">&#39;odd</span><span class="se">\n</span><span class="s1">&#39;</span>
+            <span class="k">yield</span> <span class="s1">'odd</span><span class="se">\n</span><span class="s1">'</span>
         <span class="n">local</span><span class="o">.</span><span class="n">__kj__</span><span class="o">.</span><span class="n">pop_switch</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -712,27 +703,27 @@ that allows for line-oriented control flow as seen in
 <p>You can insert literal Python code into your template using the following syntax
 in “simple_py_block.txt”:</p>
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span>{%py%}\
-    yield &#39;Prefix&#39;
+    yield 'Prefix'
 {%end%}\
 Body
 </pre></div>
 </div>
 <p>or alternatively:</p>
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span>%py
-    yield &#39;Prefix&#39;
+    yield 'Prefix'
 %end
 Body
 </pre></div>
 </div>
 <p>or even more succinctly:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>%py yield &#39;Prefix&#39;
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>%py yield 'Prefix'
 Body
 </pre></div>
 </div>
 <p>all of which will generate the following Python:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">():</span>
-    <span class="k">yield</span> <span class="s1">&#39;Prefix&#39;</span>
-    <span class="k">yield</span> <span class="s1">&#39;Body&#39;</span>
+    <span class="k">yield</span> <span class="s1">'Prefix'</span>
+    <span class="k">yield</span> <span class="s1">'Body'</span>
 </pre></div>
 </div>
 <dl class="simple">
@@ -759,7 +750,7 @@ Hello
 
 <span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">():</span>
-    <span class="k">yield</span> <span class="s1">&#39;Hello&#39;</span>
+    <span class="k">yield</span> <span class="s1">'Hello'</span>
 </pre></div>
 </div>
 </section>
@@ -783,22 +774,22 @@ $i is ${evenness(i)}
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">evenness</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
     <span class="k">if</span> <span class="n">n</span> <span class="o">%</span> <span class="mi">2</span><span class="p">:</span>
-        <span class="k">yield</span> <span class="s1">&#39;even&#39;</span>
+        <span class="k">yield</span> <span class="s1">'even'</span>
     <span class="k">else</span><span class="p">:</span>
-        <span class="k">yield</span> <span class="s1">&#39;odd&#39;</span>
+        <span class="k">yield</span> <span class="s1">'odd'</span>
 
 <span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">():</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">):</span>
         <span class="k">yield</span> <span class="n">i</span>
-        <span class="k">yield</span> <span class="s1">&#39; is &#39;</span>
+        <span class="k">yield</span> <span class="s1">' is '</span>
         <span class="k">yield</span> <span class="n">evenness</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>The %import directive allows you to package up your functions for reuse in
 another template file (or even in a Python package).  For instance, consider the
 following file “import_test.txt”:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>%import &quot;simple_function.txt&quot; as simple_function
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>%import "simple_function.txt" as simple_function
 %for i in range(5)
 $i is ${simple_function.evenness(i)}
 %end
@@ -807,10 +798,10 @@ $i is ${simple_function.evenness(i)}
 <p>This would then compile to the following Python:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">():</span>
-    <span class="n">simple_function</span> <span class="o">=</span> <span class="n">local</span><span class="o">.</span><span class="n">__kj__</span><span class="o">.</span><span class="n">import_</span><span class="p">(</span><span class="s2">&quot;simple_function.txt&quot;</span><span class="p">)</span>
+    <span class="n">simple_function</span> <span class="o">=</span> <span class="n">local</span><span class="o">.</span><span class="n">__kj__</span><span class="o">.</span><span class="n">import_</span><span class="p">(</span><span class="s2">"simple_function.txt"</span><span class="p">)</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">):</span>
         <span class="k">yield</span> <span class="n">i</span>
-        <span class="k">yield</span> <span class="s1">&#39; is &#39;</span>
+        <span class="k">yield</span> <span class="s1">' is '</span>
         <span class="k">yield</span> <span class="n">simple_function</span><span class="o">.</span><span class="n">evenness</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -822,10 +813,10 @@ function itself (e.g. ${simple_function()}).</p>
 case, you can use the %call directive as shown in “call.txt”:</p>
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span>%def quote(caller, speaker)
     %for i in range(5)
-Quoth $speaker, &quot;${caller(i)}.&quot;
+Quoth $speaker, "${caller(i)}."
     %end
 %end
-%call(n) quote(&#39;the raven&#39;)
+%call(n) quote('the raven')
 Nevermore $n\
 %end
 </pre></div>
@@ -834,28 +825,28 @@ Nevermore $n\
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">quote</span><span class="p">(</span><span class="n">caller</span><span class="p">,</span> <span class="n">speaker</span><span class="p">):</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">5</span><span class="p">):</span>
-        <span class="k">yield</span> <span class="s1">&#39;Quoth &#39;</span>
+        <span class="k">yield</span> <span class="s1">'Quoth '</span>
         <span class="k">yield</span> <span class="n">speaker</span>
-        <span class="k">yield</span> <span class="s1">&#39;, &quot;&#39;</span>
+        <span class="k">yield</span> <span class="s1">', "'</span>
         <span class="k">yield</span> <span class="n">caller</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
-        <span class="k">yield</span> <span class="s1">&#39;.&quot;&#39;</span>
+        <span class="k">yield</span> <span class="s1">'."'</span>
 
 <span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">():</span>
     <span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">_fpt_lambda</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
-        <span class="k">yield</span> <span class="s1">&#39;Nevermore &#39;</span>
+        <span class="k">yield</span> <span class="s1">'Nevermore '</span>
         <span class="k">yield</span> <span class="n">n</span>
-    <span class="k">yield</span> <span class="n">quote</span><span class="p">(</span><span class="n">_fpt_lambda</span><span class="p">,</span> <span class="s1">&#39;the raven&#39;</span><span class="p">)</span>
+    <span class="k">yield</span> <span class="n">quote</span><span class="p">(</span><span class="n">_fpt_lambda</span><span class="p">,</span> <span class="s1">'the raven'</span><span class="p">)</span>
     <span class="k">del</span> <span class="n">_fpt_lambda</span>
 </pre></div>
 </div>
 <p>Which in turn yields the following output:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>Quoth the raven, &quot;Nevermore 0.&quot;
-Quoth the raven, &quot;Nevermore 1.&quot;
-Quoth the raven, &quot;Nevermore 2.&quot;
-Quoth the raven, &quot;Nevermore 3.&quot;
-Quoth the raven, &quot;Nevermore 4.&quot;
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>Quoth the raven, "Nevermore 0."
+Quoth the raven, "Nevermore 1."
+Quoth the raven, "Nevermore 2."
+Quoth the raven, "Nevermore 3."
+Quoth the raven, "Nevermore 4."
 </pre></div>
 </div>
 </section>
@@ -864,26 +855,26 @@ Quoth the raven, &quot;Nevermore 4.&quot;
 <p>Sometimes you just want to pull the text of another template into your template
 verbatim.  For this, you use the %include directive as in “include_example.txt”:</p>
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span>This is my story:
-%include &quot;call.txt&quot;
-Isn&#39;t it good?
+%include "call.txt"
+Isn't it good?
 </pre></div>
 </div>
 <p>which yields the following Python:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>@kajiki.expose
 def __call__():
-    yield &#39;This is my story:\n&#39;
-    yield _fpt.import(&quot;simple_function.txt&quot;)()
-    yield &#39;Isn&#39;t it good?\n&#39;
+    yield 'This is my story:\n'
+    yield _fpt.import("simple_function.txt")()
+    yield 'Isn't it good?\n'
 </pre></div>
 </div>
 <p>Which of course yields:</p>
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span>This is my story:
-Quoth the raven, &quot;Nevermore 0.&quot;
-Quoth the raven, &quot;Nevermore 1.&quot;
-Quoth the raven, &quot;Nevermore 2.&quot;
-Quoth the raven, &quot;Nevermore 3.&quot;
-Quoth the raven, &quot;Nevermore 4.&quot;
-Isn&#39;t it good?
+Quoth the raven, "Nevermore 0."
+Quoth the raven, "Nevermore 1."
+Quoth the raven, "Nevermore 2."
+Quoth the raven, "Nevermore 3."
+Quoth the raven, "Nevermore 4."
+Isn't it good?
 </pre></div>
 </div>
 </section>
@@ -911,56 +902,56 @@ ${sign(from)}
 <p>This would generate the following Python:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">greet</span><span class="p">(</span><span class="n">name</span><span class="p">):</span>
-    <span class="k">yield</span> <span class="s1">&#39;Hello, &#39;</span>
+    <span class="k">yield</span> <span class="s1">'Hello, '</span>
     <span class="k">yield</span> <span class="n">name</span>
-    <span class="k">yield</span> <span class="s1">&#39;!&#39;</span>
+    <span class="k">yield</span> <span class="s1">'!'</span>
 
 <span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">sign</span><span class="p">(</span><span class="n">name</span><span class="p">):</span>
-    <span class="k">yield</span> <span class="s1">&#39;Sincerely,</span><span class="se">\n</span><span class="s1">&#39;</span>
+    <span class="k">yield</span> <span class="s1">'Sincerely,</span><span class="se">\n</span><span class="s1">'</span>
     <span class="k">yield</span> <span class="n">name</span>
 
 <span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">_fpt_block_body</span><span class="p">():</span>
-    <span class="k">yield</span> <span class="s1">&#39;It was good seeing you last Friday! Thanks for the gift!</span><span class="se">\n</span><span class="s1">&#39;</span>
+    <span class="k">yield</span> <span class="s1">'It was good seeing you last Friday! Thanks for the gift!</span><span class="se">\n</span><span class="s1">'</span>
 
 <span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">():</span>
     <span class="k">yield</span> <span class="n">greet</span><span class="p">(</span><span class="n">to</span><span class="p">)</span>
-    <span class="k">yield</span> <span class="s1">&#39;</span><span class="se">\n\n</span><span class="s1">&#39;</span>
+    <span class="k">yield</span> <span class="s1">'</span><span class="se">\n\n</span><span class="s1">'</span>
     <span class="k">yield</span> <span class="bp">self</span><span class="o">.</span><span class="n">_fpt_block_body</span><span class="p">()</span>
-    <span class="k">yield</span> <span class="s1">&#39;</span><span class="se">\n\n</span><span class="s1">&#39;</span>
+    <span class="k">yield</span> <span class="s1">'</span><span class="se">\n\n</span><span class="s1">'</span>
     <span class="k">yield</span> <span class="n">sign</span><span class="p">(</span><span class="n">from</span><span class="p">)</span>
 </pre></div>
 </div>
 <p>Here is the corresponding “child.txt”:</p>
-<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>%extends &quot;parent.txt&quot;
+<div class="highlight-none notranslate"><div class="highlight"><pre><span></span>%extends "parent.txt"
 %def greet(name)
 Dear $name:\
 %end
 %block body
 ${parent_block()}\\
 
-And don&#39;t forget you owe me money!
+And don't forget you owe me money!
 %end
 </pre></div>
 </div>
 <p>This would then yield the following Python:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">greet</span><span class="p">(</span><span class="n">name</span><span class="p">):</span>
-    <span class="k">yield</span> <span class="s1">&#39;Dear &#39;</span>
+    <span class="k">yield</span> <span class="s1">'Dear '</span>
     <span class="k">yield</span> <span class="n">name</span>
-    <span class="k">yield</span> <span class="s1">&#39;:&#39;</span>
+    <span class="k">yield</span> <span class="s1">':'</span>
 
 <span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">_fpt_block_body</span><span class="p">():</span>
     <span class="k">yield</span> <span class="n">parent</span><span class="o">.</span><span class="n">_fpt_block_body</span><span class="p">()</span>
-    <span class="k">yield</span> <span class="s1">&#39;</span><span class="se">\n\n</span><span class="s1">&#39;</span>
-    <span class="k">yield</span> <span class="s1">&#39;And don</span><span class="se">\&#39;</span><span class="s1">t forget you owe me money!</span><span class="se">\n</span><span class="s1">&#39;</span>
+    <span class="k">yield</span> <span class="s1">'</span><span class="se">\n\n</span><span class="s1">'</span>
+    <span class="k">yield</span> <span class="s1">'And don</span><span class="se">\'</span><span class="s1">t forget you owe me money!</span><span class="se">\n</span><span class="s1">'</span>
 
 <span class="nd">@kajiki</span><span class="o">.</span><span class="n">expose</span>
 <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">():</span>
-    <span class="k">yield</span> <span class="n">local</span><span class="o">.</span><span class="n">__kj__</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">local</span><span class="o">.</span><span class="n">__kj__</span><span class="o">.</span><span class="n">import_</span><span class="p">(</span><span class="s1">&#39;parent.txt&#39;</span><span class="p">))</span><span class="o">.</span><span class="fm">__call__</span><span class="p">()</span>
+    <span class="k">yield</span> <span class="n">local</span><span class="o">.</span><span class="n">__kj__</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span><span class="n">local</span><span class="o">.</span><span class="n">__kj__</span><span class="o">.</span><span class="n">import_</span><span class="p">(</span><span class="s1">'parent.txt'</span><span class="p">))</span><span class="o">.</span><span class="fm">__call__</span><span class="p">()</span>
 </pre></div>
 </div>
 <p>The final text would be (assuming context had to=’Mark’ and from=’Rick’:</p>
@@ -968,7 +959,7 @@ And don&#39;t forget you owe me money!
 
 It was good seeing you last Friday! Thanks for the gift!
 
-And don&#39;t forget you owe me money!
+And don't forget you owe me money!
 
 Sincerely,
 Rick
@@ -1081,8 +1072,8 @@ Rick
     </aside>
   </div>
 </div><script src="_static/documentation_options.js?v=1ed6394b"></script>
-    <script src="_static/doctools.js?v=9bcbadda"></script>
-    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
-    <script src="_static/scripts/furo.js?v=5fa4622c"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/scripts/furo.js?v=46bd48cc"></script>
     </body>
 </html>

@@ -1,15 +1,16 @@
 <!doctype html>
 <html class="no-js" lang="en" data-content_root="./">
-  <head><meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="genindex.html" /><link rel="search" title="Search" href="search.html" /><link rel="next" title="Kajiki XML Templates" href="xml-templates.html" /><link rel="prev" title="Kajiki: Fast Templates for Python" href="index.html" />
+<link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html"><link rel="next" title="Kajiki XML Templates" href="xml-templates.html"><link rel="prev" title="Kajiki: Fast Templates for Python" href="index.html">
+        <link rel="prefetch" href="_static/marlin.png" as="image">
 
-    <link rel="shortcut icon" href="_static/favicon.ico"/><!-- Generated with Sphinx 8.2.3 and Furo 2024.08.06 -->
+    <link rel="shortcut icon" href="_static/favicon.ico"><!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
         <title>Kajiki Templating Basics - Kajiki 1.0.2 documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=354aac6f" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=302659d7" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
     
     
 
@@ -144,14 +145,10 @@
   </symbol>
 </svg>
 
-<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation">
-<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc">
-<label class="overlay sidebar-overlay" for="__navigation">
-  <div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-  <div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 
 <a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
 
@@ -161,8 +158,7 @@
   <header class="mobile-header">
     <div class="header-left">
       <label class="nav-overlay-icon" for="__navigation">
-        <div class="visually-hidden">Toggle site navigation sidebar</div>
-        <i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
       </label>
     </div>
     <div class="header-center">
@@ -170,8 +166,7 @@
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
-        <button class="theme-toggle">
-          <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
           <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
           <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
           <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -179,8 +174,7 @@
         </button>
       </div>
       <label class="toc-overlay-icon toc-header-icon" for="__toc">
-        <div class="visually-hidden">Toggle table of contents sidebar</div>
-        <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
       </label>
     </div>
   </header>
@@ -188,7 +182,6 @@
     <div class="sidebar-container">
       
       <div class="sidebar-sticky"><a class="sidebar-brand" href="index.html">
-  
   <div class="sidebar-logo-container">
     <img class="sidebar-logo" src="_static/marlin.png" alt="Logo"/>
   </div>
@@ -235,13 +228,12 @@
     <span class="visually-hidden">View this page</span>
   </a>
 </div><div class="edit-this-page">
-  <a class="muted-link" href="https://github.com/jackrosenthal/kajiki/edit/master/docs/templating-basics.rst" title="Edit this page">
+  <a class="muted-link" href="https://github.com/jackrosenthal/kajiki/edit/master/docs/templating-basics.rst" rel="edit" title="Edit this page">
     <svg><use href="#svg-pencil"></use></svg>
     <span class="visually-hidden">Edit this page</span>
   </a>
 </div><div class="theme-toggle-container theme-toggle-content">
-            <button class="theme-toggle">
-              <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
               <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
               <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
               <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -249,8 +241,7 @@
             </button>
           </div>
           <label class="toc-overlay-icon toc-content-icon" for="__toc">
-            <div class="visually-hidden">Toggle table of contents sidebar</div>
-            <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
           </label>
         </div>
         <article role="main" id="furo-main-content">
@@ -270,17 +261,17 @@ templates should be used when generating XML or HTML, as they provide awareness
 of well-formedness rules and proper escaping.</p>
 <p>The following is an example of a simple Kajki markup template:</p>
 <div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="cp">&lt;?python</span>
-<span class="cp">  title = &quot;A Kajiki Template&quot;</span>
-<span class="cp">  fruits = [&quot;apple&quot;, &quot;orange&quot;, &quot;kiwi&quot;]</span>
+<span class="cp">  title = "A Kajiki Template"</span>
+<span class="cp">  fruits = ["apple", "orange", "kiwi"]</span>
 <span class="cp">?&gt;</span>
 <span class="nt">&lt;html&gt;</span>
 <span class="w">  </span><span class="nt">&lt;head&gt;</span>
-<span class="w">    </span><span class="nt">&lt;title</span><span class="w"> </span><span class="na">py:content=</span><span class="s">&quot;title&quot;</span><span class="nt">&gt;</span>This<span class="w"> </span>is<span class="w"> </span>replaced.<span class="nt">&lt;/title&gt;</span>
+<span class="w">    </span><span class="nt">&lt;title</span><span class="w"> </span><span class="na">py:content=</span><span class="s">"title"</span><span class="nt">&gt;</span>This<span class="w"> </span>is<span class="w"> </span>replaced.<span class="nt">&lt;/title&gt;</span>
 <span class="w">  </span><span class="nt">&lt;/head&gt;</span>
 <span class="w">  </span><span class="nt">&lt;body&gt;</span>
 <span class="w">    </span><span class="nt">&lt;p&gt;</span>These<span class="w"> </span>are<span class="w"> </span>some<span class="w"> </span>of<span class="w"> </span>my<span class="w"> </span>favorite<span class="w"> </span>fruits:<span class="nt">&lt;/p&gt;</span>
 <span class="w">    </span><span class="nt">&lt;ul&gt;</span>
-<span class="w">      </span><span class="nt">&lt;li</span><span class="w"> </span><span class="na">py:for=</span><span class="s">&quot;fruit in fruits&quot;</span><span class="nt">&gt;</span>
+<span class="w">      </span><span class="nt">&lt;li</span><span class="w"> </span><span class="na">py:for=</span><span class="s">"fruit in fruits"</span><span class="nt">&gt;</span>
 <span class="w">        </span>I<span class="w"> </span>like<span class="w"> </span>${fruit}s
 <span class="w">      </span><span class="nt">&lt;/li&gt;</span>
 <span class="w">    </span><span class="nt">&lt;/ul&gt;</span>
@@ -351,17 +342,17 @@ text-based languages), the pattern is as follows:</p>
 </div></blockquote>
 <p>For instance:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">kajiki</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&lt;h1&gt;Hello, $name!&lt;/h1&gt;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">t</span> <span class="o">=</span> <span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">&#39;world&#39;</span><span class="p">))</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'&lt;h1&gt;Hello, $name!&lt;/h1&gt;'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">t</span> <span class="o">=</span> <span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'world'</span><span class="p">))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">t</span><span class="o">.</span><span class="n">render</span><span class="p">()</span>
-<span class="go">&#39;&lt;h1&gt;Hello, world!&lt;/h1&gt;&#39;</span>
+<span class="go">'&lt;h1&gt;Hello, world!&lt;/h1&gt;'</span>
 </pre></div>
 </div>
 <p>Using text templates is similar:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">&#39;Hello, $name!&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">t</span> <span class="o">=</span> <span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">&#39;world&#39;</span><span class="p">))</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">'Hello, $name!'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">t</span> <span class="o">=</span> <span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'world'</span><span class="p">))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">t</span><span class="o">.</span><span class="n">render</span><span class="p">()</span>
-<span class="go">&#39;Hello, world!&#39;</span>
+<span class="go">'Hello, world!'</span>
 </pre></div>
 </div>
 <p>You can also use a template loader to indirectly generate the template classes.
@@ -375,8 +366,8 @@ templates:</p>
 </div></blockquote>
 <p>Using a template loader would look similar to the following:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">loader</span> <span class="o">=</span> <span class="n">PackageLoader</span><span class="p">()</span>
-<span class="n">Template</span> <span class="o">=</span> <span class="n">loader</span><span class="o">.</span><span class="n">import_</span><span class="p">(</span><span class="s1">&#39;my.package.text.template&#39;</span><span class="p">)</span>
-<span class="n">t</span> <span class="o">=</span> <span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s1">&#39;Hello, world!&#39;</span><span class="p">)</span>
+<span class="n">Template</span> <span class="o">=</span> <span class="n">loader</span><span class="o">.</span><span class="n">import_</span><span class="p">(</span><span class="s1">'my.package.text.template'</span><span class="p">)</span>
+<span class="n">t</span> <span class="o">=</span> <span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s1">'Hello, world!'</span><span class="p">)</span>
 <span class="nb">print</span> <span class="n">t</span><span class="o">.</span><span class="n">render</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -390,27 +381,27 @@ by a dollar sign ($) and possibly enclosed in curly braces.  If the expression
 starts with a letter and contains only letters, digits, dots, and underscores,
 then the curly braces may be omitted.  In all other cases, they are required.
 For example:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&lt;em&gt;${items[0].capitalize()}&lt;/em&gt;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">items</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;first&#39;</span><span class="p">,</span> <span class="s1">&#39;second&#39;</span><span class="p">]))</span><span class="o">.</span><span class="n">render</span><span class="p">()</span>
-<span class="go">&#39;&lt;em&gt;First&lt;/em&gt;&#39;</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'&lt;em&gt;${items[0].capitalize()}&lt;/em&gt;'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">items</span><span class="o">=</span><span class="p">[</span><span class="s1">'first'</span><span class="p">,</span> <span class="s1">'second'</span><span class="p">]))</span><span class="o">.</span><span class="n">render</span><span class="p">()</span>
+<span class="go">'&lt;em&gt;First&lt;/em&gt;'</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">&#39;Maxint is $sys.maxsize&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">'Maxint is $sys.maxsize'</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">sys</span><span class="o">=</span><span class="n">sys</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">()</span>
-<span class="go">&#39;Maxint is 9223372036854775807&#39;</span>
+<span class="go">'Maxint is 9223372036854775807'</span>
 </pre></div>
 </div>
 <section id="escaping">
 <h3>Escaping<a class="headerlink" href="#escaping" title="Link to this heading">¶</a></h3>
 <p>If you need a literal dollar sign where Kajiki would normally detect an
 expression, you can simply double the dollar sign:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&lt;em&gt;$foo&lt;/em&gt;&#39;</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'&lt;em&gt;$foo&lt;/em&gt;'</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">()</span>
 <span class="gt">Traceback (most recent call last):</span>
 <span class="w">   </span><span class="c">...</span>
-<span class="gr">NameError</span>: <span class="n">global name &#39;foo&#39; is not defined</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&lt;em&gt;$$foo&lt;/em&gt;&#39;</span><span class="p">)</span>
+<span class="gr">NameError</span>: <span class="n">global name 'foo' is not defined</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'&lt;em&gt;$$foo&lt;/em&gt;'</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">()</span>
-<span class="go">&#39;&lt;em&gt;$foo&lt;/em&gt;&#39;</span>
+<span class="go">'&lt;em&gt;$foo&lt;/em&gt;'</span>
 </pre></div>
 </div>
 </section>
@@ -444,23 +435,23 @@ template’s main rendering function, so any variables defined there will not be
 accessible in functions or blocks defined elsewhere in the template.  To force
 the python block to run at ‘module-level’ in XML templates,  simply prefix the
 first line of the Python with a percent (%) sign:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;&lt;div</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'''&lt;div</span>
 <span class="gp">... </span><span class="s1">&gt;&lt;?py </span><span class="si">%i</span><span class="s1">mport os</span>
-<span class="gp">... </span><span class="s1">?&gt;&lt;py:def function=&quot;test()&quot;</span>
-<span class="gp">... </span><span class="s1">&gt;${os.path.join(&#39;a&#39;, &#39;b&#39;, &#39;c&#39;)}&lt;/py:def</span>
-<span class="gp">... </span><span class="s1">&gt;${test()}&lt;/div&gt;&#39;&#39;&#39;</span><span class="p">)</span>
+<span class="gp">... </span><span class="s1">?&gt;&lt;py:def function="test()"</span>
+<span class="gp">... </span><span class="s1">&gt;${os.path.join('a', 'b', 'c')}&lt;/py:def</span>
+<span class="gp">... </span><span class="s1">&gt;${test()}&lt;/div&gt;'''</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">()</span>
-<span class="go">&#39;&lt;div&gt;a/b/c&lt;/div&gt;&#39;</span>
+<span class="go">'&lt;div&gt;a/b/c&lt;/div&gt;'</span>
 </pre></div>
 </div>
 <p>In text templates, replace the %py directive with %py%:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;%py</span><span class="si">% i</span><span class="s1">mport os</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">TextTemplate</span><span class="p">(</span><span class="s1">'''%py</span><span class="si">% i</span><span class="s1">mport os</span>
 <span class="gp">... </span><span class="si">%d</span><span class="s1">ef test()</span>
-<span class="gp">... </span><span class="s1">${os.path.join(&#39;a&#39;,&#39;b&#39;,&#39;c&#39;)}</span><span class="se">\\</span>
+<span class="gp">... </span><span class="s1">${os.path.join('a','b','c')}</span><span class="se">\\</span>
 <span class="gp">... </span><span class="si">%e</span><span class="s1">nd</span>
-<span class="gp">... </span><span class="s1">${test()}&#39;&#39;&#39;</span><span class="p">)</span>
+<span class="gp">... </span><span class="s1">${test()}'''</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">()</span>
-<span class="go">&#39;a/b/c&#39;</span>
+<span class="go">'a/b/c'</span>
 </pre></div>
 </div>
 </section>
@@ -595,8 +586,8 @@ for more information.</p>
     </aside>
   </div>
 </div><script src="_static/documentation_options.js?v=1ed6394b"></script>
-    <script src="_static/doctools.js?v=9bcbadda"></script>
-    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
-    <script src="_static/scripts/furo.js?v=5fa4622c"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/scripts/furo.js?v=46bd48cc"></script>
     </body>
 </html>

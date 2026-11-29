@@ -1,14 +1,15 @@
 <!doctype html>
 <html class="no-js" lang="en" data-content_root="../../">
-  <head><meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width,initial-scale=1"/>
-    <meta name="color-scheme" content="light dark"><link rel="index" title="Index" href="../../genindex.html" /><link rel="search" title="Search" href="../../search.html" />
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><link rel="index" title="Index" href="../../genindex.html"><link rel="search" title="Search" href="../../search.html">
+        <link rel="prefetch" href="../../_static/marlin.png" as="image">
 
-    <link rel="shortcut icon" href="../../_static/favicon.ico"/><!-- Generated with Sphinx 8.2.3 and Furo 2024.08.06 -->
+    <link rel="shortcut icon" href="../../_static/favicon.ico"><!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
         <title>kajiki.template - Kajiki 1.0.2 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo.css?v=354aac6f" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo-extensions.css?v=302659d7" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/furo-extensions.css?v=8dab3a3b" />
     
     
 
@@ -143,14 +144,10 @@
   </symbol>
 </svg>
 
-<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation">
-<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc">
-<label class="overlay sidebar-overlay" for="__navigation">
-  <div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-  <div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 
 <a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
 
@@ -160,8 +157,7 @@
   <header class="mobile-header">
     <div class="header-left">
       <label class="nav-overlay-icon" for="__navigation">
-        <div class="visually-hidden">Toggle site navigation sidebar</div>
-        <i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
       </label>
     </div>
     <div class="header-center">
@@ -169,8 +165,7 @@
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
-        <button class="theme-toggle">
-          <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
           <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
           <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
           <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -178,8 +173,7 @@
         </button>
       </div>
       <label class="toc-overlay-icon toc-header-icon no-toc" for="__toc">
-        <div class="visually-hidden">Toggle table of contents sidebar</div>
-        <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
       </label>
     </div>
   </header>
@@ -187,7 +181,6 @@
     <div class="sidebar-container">
       
       <div class="sidebar-sticky"><a class="sidebar-brand" href="../../index.html">
-  
   <div class="sidebar-logo-container">
     <img class="sidebar-logo" src="../../_static/marlin.png" alt="Logo"/>
   </div>
@@ -229,8 +222,7 @@
         </a>
         <div class="content-icon-container">
           <div class="theme-toggle-container theme-toggle-content">
-            <button class="theme-toggle">
-              <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
               <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
               <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
               <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -238,8 +230,7 @@
             </button>
           </div>
           <label class="toc-overlay-icon toc-content-icon no-toc" for="__toc">
-            <div class="visually-hidden">Toggle table of contents sidebar</div>
-            <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
           </label>
         </div>
         <article role="main" id="furo-main-content">
@@ -268,7 +259,7 @@
 <div class="viewcode-block" id="_Template">
 <a class="viewcode-back" href="../../runtime.html#kajiki._Template">[docs]</a>
 <span class="k">class</span><span class="w"> </span><span class="nc">_Template</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Base Class for all compiled Kajiki Templates.</span>
+<span class="w">    </span><span class="sd">"""Base Class for all compiled Kajiki Templates.</span>
 
 <span class="sd">    All kajiki templates created from a :class:`kajiki.ir.TemplateNode` will</span>
 <span class="sd">    be subclasses of this class.</span>
@@ -288,7 +279,7 @@
 <span class="sd">        - ``__kj__`` which is a special object used by generated code</span>
 <span class="sd">          providing features like keeping track of py:with stack or</span>
 <span class="sd">          or the gettext function used to translate text.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="n">__methods__</span> <span class="o">=</span> <span class="p">()</span>
     <span class="n">loader</span> <span class="o">=</span> <span class="kc">None</span>
@@ -301,14 +292,14 @@
         <span class="bp">self</span><span class="o">.</span><span class="n">_context</span> <span class="o">=</span> <span class="n">context</span>
         <span class="n">base_globals</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">base_globals</span> <span class="ow">or</span> <span class="p">{}</span>
         <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span> <span class="o">=</span> <span class="p">{</span>
-            <span class="s2">&quot;local&quot;</span><span class="p">:</span> <span class="bp">self</span><span class="p">,</span>
-            <span class="s2">&quot;self&quot;</span><span class="p">:</span> <span class="bp">self</span><span class="p">,</span>
-            <span class="s2">&quot;defined&quot;</span><span class="p">:</span> <span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">,</span>
-            <span class="s2">&quot;literal&quot;</span><span class="p">:</span> <span class="n">literal</span><span class="p">,</span>
-            <span class="s2">&quot;Markup&quot;</span><span class="p">:</span> <span class="n">literal</span><span class="p">,</span>
-            <span class="s2">&quot;gettext&quot;</span><span class="p">:</span> <span class="n">i18n</span><span class="o">.</span><span class="n">gettext</span><span class="p">,</span>
-            <span class="s2">&quot;__builtins__&quot;</span><span class="p">:</span> <span class="n">__builtins__</span><span class="p">,</span>
-            <span class="s2">&quot;__kj__&quot;</span><span class="p">:</span> <span class="n">kajiki</span><span class="p">,</span>
+            <span class="s2">"local"</span><span class="p">:</span> <span class="bp">self</span><span class="p">,</span>
+            <span class="s2">"self"</span><span class="p">:</span> <span class="bp">self</span><span class="p">,</span>
+            <span class="s2">"defined"</span><span class="p">:</span> <span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">,</span>
+            <span class="s2">"literal"</span><span class="p">:</span> <span class="n">literal</span><span class="p">,</span>
+            <span class="s2">"Markup"</span><span class="p">:</span> <span class="n">literal</span><span class="p">,</span>
+            <span class="s2">"gettext"</span><span class="p">:</span> <span class="n">i18n</span><span class="o">.</span><span class="n">gettext</span><span class="p">,</span>
+            <span class="s2">"__builtins__"</span><span class="p">:</span> <span class="n">__builtins__</span><span class="p">,</span>
+            <span class="s2">"__kj__"</span><span class="p">:</span> <span class="n">kajiki</span><span class="p">,</span>
         <span class="p">}</span>
         <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">base_globals</span><span class="p">)</span>
         <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">__methods__</span><span class="p">:</span>
@@ -331,67 +322,67 @@
         <span class="bp">self</span><span class="o">.</span><span class="n">_switch_stack</span> <span class="o">=</span> <span class="p">[]</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_with_stack</span> <span class="o">=</span> <span class="p">[]</span>
         <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">context</span><span class="p">)</span>
-        <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">[</span><span class="s2">&quot;_&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">[</span><span class="s2">&quot;gettext&quot;</span><span class="p">]</span>
-        <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">[</span><span class="s2">&quot;value_of&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="o">.</span><span class="n">get</span>
+        <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">[</span><span class="s2">"_"</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">[</span><span class="s2">"gettext"</span><span class="p">]</span>
+        <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">[</span><span class="s2">"value_of"</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="o">.</span><span class="n">get</span>
 
     <span class="k">def</span><span class="w"> </span><span class="fm">__iter__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;We convert the chunk to string because it can be of any type</span>
+<span class="w">        </span><span class="sd">"""We convert the chunk to string because it can be of any type</span>
 <span class="sd">        -- after all, the template supports expressions such as ${x+y}.</span>
 <span class="sd">        Here, ``chunk`` can be the computed expression result.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">for</span> <span class="n">chunk</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">__main__</span><span class="p">():</span>
             <span class="k">yield</span> <span class="nb">str</span><span class="p">(</span><span class="n">chunk</span><span class="p">)</span>
 
 <div class="viewcode-block" id="_Template.render">
 <a class="viewcode-back" href="../../runtime.html#kajiki._Template.render">[docs]</a>
     <span class="k">def</span><span class="w"> </span><span class="nf">render</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Render the template to a string.&quot;&quot;&quot;</span>
-        <span class="k">return</span> <span class="s2">&quot;&quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span></div>
+<span class="w">        </span><span class="sd">"""Render the template to a string."""</span>
+        <span class="k">return</span> <span class="s2">""</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span></div>
 
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_gettext</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">s</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Used by the code generated by the template to translate static text&quot;&quot;&quot;</span>
-        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">[</span><span class="s2">&quot;gettext&quot;</span><span class="p">](</span><span class="n">s</span><span class="p">)</span>
+<span class="w">        </span><span class="sd">"""Used by the code generated by the template to translate static text"""</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">[</span><span class="s2">"gettext"</span><span class="p">](</span><span class="n">s</span><span class="p">)</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_push_with</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">locals_</span><span class="p">,</span> <span class="nb">vars</span><span class="p">):</span>  <span class="c1"># noqa: A002</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Enter a ``py:with`` block.</span>
+<span class="w">        </span><span class="sd">"""Enter a ``py:with`` block.</span>
 
 <span class="sd">        When a ``py:with`` block is encountered, previous values</span>
 <span class="sd">        of the variables assigned inside the ``py:with`` statement are</span>
 <span class="sd">        pushed on top of a stack by :class:`kajiki.ir.WithNode` so that</span>
 <span class="sd">        when the node is exited the previous values can be recovered.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_with_stack</span><span class="o">.</span><span class="n">append</span><span class="p">([</span><span class="n">locals_</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="p">())</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">vars</span><span class="p">])</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_pop_with</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Exists a ``py:with`` block.</span>
+<span class="w">        </span><span class="sd">"""Exists a ``py:with`` block.</span>
 
 <span class="sd">        When a ``py:with`` block is exited the values stack is popped</span>
 <span class="sd">        and the head returned to :class:`kajiki.ir.WithNode` so that</span>
 <span class="sd">        it can set any previously existing variable to its old value.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_with_stack</span><span class="o">.</span><span class="n">pop</span><span class="p">()</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_extend</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">parent</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Called when a child template extends a parent template</span>
 <span class="sd">        the first thing it does is asking the loader of the</span>
 <span class="sd">        child template to load the parent template</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">parent</span><span class="p">,</span> <span class="nb">str</span><span class="p">):</span>
             <span class="n">parent</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">loader</span><span class="o">.</span><span class="n">import_</span><span class="p">(</span><span class="n">parent</span><span class="p">)</span>
         <span class="n">p_inst</span> <span class="o">=</span> <span class="n">parent</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_context</span><span class="p">)</span>
         <span class="n">p_globals</span> <span class="o">=</span> <span class="n">p_inst</span><span class="o">.</span><span class="vm">__globals__</span>
         <span class="c1"># Find overrides</span>
         <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
-            <span class="k">if</span> <span class="n">k</span> <span class="o">==</span> <span class="s2">&quot;__main__&quot;</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">k</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
                 <span class="k">continue</span>
             <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">v</span><span class="p">,</span> <span class="n">TplFunc</span><span class="p">):</span>
                 <span class="k">continue</span>
             <span class="n">p_globals</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="o">=</span> <span class="n">v</span>
         <span class="c1"># Find inherited funcs</span>
         <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">p_inst</span><span class="o">.</span><span class="vm">__globals__</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
-            <span class="k">if</span> <span class="n">k</span> <span class="o">==</span> <span class="s2">&quot;__main__&quot;</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">k</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
                 <span class="k">continue</span>
             <span class="k">if</span> <span class="ow">not</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">v</span><span class="p">,</span> <span class="n">TplFunc</span><span class="p">):</span>
                 <span class="k">continue</span>
@@ -400,7 +391,7 @@
             <span class="k">if</span> <span class="ow">not</span> <span class="nb">hasattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">k</span><span class="p">):</span>
 
                 <span class="k">def</span><span class="w"> </span><span class="nf">_</span><span class="p">(</span><span class="n">k</span><span class="o">=</span><span class="n">k</span><span class="p">):</span>
-<span class="w">                    </span><span class="sd">&quot;&quot;&quot;Capture the &#39;k&#39; variable in a closure&quot;&quot;&quot;</span>
+<span class="w">                    </span><span class="sd">"""Capture the 'k' variable in a closure"""</span>
 
                     <span class="k">def</span><span class="w"> </span><span class="nf">trampoline</span><span class="p">(</span><span class="o">*</span><span class="n">a</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">):</span>
                         <span class="k">global</span> <span class="n">parent</span>  <span class="c1"># noqa: PLW0602</span>
@@ -409,33 +400,33 @@
                     <span class="k">return</span> <span class="n">trampoline</span>
 
                 <span class="nb">setattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">k</span><span class="p">,</span> <span class="n">TplFunc</span><span class="p">(</span><span class="n">_</span><span class="p">())</span><span class="o">.</span><span class="n">bind_instance</span><span class="p">(</span><span class="bp">self</span><span class="p">))</span>
-        <span class="n">p_globals</span><span class="p">[</span><span class="s2">&quot;child&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span>
-        <span class="n">p_globals</span><span class="p">[</span><span class="s2">&quot;local&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">p_inst</span>
-        <span class="n">p_globals</span><span class="p">[</span><span class="s2">&quot;self&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">[</span><span class="s2">&quot;self&quot;</span><span class="p">]</span>
-        <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">[</span><span class="s2">&quot;parent&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">p_inst</span>
-        <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">[</span><span class="s2">&quot;local&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span>
+        <span class="n">p_globals</span><span class="p">[</span><span class="s2">"child"</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span>
+        <span class="n">p_globals</span><span class="p">[</span><span class="s2">"local"</span><span class="p">]</span> <span class="o">=</span> <span class="n">p_inst</span>
+        <span class="n">p_globals</span><span class="p">[</span><span class="s2">"self"</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">[</span><span class="s2">"self"</span><span class="p">]</span>
+        <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">[</span><span class="s2">"parent"</span><span class="p">]</span> <span class="o">=</span> <span class="n">p_inst</span>
+        <span class="bp">self</span><span class="o">.</span><span class="vm">__globals__</span><span class="p">[</span><span class="s2">"local"</span><span class="p">]</span> <span class="o">=</span> <span class="bp">self</span>
         <span class="k">return</span> <span class="n">p_inst</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_push_switch</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">expr</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Enter a ``py:switch`` block.</span>
+<span class="w">        </span><span class="sd">"""Enter a ``py:switch`` block.</span>
 
 <span class="sd">        Pushes provided value on the stack used</span>
 <span class="sd">        to check ``py:case`` statements against.</span>
 
 <span class="sd">        Calling :meth:`._pop_switch` will exit the switch block.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_switch_stack</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">expr</span><span class="p">)</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_pop_switch</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Exit current ``py:switch`` block.</span>
+<span class="w">        </span><span class="sd">"""Exit current ``py:switch`` block.</span>
 
 <span class="sd">        Pops current value from the stack used</span>
 <span class="sd">        to check ``py:case`` statements against.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_switch_stack</span><span class="o">.</span><span class="n">pop</span><span class="p">()</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_case</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">obj</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Check against current ``py:switch`` value.&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Check against current ``py:switch`` value."""</span>
         <span class="k">return</span> <span class="n">obj</span> <span class="o">==</span> <span class="bp">self</span><span class="o">.</span><span class="n">_switch_stack</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_import</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">alias</span><span class="p">,</span> <span class="n">gbls</span><span class="p">):</span>
@@ -453,33 +444,33 @@
         <span class="k">return</span> <span class="n">r</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_escape</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Returns the given HTML with ampersands, carets and quotes encoded.&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Returns the given HTML with ampersands, carets and quotes encoded."""</span>
         <span class="k">if</span> <span class="n">value</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">flattener</span><span class="p">):</span>
             <span class="k">return</span> <span class="n">value</span>
-        <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="s2">&quot;__html__&quot;</span><span class="p">):</span>
+        <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="s2">"__html__"</span><span class="p">):</span>
             <span class="k">return</span> <span class="n">value</span><span class="o">.</span><span class="n">__html__</span><span class="p">()</span>
         <span class="n">uval</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
         <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_re_escape</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="n">uval</span><span class="p">):</span>  <span class="c1"># Scan the string before working.</span>
             <span class="c1"># stdlib escape() is inconsistent between Python 2 and Python 3.</span>
-            <span class="c1"># In 3, html.escape() translates the single quote to &#39;&amp;#39;&#39;</span>
+            <span class="c1"># In 3, html.escape() translates the single quote to '&amp;#39;'</span>
             <span class="c1"># In 2.6 and 2.7, cgi.escape() does not touch the single quote.</span>
             <span class="c1"># Preserve our tests and Kajiki behaviour across Python versions:</span>
-            <span class="k">return</span> <span class="n">uval</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot;&amp;&quot;</span><span class="p">,</span> <span class="s2">&quot;&amp;amp;&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot;&lt;&quot;</span><span class="p">,</span> <span class="s2">&quot;&amp;lt;&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot;&gt;&quot;</span><span class="p">,</span> <span class="s2">&quot;&amp;gt;&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">&#39;&quot;&#39;</span><span class="p">,</span> <span class="s2">&quot;&amp;quot;&quot;</span><span class="p">)</span>
-            <span class="c1"># .replace(&quot;&#39;&quot;, &#39;&amp;#39;&#39;))</span>
-            <span class="c1"># Above we do NOT escape the single quote; we don&#39;t need it because</span>
+            <span class="k">return</span> <span class="n">uval</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"&amp;"</span><span class="p">,</span> <span class="s2">"&amp;amp;"</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"&lt;"</span><span class="p">,</span> <span class="s2">"&amp;lt;"</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"&gt;"</span><span class="p">,</span> <span class="s2">"&amp;gt;"</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'"'</span><span class="p">,</span> <span class="s2">"&amp;quot;"</span><span class="p">)</span>
+            <span class="c1"># .replace("'", '&amp;#39;'))</span>
+            <span class="c1"># Above we do NOT escape the single quote; we don't need it because</span>
             <span class="c1"># all HTML attributes are double-quoted in our output.</span>
         <span class="k">return</span> <span class="n">uval</span>
 
-    <span class="n">_re_escape</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="sa">r</span><span class="s1">&#39;&amp;|&lt;|&gt;|&quot;&#39;</span><span class="p">)</span>
+    <span class="n">_re_escape</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="sa">r</span><span class="s1">'&amp;|&lt;|&gt;|"'</span><span class="p">)</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_render_attrs</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">attrs</span><span class="p">,</span> <span class="n">mode</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Render tag attributes in key=&quot;value&quot; format.</span>
+<span class="w">        </span><span class="sd">"""Render tag attributes in key="value" format.</span>
 
 <span class="sd">        A :class:`kajiki.ir.AttrsNode` will generate</span>
 <span class="sd">        code that in fact leads to this function to generate</span>
 <span class="sd">        the html for tag attributes.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
-        <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">attrs</span><span class="p">,</span> <span class="s2">&quot;items&quot;</span><span class="p">):</span>
+<span class="sd">        """</span>
+        <span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">attrs</span><span class="p">,</span> <span class="s2">"items"</span><span class="p">):</span>
             <span class="n">attrs</span> <span class="o">=</span> <span class="n">attrs</span><span class="o">.</span><span class="n">items</span><span class="p">()</span>
         <span class="k">if</span> <span class="n">attrs</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
             <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">attrs</span><span class="p">):</span>
@@ -487,10 +478,10 @@
                     <span class="n">v</span> <span class="o">=</span> <span class="n">k</span> <span class="k">if</span> <span class="n">v</span> <span class="k">else</span> <span class="kc">None</span>  <span class="c1"># noqa: PLW2901</span>
                 <span class="k">if</span> <span class="n">v</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
                     <span class="k">continue</span>
-                <span class="k">if</span> <span class="n">mode</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">&quot;html&quot;</span><span class="p">)</span> <span class="ow">and</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">HTML_EMPTY_ATTRS</span><span class="p">:</span>
-                    <span class="k">yield</span> <span class="s2">&quot; &quot;</span> <span class="o">+</span> <span class="n">k</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span>
+                <span class="k">if</span> <span class="n">mode</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">"html"</span><span class="p">)</span> <span class="ow">and</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">HTML_EMPTY_ATTRS</span><span class="p">:</span>
+                    <span class="k">yield</span> <span class="s2">" "</span> <span class="o">+</span> <span class="n">k</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span>
                 <span class="k">else</span><span class="p">:</span>
-                    <span class="k">yield</span> <span class="sa">f</span><span class="s1">&#39; </span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s1">=&quot;</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_escape</span><span class="p">(</span><span class="n">v</span><span class="p">)</span><span class="si">}</span><span class="s1">&quot;&#39;</span>
+                    <span class="k">yield</span> <span class="sa">f</span><span class="s1">' </span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s1">="</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_escape</span><span class="p">(</span><span class="n">v</span><span class="p">)</span><span class="si">}</span><span class="s1">"'</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_collect</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">it</span><span class="p">):</span>
         <span class="n">result</span> <span class="o">=</span> <span class="p">[]</span>
@@ -502,7 +493,7 @@
             <span class="k">else</span><span class="p">:</span>
                 <span class="n">result</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">part</span><span class="p">))</span>
         <span class="k">if</span> <span class="n">result</span><span class="p">:</span>
-            <span class="k">return</span> <span class="s2">&quot;&quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">result</span><span class="p">)</span>
+            <span class="k">return</span> <span class="s2">""</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">result</span><span class="p">)</span>
         <span class="k">return</span> <span class="kc">None</span>
 
     <span class="nd">@classmethod</span>
@@ -513,14 +504,14 @@
 <div class="viewcode-block" id="_Template.defined">
 <a class="viewcode-back" href="../../runtime.html#kajiki._Template.defined">[docs]</a>
     <span class="k">def</span><span class="w"> </span><span class="nf">defined</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Check if a variable was provided to the template or not&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Check if a variable was provided to the template or not"""</span>
         <span class="k">return</span> <span class="n">name</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_context</span></div>
 </div>
 
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">Template</span><span class="p">(</span><span class="n">ns</span><span class="p">):</span>  <span class="c1"># noqa: N802</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Creates a :class:`._Template` subclass from an entity with ``exposed`` functions.</span>
+<span class="w">    </span><span class="sd">"""Creates a :class:`._Template` subclass from an entity with ``exposed`` functions.</span>
 
 <span class="sd">    Kajiki uses classes as containers of the exposed functions for convenience,</span>
 <span class="sd">    but any object that can have the functions as attributes works.</span>
@@ -531,26 +522,26 @@
 <span class="sd">        class Example:</span>
 <span class="sd">            @kajiki.expose</span>
 <span class="sd">            def __main__():</span>
-<span class="sd">                yield &quot;Hi&quot;</span>
+<span class="sd">                yield "Hi"</span>
 
 
 <span class="sd">        t = kajiki.Template(Example)</span>
 <span class="sd">        output = t().render()</span>
 
 <span class="sd">        print(output)</span>
-<span class="sd">        &quot;Hi&quot;</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">        "Hi"</span>
+<span class="sd">    """</span>
     <span class="n">dct</span> <span class="o">=</span> <span class="p">{}</span>
-    <span class="n">methods</span> <span class="o">=</span> <span class="n">dct</span><span class="p">[</span><span class="s2">&quot;__methods__&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">methods</span> <span class="o">=</span> <span class="n">dct</span><span class="p">[</span><span class="s2">"__methods__"</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
     <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="nb">dir</span><span class="p">(</span><span class="n">ns</span><span class="p">):</span>
         <span class="n">value</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">ns</span><span class="p">,</span> <span class="n">name</span><span class="p">)</span>
-        <span class="k">if</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="s2">&quot;exposed&quot;</span><span class="p">,</span> <span class="kc">False</span><span class="p">):</span>
-            <span class="n">methods</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">name</span><span class="p">,</span> <span class="n">TplFunc</span><span class="p">(</span><span class="nb">getattr</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="s2">&quot;__func__&quot;</span><span class="p">,</span> <span class="n">value</span><span class="p">))))</span>
+        <span class="k">if</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="s2">"exposed"</span><span class="p">,</span> <span class="kc">False</span><span class="p">):</span>
+            <span class="n">methods</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">name</span><span class="p">,</span> <span class="n">TplFunc</span><span class="p">(</span><span class="nb">getattr</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="s2">"__func__"</span><span class="p">,</span> <span class="n">value</span><span class="p">))))</span>
     <span class="k">return</span> <span class="nb">type</span><span class="p">(</span><span class="n">ns</span><span class="o">.</span><span class="vm">__name__</span><span class="p">,</span> <span class="p">(</span><span class="n">_Template</span><span class="p">,),</span> <span class="n">dct</span><span class="p">)</span>
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">from_ir</span><span class="p">(</span><span class="n">ir_node</span><span class="p">,</span> <span class="n">base_globals</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Creates a template class from Intermediate Representation TemplateNode.</span>
+<span class="w">    </span><span class="sd">"""Creates a template class from Intermediate Representation TemplateNode.</span>
 
 <span class="sd">    This actually creates the class defined by the TemplateNode by executing</span>
 <span class="sd">    its code and returns a subclass of it.</span>
@@ -558,26 +549,26 @@
 
 <span class="sd">    It is possible to use `base_globals` to set context values</span>
 <span class="sd">    or replace default ones</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="k">if</span> <span class="n">base_globals</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
         <span class="n">base_globals</span> <span class="o">=</span> <span class="p">{}</span>
     <span class="n">py_lines</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">generate_python</span><span class="p">(</span><span class="n">ir_node</span><span class="p">))</span>
-    <span class="n">py_text</span> <span class="o">=</span> <span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">str</span><span class="p">,</span> <span class="n">py_lines</span><span class="p">))</span>
+    <span class="n">py_text</span> <span class="o">=</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">str</span><span class="p">,</span> <span class="n">py_lines</span><span class="p">))</span>
     <span class="n">py_linenos</span> <span class="o">=</span> <span class="p">[]</span>
     <span class="n">last_lineno</span> <span class="o">=</span> <span class="mi">0</span>
     <span class="n">py_lineno</span> <span class="o">=</span> <span class="mi">1</span>
     <span class="k">for</span> <span class="n">line</span> <span class="ow">in</span> <span class="n">py_lines</span><span class="p">:</span>
         <span class="n">lno</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">last_lineno</span><span class="p">,</span> <span class="n">line</span><span class="o">.</span><span class="n">_lineno</span> <span class="ow">or</span> <span class="mi">0</span><span class="p">)</span>  <span class="c1"># noqa: SLF001</span>
-        <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">line</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+        <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">line</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
             <span class="n">py_linenos</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">py_lineno</span><span class="p">,</span> <span class="n">lno</span><span class="p">))</span>
             <span class="n">py_lineno</span> <span class="o">+=</span> <span class="mi">1</span>
         <span class="n">last_lineno</span> <span class="o">=</span> <span class="n">lno</span>
-    <span class="n">dct</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;kajiki&quot;</span><span class="p">:</span> <span class="n">kajiki</span><span class="p">}</span>
+    <span class="n">dct</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"kajiki"</span><span class="p">:</span> <span class="n">kajiki</span><span class="p">}</span>
     <span class="k">try</span><span class="p">:</span>
         <span class="n">exec</span><span class="p">(</span><span class="n">py_text</span><span class="p">,</span> <span class="n">dct</span><span class="p">)</span>  <span class="c1"># noqa: S102</span>
     <span class="k">except</span> <span class="p">(</span><span class="ne">SyntaxError</span><span class="p">,</span> <span class="ne">IndentationError</span><span class="p">)</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>  <span class="c1"># pragma no cover</span>
         <span class="k">raise</span> <span class="n">KajikiSyntaxError</span><span class="p">(</span><span class="n">e</span><span class="o">.</span><span class="n">msg</span><span class="p">,</span> <span class="n">py_text</span><span class="p">,</span> <span class="n">e</span><span class="o">.</span><span class="n">filename</span><span class="p">,</span> <span class="n">e</span><span class="o">.</span><span class="n">lineno</span><span class="p">,</span> <span class="n">e</span><span class="o">.</span><span class="n">offset</span><span class="p">)</span> <span class="kn">from</span><span class="w"> </span><span class="nn">e</span>
-    <span class="n">tpl</span> <span class="o">=</span> <span class="n">dct</span><span class="p">[</span><span class="s2">&quot;template&quot;</span><span class="p">]</span>
+    <span class="n">tpl</span> <span class="o">=</span> <span class="n">dct</span><span class="p">[</span><span class="s2">"template"</span><span class="p">]</span>
     <span class="n">tpl</span><span class="o">.</span><span class="n">base_globals</span> <span class="o">=</span> <span class="n">base_globals</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
     <span class="n">tpl</span><span class="o">.</span><span class="n">base_globals</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">dct</span><span class="p">)</span>
     <span class="n">tpl</span><span class="o">.</span><span class="n">py_text</span> <span class="o">=</span> <span class="n">py_text</span>
@@ -587,7 +578,7 @@
 
 
 <span class="k">class</span><span class="w"> </span><span class="nc">TplFunc</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;A template function attached to a _Template.</span>
+<span class="w">    </span><span class="sd">"""A template function attached to a _Template.</span>
 
 <span class="sd">    By default template functions (ie: __main__) depends</span>
 <span class="sd">    on variables like ``self``, ``local`` and so on which</span>
@@ -595,7 +586,7 @@
 
 <span class="sd">    This is used by :meth:`.Template` to create a new</span>
 <span class="sd">    ``_Template`` with the attached functions.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">func</span><span class="p">,</span> <span class="n">inst</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">_func</span> <span class="o">=</span> <span class="n">func</span>
@@ -607,8 +598,8 @@
 
     <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>  <span class="c1"># pragma no cover</span>
         <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_inst</span><span class="p">:</span>
-            <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;&lt;bound tpl_function </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_func</span><span class="o">.</span><span class="vm">__name__</span><span class="si">!r}</span><span class="s2"> of </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_inst</span><span class="si">!r}</span><span class="s2">&gt;&quot;</span>
-        <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;&lt;unbound tpl_function </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_func</span><span class="o">.</span><span class="vm">__name__</span><span class="si">!r}</span><span class="s2">&gt;&quot;</span>
+            <span class="k">return</span> <span class="sa">f</span><span class="s2">"&lt;bound tpl_function </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_func</span><span class="o">.</span><span class="vm">__name__</span><span class="si">!r}</span><span class="s2"> of </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_inst</span><span class="si">!r}</span><span class="s2">&gt;"</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"&lt;unbound tpl_function </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_func</span><span class="o">.</span><span class="vm">__name__</span><span class="si">!r}</span><span class="s2">&gt;"</span>
 
     <span class="k">def</span><span class="w"> </span><span class="fm">__call__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
         <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_bound_func</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
@@ -616,9 +607,9 @@
         <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">_bound_func</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_bind_globals</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="nb">globals</span><span class="p">):</span>  <span class="c1"># noqa: A002</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Return a function which has the globals dict set to &#39;globals&#39;</span>
-<span class="sd">        and which flattens the result of self._func&#39;.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Return a function which has the globals dict set to 'globals'</span>
+<span class="sd">        and which flattens the result of self._func'.</span>
+<span class="sd">        """</span>
         <span class="n">func</span> <span class="o">=</span> <span class="n">types</span><span class="o">.</span><span class="n">FunctionType</span><span class="p">(</span>
             <span class="bp">self</span><span class="o">.</span><span class="n">_func</span><span class="o">.</span><span class="vm">__code__</span><span class="p">,</span>
             <span class="nb">globals</span><span class="p">,</span>
@@ -678,19 +669,19 @@
         <span class="n">code</span><span class="o">.</span><span class="n">co_varnames</span><span class="p">,</span>
         <span class="n">filename</span><span class="p">,</span>
         <span class="n">code</span><span class="o">.</span><span class="n">co_name</span><span class="p">,</span>
-        <span class="n">code</span><span class="o">.</span><span class="n">co_qualname</span> <span class="k">if</span> <span class="n">version_info</span> <span class="o">&gt;=</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">11</span><span class="p">)</span> <span class="k">else</span> <span class="s2">&quot;REMOVE&quot;</span><span class="p">,</span>
+        <span class="n">code</span><span class="o">.</span><span class="n">co_qualname</span> <span class="k">if</span> <span class="n">version_info</span> <span class="o">&gt;=</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">11</span><span class="p">)</span> <span class="k">else</span> <span class="s2">"REMOVE"</span><span class="p">,</span>
         <span class="n">firstlineno</span><span class="p">,</span>
         <span class="n">lnotab</span><span class="p">,</span>  <span class="c1"># linetable for &gt;=3.11 and lnotab for &lt;3.11</span>
-        <span class="n">code</span><span class="o">.</span><span class="n">co_exceptiontable</span> <span class="k">if</span> <span class="n">version_info</span> <span class="o">&gt;=</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">11</span><span class="p">)</span> <span class="k">else</span> <span class="s2">&quot;REMOVE&quot;</span><span class="p">,</span>
+        <span class="n">code</span><span class="o">.</span><span class="n">co_exceptiontable</span> <span class="k">if</span> <span class="n">version_info</span> <span class="o">&gt;=</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">11</span><span class="p">)</span> <span class="k">else</span> <span class="s2">"REMOVE"</span><span class="p">,</span>
         <span class="n">code</span><span class="o">.</span><span class="n">co_freevars</span><span class="p">,</span>
         <span class="n">code</span><span class="o">.</span><span class="n">co_cellvars</span><span class="p">,</span>
     <span class="p">)</span>
-    <span class="k">return</span> <span class="n">types</span><span class="o">.</span><span class="n">CodeType</span><span class="p">(</span><span class="o">*</span><span class="p">(</span><span class="n">arg</span> <span class="k">for</span> <span class="n">arg</span> <span class="ow">in</span> <span class="n">code_args</span> <span class="k">if</span> <span class="n">arg</span> <span class="o">!=</span> <span class="s2">&quot;REMOVE&quot;</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">types</span><span class="o">.</span><span class="n">CodeType</span><span class="p">(</span><span class="o">*</span><span class="p">(</span><span class="n">arg</span> <span class="k">for</span> <span class="n">arg</span> <span class="ow">in</span> <span class="n">code_args</span> <span class="k">if</span> <span class="n">arg</span> <span class="o">!=</span> <span class="s2">"REMOVE"</span><span class="p">))</span>
 
 
 <span class="k">class</span><span class="w"> </span><span class="nc">KajikiTemplateError</span><span class="p">(</span><span class="ne">Exception</span><span class="p">):</span>
     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">msg</span><span class="p">,</span> <span class="n">source</span><span class="p">,</span> <span class="n">filename</span><span class="p">,</span> <span class="n">linen</span><span class="p">,</span> <span class="n">coln</span><span class="p">):</span>
-        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;[</span><span class="si">{</span><span class="n">filename</span><span class="si">}</span><span class="s2">:</span><span class="si">{</span><span class="n">linen</span><span class="si">}</span><span class="s2">] </span><span class="si">{</span><span class="n">msg</span><span class="si">}</span><span class="se">\n</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_get_source_snippet</span><span class="p">(</span><span class="n">source</span><span class="p">,</span><span class="w"> </span><span class="n">linen</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="sa">f</span><span class="s2">"[</span><span class="si">{</span><span class="n">filename</span><span class="si">}</span><span class="s2">:</span><span class="si">{</span><span class="n">linen</span><span class="si">}</span><span class="s2">] </span><span class="si">{</span><span class="n">msg</span><span class="si">}</span><span class="se">\n</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_get_source_snippet</span><span class="p">(</span><span class="n">source</span><span class="p">,</span><span class="w"> </span><span class="n">linen</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">filename</span> <span class="o">=</span> <span class="n">filename</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">linenum</span> <span class="o">=</span> <span class="n">linen</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">colnum</span> <span class="o">=</span> <span class="n">coln</span>
@@ -705,9 +696,9 @@
         <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">lineno</span> <span class="o">-</span> <span class="mi">2</span><span class="p">,</span> <span class="n">lineno</span> <span class="o">+</span> <span class="mi">2</span><span class="p">):</span>
             <span class="k">if</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">i</span> <span class="o">&lt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">lines</span><span class="p">):</span>
                 <span class="n">parts</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>  <span class="c1"># noqa: PERF401</span>
-                    <span class="s2">&quot;</span><span class="se">\t</span><span class="s2"> </span><span class="si">{arrow}</span><span class="s2"> </span><span class="si">{src}</span><span class="se">\n</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">arrow</span><span class="o">=</span><span class="s2">&quot;--&gt;&quot;</span> <span class="k">if</span> <span class="n">i</span> <span class="o">==</span> <span class="n">lineno</span> <span class="k">else</span> <span class="s2">&quot;   &quot;</span><span class="p">,</span> <span class="n">src</span><span class="o">=</span><span class="n">lines</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+                    <span class="s2">"</span><span class="se">\t</span><span class="s2"> </span><span class="si">{arrow}</span><span class="s2"> </span><span class="si">{src}</span><span class="se">\n</span><span class="s2">"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">arrow</span><span class="o">=</span><span class="s2">"--&gt;"</span> <span class="k">if</span> <span class="n">i</span> <span class="o">==</span> <span class="n">lineno</span> <span class="k">else</span> <span class="s2">"   "</span><span class="p">,</span> <span class="n">src</span><span class="o">=</span><span class="n">lines</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
                 <span class="p">)</span>
-        <span class="k">return</span> <span class="s2">&quot;&quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">parts</span><span class="p">)</span>
+        <span class="k">return</span> <span class="s2">""</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">parts</span><span class="p">)</span>
 
 
 <span class="k">class</span><span class="w"> </span><span class="nc">KajikiSyntaxError</span><span class="p">(</span><span class="n">KajikiTemplateError</span><span class="p">):</span>
@@ -745,8 +736,8 @@
     </aside>
   </div>
 </div><script src="../../_static/documentation_options.js?v=1ed6394b"></script>
-    <script src="../../_static/doctools.js?v=9bcbadda"></script>
-    <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
-    <script src="../../_static/scripts/furo.js?v=5fa4622c"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/scripts/furo.js?v=46bd48cc"></script>
     </body>
 </html>

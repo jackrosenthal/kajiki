@@ -1,15 +1,16 @@
 <!doctype html>
 <html class="no-js" lang="en" data-content_root="./">
-  <head><meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="genindex.html" /><link rel="search" title="Search" href="search.html" /><link rel="next" title="Kajiki Text Templates" href="text-templates.html" /><link rel="prev" title="Kajiki Templating Basics" href="templating-basics.html" />
+<link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html"><link rel="next" title="Kajiki Text Templates" href="text-templates.html"><link rel="prev" title="Kajiki Templating Basics" href="templating-basics.html">
+        <link rel="prefetch" href="_static/marlin.png" as="image">
 
-    <link rel="shortcut icon" href="_static/favicon.ico"/><!-- Generated with Sphinx 8.2.3 and Furo 2024.08.06 -->
+    <link rel="shortcut icon" href="_static/favicon.ico"><!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
         <title>Kajiki XML Templates - Kajiki 1.0.2 documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=354aac6f" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=302659d7" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
     
     
 
@@ -144,14 +145,10 @@
   </symbol>
 </svg>
 
-<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation">
-<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc">
-<label class="overlay sidebar-overlay" for="__navigation">
-  <div class="visually-hidden">Hide navigation sidebar</div>
-</label>
-<label class="overlay toc-overlay" for="__toc">
-  <div class="visually-hidden">Hide table of contents sidebar</div>
-</label>
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
 
 <a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
 
@@ -161,8 +158,7 @@
   <header class="mobile-header">
     <div class="header-left">
       <label class="nav-overlay-icon" for="__navigation">
-        <div class="visually-hidden">Toggle site navigation sidebar</div>
-        <i class="icon"><svg><use href="#svg-menu"></use></svg></i>
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
       </label>
     </div>
     <div class="header-center">
@@ -170,8 +166,7 @@
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
-        <button class="theme-toggle">
-          <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
           <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
           <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
           <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -179,8 +174,7 @@
         </button>
       </div>
       <label class="toc-overlay-icon toc-header-icon" for="__toc">
-        <div class="visually-hidden">Toggle table of contents sidebar</div>
-        <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
       </label>
     </div>
   </header>
@@ -188,7 +182,6 @@
     <div class="sidebar-container">
       
       <div class="sidebar-sticky"><a class="sidebar-brand" href="index.html">
-  
   <div class="sidebar-logo-container">
     <img class="sidebar-logo" src="_static/marlin.png" alt="Logo"/>
   </div>
@@ -235,13 +228,12 @@
     <span class="visually-hidden">View this page</span>
   </a>
 </div><div class="edit-this-page">
-  <a class="muted-link" href="https://github.com/jackrosenthal/kajiki/edit/master/docs/xml-templates.rst" title="Edit this page">
+  <a class="muted-link" href="https://github.com/jackrosenthal/kajiki/edit/master/docs/xml-templates.rst" rel="edit" title="Edit this page">
     <svg><use href="#svg-pencil"></use></svg>
     <span class="visually-hidden">Edit this page</span>
   </a>
 </div><div class="theme-toggle-container theme-toggle-content">
-            <button class="theme-toggle">
-              <div class="visually-hidden">Toggle Light / Dark / Auto color theme</div>
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
               <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
               <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
               <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -249,8 +241,7 @@
             </button>
           </div>
           <label class="toc-overlay-icon toc-content-icon" for="__toc">
-            <div class="visually-hidden">Toggle table of contents sidebar</div>
-            <i class="icon"><svg><use href="#svg-toc"></use></svg></i>
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
           </label>
         </div>
         <article role="main" id="furo-main-content">
@@ -268,20 +259,20 @@ code in templates.</p>
 <p>Although Kajiki XML templates must be well-formed XML documents, Kajiki is capable of
 rendering HTML or XML.  By default, Kajiki will inspect the doctype of the
 template to determine how to render:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">tpl_text</span> <span class="o">=</span> <span class="s1">&#39;&#39;&#39;&lt;!DOCTYPE html&gt;</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">tpl_text</span> <span class="o">=</span> <span class="s1">'''&lt;!DOCTYPE html&gt;</span>
 <span class="gp">... </span><span class="s1">&lt;html&gt;</span>
 <span class="gp">... </span><span class="s1">    &lt;head&gt;&lt;!-- Some stuff here --&gt;&lt;/head&gt;</span>
 <span class="gp">... </span><span class="s1">    &lt;body&gt;</span>
 <span class="gp">... </span><span class="s1">        &lt;form&gt;</span>
-<span class="gp">... </span><span class="s1">            &lt;input type=&quot;checkbox&quot; checked=&quot;checked&quot;/&gt;</span>
+<span class="gp">... </span><span class="s1">            &lt;input type="checkbox" checked="checked"/&gt;</span>
 <span class="gp">... </span><span class="s1">            &lt;select&gt;</span>
-<span class="gp">... </span><span class="s1">                &lt;option selected=&quot;selected&quot;&gt;One&lt;/option&gt;</span>
+<span class="gp">... </span><span class="s1">                &lt;option selected="selected"&gt;One&lt;/option&gt;</span>
 <span class="gp">... </span><span class="s1">                &lt;option&gt;Two&lt;/option&gt;</span>
 <span class="gp">... </span><span class="s1">                &lt;option&gt;Three&lt;/option&gt;</span>
 <span class="gp">... </span><span class="s1">            &lt;/select&gt;</span>
 <span class="gp">... </span><span class="s1">        &lt;/form&gt;</span>
 <span class="gp">... </span><span class="s1">    &lt;/body&gt;</span>
-<span class="gp">... </span><span class="s1">&lt;/html&gt;&#39;&#39;&#39;</span>
+<span class="gp">... </span><span class="s1">&lt;/html&gt;'''</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">kajiki</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="n">tpl_text</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">()</span><span class="o">.</span><span class="n">strip</span><span class="p">())</span>
@@ -290,7 +281,7 @@ template to determine how to render:</p>
 <span class="go">    &lt;head&gt;&lt;!--  Some stuff here  --&gt;&lt;/head&gt;</span>
 <span class="go">    &lt;body&gt;</span>
 <span class="go">        &lt;form&gt;</span>
-<span class="go">            &lt;input checked type=&quot;checkbox&quot;&gt;</span>
+<span class="go">            &lt;input checked type="checkbox"&gt;</span>
 <span class="go">            &lt;select&gt;</span>
 <span class="go">                &lt;option selected&gt;One&lt;/option&gt;</span>
 <span class="go">                &lt;option&gt;Two&lt;/option&gt;</span>
@@ -299,17 +290,17 @@ template to determine how to render:</p>
 <span class="go">        &lt;/form&gt;</span>
 <span class="go">    &lt;/body&gt;</span>
 <span class="go">&lt;/html&gt;</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="c1"># If we want to override the detected type, we can pass a &#39;mode&#39; param</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="n">tpl_text</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s1">&#39;xml&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="c1"># If we want to override the detected type, we can pass a 'mode' param</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="n">tpl_text</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s1">'xml'</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">()</span><span class="o">.</span><span class="n">strip</span><span class="p">())</span>
 <span class="go">&lt;!DOCTYPE html&gt;</span>
 <span class="go">&lt;html&gt;</span>
 <span class="go">    &lt;head&gt;&lt;!--  Some stuff here  --&gt;&lt;/head&gt;</span>
 <span class="go">    &lt;body&gt;</span>
 <span class="go">        &lt;form&gt;</span>
-<span class="go">            &lt;input checked=&quot;checked&quot; type=&quot;checkbox&quot;/&gt;</span>
+<span class="go">            &lt;input checked="checked" type="checkbox"/&gt;</span>
 <span class="go">            &lt;select&gt;</span>
-<span class="go">                &lt;option selected=&quot;selected&quot;&gt;One&lt;/option&gt;</span>
+<span class="go">                &lt;option selected="selected"&gt;One&lt;/option&gt;</span>
 <span class="go">                &lt;option&gt;Two&lt;/option&gt;</span>
 <span class="go">                &lt;option&gt;Three&lt;/option&gt;</span>
 <span class="go">            &lt;/select&gt;</span>
@@ -318,15 +309,15 @@ template to determine how to render:</p>
 <span class="go">&lt;/html&gt;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="c1"># We can also omit the generated DOCTYPE by specifying the template</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="c1"># is a fragment</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="n">tpl_text</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s1">&#39;xml&#39;</span><span class="p">,</span> <span class="n">is_fragment</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="n">tpl_text</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s1">'xml'</span><span class="p">,</span> <span class="n">is_fragment</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">()</span><span class="o">.</span><span class="n">strip</span><span class="p">())</span>
 <span class="go">&lt;html&gt;</span>
 <span class="go">    &lt;head&gt;&lt;!--  Some stuff here  --&gt;&lt;/head&gt;</span>
 <span class="go">    &lt;body&gt;</span>
 <span class="go">        &lt;form&gt;</span>
-<span class="go">            &lt;input checked=&quot;checked&quot; type=&quot;checkbox&quot;/&gt;</span>
+<span class="go">            &lt;input checked="checked" type="checkbox"/&gt;</span>
 <span class="go">            &lt;select&gt;</span>
-<span class="go">                &lt;option selected=&quot;selected&quot;&gt;One&lt;/option&gt;</span>
+<span class="go">                &lt;option selected="selected"&gt;One&lt;/option&gt;</span>
 <span class="go">                &lt;option&gt;Two&lt;/option&gt;</span>
 <span class="go">                &lt;option&gt;Three&lt;/option&gt;</span>
 <span class="go">            &lt;/select&gt;</span>
@@ -340,10 +331,10 @@ template to determine how to render:</p>
 <p>In Kajiki, you can use normal XML comments, and the comments will exist in the
 generated markup.  If you wish the comments to be removed before rendering the
 document, you can begin the comment with the syntax <cite>&lt;!–!</cite> instead of <cite>&lt;!–</cite>:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;&lt;div&gt;</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'''&lt;div&gt;</span>
 <span class="gp">... </span><span class="s1">&lt;!-- This comment is preserved.</span>
 <span class="gp">... </span><span class="s1">--&gt;&lt;!--! This comment is stripped. --&gt;</span>
-<span class="gp">... </span><span class="s1">&lt;/div&gt;&#39;&#39;&#39;</span><span class="p">)</span>
+<span class="gp">... </span><span class="s1">&lt;/div&gt;'''</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;div&gt;</span>
 <span class="go">&lt;!--  This comment is preserved.</span>
@@ -356,29 +347,29 @@ document, you can begin the comment with the syntax <cite>&lt;!–!</cite> inste
 <section id="basic-expressions">
 <h2>Basic Expressions<a class="headerlink" href="#basic-expressions" title="Link to this heading">¶</a></h2>
 <p>Let’s start with a hello world template:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&lt;div&gt;Hello, $name!&lt;/div&gt;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">&#39;world&#39;</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'&lt;div&gt;Hello, $name!&lt;/div&gt;'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'world'</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;div&gt;Hello, world!&lt;/div&gt;</span>
 </pre></div>
 </div>
 <p>By default, the $-syntax picks up any identifiers following it, as well as any
 periods.  If you want something more explicit, use the extended expression form
 as follows:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&lt;div&gt;Hello, 2+2 is ${2+2}&lt;/div&gt;&#39;</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'&lt;div&gt;Hello, 2+2 is ${2+2}&lt;/div&gt;'</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;div&gt;Hello, 2+2 is 4&lt;/div&gt;</span>
 </pre></div>
 </div>
 <p>If you wish to include a literal $, simply double it:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&lt;div&gt;The price is $$$</span><span class="si">{price}</span><span class="s1">&lt;/div&gt;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">price</span><span class="o">=</span><span class="s1">&#39;5.00&#39;</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'&lt;div&gt;The price is $$$</span><span class="si">{price}</span><span class="s1">&lt;/div&gt;'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">price</span><span class="o">=</span><span class="s1">'5.00'</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;div&gt;The price is $5.00&lt;/div&gt;</span>
 </pre></div>
 </div>
 <p>You can also include expressions in template attributes:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&lt;div id=&quot;$foo&quot;&gt;Bar&lt;/div&gt;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">foo</span><span class="o">=</span><span class="s1">&#39;baz&#39;</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
-<span class="go">&lt;div id=&quot;baz&quot;&gt;Bar&lt;/div&gt;</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'&lt;div id="$foo"&gt;Bar&lt;/div&gt;'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">foo</span><span class="o">=</span><span class="s1">'baz'</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
+<span class="go">&lt;div id="baz"&gt;Bar&lt;/div&gt;</span>
 </pre></div>
 </div>
 </section>
@@ -391,12 +382,12 @@ tags whose tagname is prefixed by <cite>py:</cite>.</p>
 <section id="py-if-py-else">
 <h3>py:if, py:else<a class="headerlink" href="#py-if-py-else" title="Link to this heading">¶</a></h3>
 <p>Only render the enclosed content if the expression evaluates to a truthy value:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&lt;div&gt;&lt;py:if test=&quot;foo&quot;&gt;bar&lt;/py:if&gt;&lt;py:else&gt;baz&lt;/py:else&gt;&lt;/div&gt;&#39;</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'&lt;div&gt;&lt;py:if test="foo"&gt;bar&lt;/py:if&gt;&lt;py:else&gt;baz&lt;/py:else&gt;&lt;/div&gt;'</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">foo</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;div&gt;bar&lt;/div&gt;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">foo</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;div&gt;baz&lt;/div&gt;</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&lt;div&gt;&lt;span py:if=&quot;foo&quot;&gt;bar&lt;/span&gt;&lt;/div&gt;&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'&lt;div&gt;&lt;span py:if="foo"&gt;bar&lt;/span&gt;&lt;/div&gt;'</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">foo</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;div&gt;&lt;span&gt;bar&lt;/span&gt;&lt;/div&gt;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">foo</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
@@ -408,11 +399,11 @@ tags whose tagname is prefixed by <cite>py:</cite>.</p>
 <h3>py:switch, py:case, py:else<a class="headerlink" href="#py-switch-py-case-py-else" title="Link to this heading">¶</a></h3>
 <p>Perform multiple tests to render one of several alternatives.  The first matching
 <cite>case</cite> is rendered, and if no <cite>case</cite> matches, the <cite>else</cite> branch is rendered:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;&lt;div&gt;</span>
-<span class="gp">... </span><span class="s1">$i is &lt;py:switch test=&quot;i % 2&quot;&gt;</span>
-<span class="gp">... </span><span class="s1">&lt;py:case value=&quot;0&quot;&gt;even&lt;/py:case&gt;</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'''&lt;div&gt;</span>
+<span class="gp">... </span><span class="s1">$i is &lt;py:switch test="i % 2"&gt;</span>
+<span class="gp">... </span><span class="s1">&lt;py:case value="0"&gt;even&lt;/py:case&gt;</span>
 <span class="gp">... </span><span class="s1">&lt;py:else&gt;odd&lt;/py:else&gt;</span>
-<span class="gp">... </span><span class="s1">&lt;/py:switch&gt;&lt;/div&gt;&#39;&#39;&#39;</span><span class="p">)</span>
+<span class="gp">... </span><span class="s1">&lt;/py:switch&gt;&lt;/div&gt;'''</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">i</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;div&gt;</span>
 <span class="go">4 is even&lt;/div&gt;</span>
@@ -427,12 +418,12 @@ tags whose tagname is prefixed by <cite>py:</cite>.</p>
 <p>Similar to <code class="docutils literal notranslate"><span class="pre">py:switch</span></code> this makes use of <a class="reference external" href="https://peps.python.org/pep-0622/">PEP622</a>
 Structural Pattern Matching:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">sys</span><span class="o">,</span><span class="w"> </span><span class="nn">pytest</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="k">if</span> <span class="n">sys</span><span class="o">.</span><span class="n">version_info</span> <span class="o">&lt;</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">10</span><span class="p">):</span> <span class="n">pytest</span><span class="o">.</span><span class="n">skip</span><span class="p">(</span><span class="s1">&#39;pep622 unsupported&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;&lt;div&gt;</span>
-<span class="gp">... </span><span class="s1">$i is &lt;py:match on=&quot;i % 2&quot;&gt;</span>
-<span class="gp">... </span><span class="s1">&lt;py:case match=&quot;0&quot;&gt;even&lt;/py:case&gt;</span>
-<span class="gp">... </span><span class="s1">&lt;py:case match=&quot;_&quot;&gt;odd&lt;/py:case&gt;</span>
-<span class="gp">... </span><span class="s1">&lt;/py:match&gt;&lt;/div&gt;&#39;&#39;&#39;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">if</span> <span class="n">sys</span><span class="o">.</span><span class="n">version_info</span> <span class="o">&lt;</span> <span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">10</span><span class="p">):</span> <span class="n">pytest</span><span class="o">.</span><span class="n">skip</span><span class="p">(</span><span class="s1">'pep622 unsupported'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'''&lt;div&gt;</span>
+<span class="gp">... </span><span class="s1">$i is &lt;py:match on="i % 2"&gt;</span>
+<span class="gp">... </span><span class="s1">&lt;py:case match="0"&gt;even&lt;/py:case&gt;</span>
+<span class="gp">... </span><span class="s1">&lt;py:case match="_"&gt;odd&lt;/py:case&gt;</span>
+<span class="gp">... </span><span class="s1">&lt;/py:match&gt;&lt;/div&gt;'''</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">i</span><span class="o">=</span><span class="mi">4</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;div&gt;</span>
 <span class="go">4 is even&lt;/div&gt;</span>
@@ -451,9 +442,9 @@ project targets Python 3.10 or newer.</p>
 <section id="py-for">
 <h3>py:for<a class="headerlink" href="#py-for" title="Link to this heading">¶</a></h3>
 <p>Repeatedly render the content for each item in an iterable:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;&lt;ul&gt;</span>
-<span class="gp">... </span><span class="s1">&lt;li py:for=&quot;x in range(sz)&quot;&gt;$x&lt;/li&gt;</span>
-<span class="gp">... </span><span class="s1">&lt;/ul&gt;&#39;&#39;&#39;</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'''&lt;ul&gt;</span>
+<span class="gp">... </span><span class="s1">&lt;li py:for="x in range(sz)"&gt;$x&lt;/li&gt;</span>
+<span class="gp">... </span><span class="s1">&lt;/ul&gt;'''</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">sz</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;ul&gt;</span>
 <span class="go">&lt;li&gt;0&lt;/li&gt;&lt;li&gt;1&lt;/li&gt;&lt;li&gt;2&lt;/li&gt;</span>
@@ -464,12 +455,12 @@ project targets Python 3.10 or newer.</p>
 <section id="py-def">
 <h3>py:def<a class="headerlink" href="#py-def" title="Link to this heading">¶</a></h3>
 <p>Defines a function that can be used elsewhere in the template:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;&lt;div</span>
-<span class="gp">... </span><span class="s1">&gt;&lt;py:def function=&quot;evenness(n)&quot;</span>
-<span class="gp">... </span><span class="s1">&gt;&lt;py:if test=&quot;n%2==0&quot;&gt;even&lt;/py:if&gt;&lt;py:else&gt;odd&lt;/py:else&gt;&lt;/py:def</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'''&lt;div</span>
+<span class="gp">... </span><span class="s1">&gt;&lt;py:def function="evenness(n)"</span>
+<span class="gp">... </span><span class="s1">&gt;&lt;py:if test="n%2==0"&gt;even&lt;/py:if&gt;&lt;py:else&gt;odd&lt;/py:else&gt;&lt;/py:def</span>
 <span class="gp">... </span><span class="s1">&gt;&lt;ul&gt;</span>
-<span class="gp">... </span><span class="s1">&lt;li py:for=&quot;x in range(sz)&quot;&gt;$x is ${evenness(x)}&lt;/li&gt;</span>
-<span class="gp">... </span><span class="s1">&lt;/ul&gt;&lt;/div&gt;&#39;&#39;&#39;</span><span class="p">)</span>
+<span class="gp">... </span><span class="s1">&lt;li py:for="x in range(sz)"&gt;$x is ${evenness(x)}&lt;/li&gt;</span>
+<span class="gp">... </span><span class="s1">&lt;/ul&gt;&lt;/div&gt;'''</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">sz</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;div&gt;&lt;ul&gt;</span>
 <span class="go">&lt;li&gt;0 is even&lt;/li&gt;&lt;li&gt;1 is odd&lt;/li&gt;&lt;li&gt;2 is even&lt;/li&gt;</span>
@@ -482,13 +473,13 @@ project targets Python 3.10 or newer.</p>
 <p>Call a function, passing a block of template code as a ‘lambda’ parameter.  Note
 that this is a special case of calling when you wish to insert some templated text in the
 expansion of a function call.  In normal circumstances, you would just use <cite>${my_function(args)}</cite>.</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;&lt;div</span>
-<span class="gp">... </span><span class="s1">&gt;&lt;py:def function=&quot;quote(caller, speaker)&quot;</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'''&lt;div</span>
+<span class="gp">... </span><span class="s1">&gt;&lt;py:def function="quote(caller, speaker)"</span>
 <span class="gp">... </span><span class="s1">&gt;&lt;ul&gt;</span>
-<span class="gp">... </span><span class="s1">   &lt;li py:for=&quot;i in range(sz)&quot;&gt;Quoth $speaker, ${caller(i)}&lt;/li&gt;</span>
+<span class="gp">... </span><span class="s1">   &lt;li py:for="i in range(sz)"&gt;Quoth $speaker, ${caller(i)}&lt;/li&gt;</span>
 <span class="gp">... </span><span class="s1">&lt;/ul&gt;&lt;/py:def</span>
-<span class="gp">... </span><span class="s1">&gt;&lt;py:call args=&quot;n&quot; function=&quot;quote(</span><span class="si">%c</span><span class="s1">aller, &#39;the raven&#39;)&quot;</span>
-<span class="gp">... </span><span class="s1">&gt;Nevermore $n&lt;/py:call&gt;&lt;/div&gt;&#39;&#39;&#39;</span><span class="p">)</span>
+<span class="gp">... </span><span class="s1">&gt;&lt;py:call args="n" function="quote(</span><span class="si">%c</span><span class="s1">aller, 'the raven')"</span>
+<span class="gp">... </span><span class="s1">&gt;Nevermore $n&lt;/py:call&gt;&lt;/div&gt;'''</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">sz</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;div&gt;&lt;ul&gt;</span>
 <span class="go">   &lt;li&gt;Quoth the raven, Nevermore 0&lt;/li&gt;&lt;li&gt;Quoth the raven, Nevermore 1&lt;/li&gt;&lt;li&gt;Quoth the raven, Nevermore 2&lt;/li&gt;</span>
@@ -503,11 +494,11 @@ tag depend on the <cite>TemplateLoader</cite> being used, as the <cite>TemplateL
 parse the name of the template being included and render its contents into the
 current template.  For instance, with the <cite>FileLoader</cite>, you might use the
 following:</p>
-<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;py:include</span><span class="w"> </span><span class="na">href=</span><span class="s">&quot;path/to/base.txt&quot;</span><span class="nt">/&gt;</span>
+<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;py:include</span><span class="w"> </span><span class="na">href=</span><span class="s">"path/to/base.txt"</span><span class="nt">/&gt;</span>
 </pre></div>
 </div>
 <p>whereas in the <cite>PackageLoader</cite> you would use</p>
-<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;py:include</span><span class="w"> </span><span class="na">href=</span><span class="s">&quot;package1.package2.base&quot;</span><span class="nt">/&gt;</span>
+<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;py:include</span><span class="w"> </span><span class="na">href=</span><span class="s">"package1.package2.base"</span><span class="nt">/&gt;</span>
 </pre></div>
 </div>
 </section>
@@ -516,17 +507,17 @@ following:</p>
 <p>With <cite>py:import</cite>, you can make the functions defined in another template available
 without expanding the full template in-place.  Suppose that we saved the
 following template in a file <cite>lib.xml</cite>:</p>
-<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;py:def</span><span class="w"> </span><span class="na">function=</span><span class="s">&quot;evenness(n)&quot;</span><span class="nt">&gt;</span>
-<span class="w">   </span><span class="nt">&lt;py:if</span><span class="w"> </span><span class="na">test=</span><span class="s">&quot;n%2==0&quot;</span><span class="nt">&gt;</span>even<span class="nt">&lt;/py:if&gt;&lt;py:else&gt;</span>odd<span class="nt">&lt;/py:else&gt;</span>
+<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;py:def</span><span class="w"> </span><span class="na">function=</span><span class="s">"evenness(n)"</span><span class="nt">&gt;</span>
+<span class="w">   </span><span class="nt">&lt;py:if</span><span class="w"> </span><span class="na">test=</span><span class="s">"n%2==0"</span><span class="nt">&gt;</span>even<span class="nt">&lt;/py:if&gt;&lt;py:else&gt;</span>odd<span class="nt">&lt;/py:else&gt;</span>
 <span class="nt">&lt;/py:def&gt;</span>
 </pre></div>
 </div>
 <p>Then (using the <cite>FileLoader</cite>) we could write a template using the <cite>evenness</cite>
 function as follows:</p>
 <div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;div&gt;</span>
-<span class="w">   </span><span class="nt">&lt;py:import</span><span class="w"> </span><span class="na">href=</span><span class="s">&quot;lib.xml&quot;</span><span class="w"> </span><span class="na">alias=</span><span class="s">&quot;lib&quot;</span><span class="nt">/&gt;</span>
+<span class="w">   </span><span class="nt">&lt;py:import</span><span class="w"> </span><span class="na">href=</span><span class="s">"lib.xml"</span><span class="w"> </span><span class="na">alias=</span><span class="s">"lib"</span><span class="nt">/&gt;</span>
 <span class="w">   </span><span class="nt">&lt;ul&gt;</span>
-<span class="w">      </span><span class="nt">&lt;li</span><span class="w"> </span><span class="na">py:for=</span><span class="s">&quot;i in range(sz)&quot;</span><span class="nt">&gt;</span>$i<span class="w"> </span>is<span class="w"> </span>${lib.evenness(i)}<span class="nt">&lt;/li&gt;</span>
+<span class="w">      </span><span class="nt">&lt;li</span><span class="w"> </span><span class="na">py:for=</span><span class="s">"i in range(sz)"</span><span class="nt">&gt;</span>$i<span class="w"> </span>is<span class="w"> </span>${lib.evenness(i)}<span class="nt">&lt;/li&gt;</span>
 <span class="w">   </span><span class="nt">&lt;/ul&gt;</span>
 <span class="nt">&lt;/div&gt;</span>
 </pre></div>
@@ -535,11 +526,11 @@ function as follows:</p>
 <h4>py:with<a class="headerlink" href="#py-with" title="Link to this heading">¶</a></h4>
 <p>Using <cite>py:with</cite>, you can temporarily assign variables values for the extent of
 the block:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;&lt;div py:with=&quot;a=&#39;foo&#39;&quot;&gt;</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'''&lt;div py:with="a='foo'"&gt;</span>
 <span class="gp">... </span><span class="s1">&lt;div&gt;$a&lt;/div&gt;</span>
-<span class="gp">... </span><span class="s1">&lt;div py:with=&quot;a=5&quot;&gt;$a&lt;/div&gt;</span>
+<span class="gp">... </span><span class="s1">&lt;div py:with="a=5"&gt;$a&lt;/div&gt;</span>
 <span class="gp">... </span><span class="s1">&lt;div&gt;$a&lt;/div&gt;</span>
-<span class="gp">... </span><span class="s1">&lt;/div&gt;&#39;&#39;&#39;</span><span class="p">)</span>
+<span class="gp">... </span><span class="s1">&lt;/div&gt;'''</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;div&gt;</span>
 <span class="go">&lt;div&gt;foo&lt;/div&gt;</span>
@@ -557,18 +548,18 @@ the block:</p>
 <h3>py:attrs<a class="headerlink" href="#py-attrs" title="Link to this heading">¶</a></h3>
 <p>With the <cite>py:attrs</cite> custom attribute, you can include dynamic attributes in an
 xml/html tag by passing a either a Python dict or a list of pairs:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&lt;div py:attrs=&quot;attrs&quot;/&gt;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">attrs</span><span class="o">=</span><span class="p">{</span><span class="s1">&#39;id&#39;</span><span class="p">:</span><span class="s1">&#39;foo&#39;</span><span class="p">,</span> <span class="s1">&#39;class&#39;</span><span class="p">:</span><span class="s1">&#39;bar&#39;</span><span class="p">}))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
-<span class="go">&lt;div class=&quot;bar&quot; id=&quot;foo&quot;/&gt;</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">attrs</span><span class="o">=</span><span class="p">[(</span><span class="s1">&#39;id&#39;</span><span class="p">,</span> <span class="s1">&#39;foo&#39;</span><span class="p">),</span> <span class="p">(</span><span class="s1">&#39;class&#39;</span><span class="p">,</span> <span class="s1">&#39;bar&#39;</span><span class="p">)]))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
-<span class="go">&lt;div class=&quot;bar&quot; id=&quot;foo&quot;/&gt;</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'&lt;div py:attrs="attrs"/&gt;'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">attrs</span><span class="o">=</span><span class="p">{</span><span class="s1">'id'</span><span class="p">:</span><span class="s1">'foo'</span><span class="p">,</span> <span class="s1">'class'</span><span class="p">:</span><span class="s1">'bar'</span><span class="p">}))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
+<span class="go">&lt;div class="bar" id="foo"/&gt;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">attrs</span><span class="o">=</span><span class="p">[(</span><span class="s1">'id'</span><span class="p">,</span> <span class="s1">'foo'</span><span class="p">),</span> <span class="p">(</span><span class="s1">'class'</span><span class="p">,</span> <span class="s1">'bar'</span><span class="p">)]))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
+<span class="go">&lt;div class="bar" id="foo"/&gt;</span>
 </pre></div>
 </div>
 <p>Any attribute values that evaluate to <cite>None</cite> will not be emitted in the generated
 markup:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&lt;div py:attrs=&quot;attrs&quot;/&gt;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">attrs</span><span class="o">=</span><span class="p">{</span><span class="s1">&#39;id&#39;</span><span class="p">:</span><span class="s1">&#39;foo&#39;</span><span class="p">,</span> <span class="s1">&#39;class&#39;</span><span class="p">:</span><span class="kc">None</span><span class="p">}))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
-<span class="go">&lt;div id=&quot;foo&quot;/&gt;</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'&lt;div py:attrs="attrs"/&gt;'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">attrs</span><span class="o">=</span><span class="p">{</span><span class="s1">'id'</span><span class="p">:</span><span class="s1">'foo'</span><span class="p">,</span> <span class="s1">'class'</span><span class="p">:</span><span class="kc">None</span><span class="p">}))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
+<span class="go">&lt;div id="foo"/&gt;</span>
 </pre></div>
 </div>
 </section>
@@ -576,7 +567,7 @@ markup:</p>
 <h3>py:strip<a class="headerlink" href="#py-strip" title="Link to this heading">¶</a></h3>
 <p>With <code class="docutils literal notranslate"><span class="pre">py:strip</span></code>, you can remove the tag to which the attribute is attached
 without removing the content of the tag:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&lt;div&gt;&lt;div py:strip=&quot;True&quot;&gt;Foo&lt;/div&gt;&lt;/div&gt;&#39;</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'&lt;div&gt;&lt;div py:strip="True"&gt;Foo&lt;/div&gt;&lt;/div&gt;'</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">()</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;div&gt;Foo&lt;/div&gt;</span>
 </pre></div>
@@ -588,8 +579,8 @@ the same effect as using a truth value (i.e. the element is stripped).</p>
 <h3>py:content<a class="headerlink" href="#py-content" title="Link to this heading">¶</a></h3>
 <p>With <cite>py:content</cite>, you can remove the tag to which the attribute is attached
 without removing the content of the tag:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&lt;div py:content=&quot;content&quot;/&gt;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">content</span><span class="o">=</span><span class="s2">&quot;Foo&quot;</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'&lt;div py:content="content"/&gt;'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">content</span><span class="o">=</span><span class="s2">"Foo"</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;div&gt;Foo&lt;/div&gt;</span>
 </pre></div>
 </div>
@@ -598,8 +589,8 @@ without removing the content of the tag:</p>
 <h3>py:replace<a class="headerlink" href="#py-replace" title="Link to this heading">¶</a></h3>
 <p>With <cite>py:replace</cite>, you can replace the entire tag to which the document is
 attached and its children:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&lt;div py:replace=&quot;content&quot;/&gt;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">content</span><span class="o">=</span><span class="s2">&quot;Foo&quot;</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'&lt;div py:replace="content"/&gt;'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">content</span><span class="o">=</span><span class="s2">"Foo"</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">Foo</span>
 </pre></div>
 </div>
@@ -611,14 +602,14 @@ attached and its children:</p>
 parent templates, replacing their “methods” (functions) and “blocks” (to be defined below).
 For instance, consider the following template “parent.xml”:</p>
 <div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;div&gt;</span>
-<span class="w">   </span><span class="nt">&lt;py:def</span><span class="w"> </span><span class="na">function=</span><span class="s">&quot;greet(name)&quot;</span>
+<span class="w">   </span><span class="nt">&lt;py:def</span><span class="w"> </span><span class="na">function=</span><span class="s">"greet(name)"</span>
 <span class="w">      </span><span class="nt">&gt;</span>Hello,<span class="w"> </span>$name!<span class="nt">&lt;/py:def&gt;</span>
-<span class="w">   </span><span class="nt">&lt;py:def</span><span class="w"> </span><span class="na">function=</span><span class="s">&quot;sign(name)&quot;</span>
+<span class="w">   </span><span class="nt">&lt;py:def</span><span class="w"> </span><span class="na">function=</span><span class="s">"sign(name)"</span>
 <span class="w">      </span><span class="nt">&gt;</span>Sincerely,<span class="nt">&lt;br/&gt;</span>
 <span class="w">      </span><span class="nt">&lt;em&gt;</span>$name<span class="nt">&lt;/em&gt;&lt;/py:def&gt;</span>
 <span class="w">   </span>${greet(to)}
 
-<span class="w">   </span><span class="nt">&lt;p</span><span class="w"> </span><span class="na">py:block=</span><span class="s">&quot;body&quot;</span><span class="nt">&gt;</span>It<span class="w"> </span>was<span class="w"> </span>good<span class="w"> </span>seeing<span class="w"> </span>you<span class="w"> </span>last<span class="w"> </span>Friday.
+<span class="w">   </span><span class="nt">&lt;p</span><span class="w"> </span><span class="na">py:block=</span><span class="s">"body"</span><span class="nt">&gt;</span>It<span class="w"> </span>was<span class="w"> </span>good<span class="w"> </span>seeing<span class="w"> </span>you<span class="w"> </span>last<span class="w"> </span>Friday.
 <span class="w">   </span>Thanks<span class="w"> </span>for<span class="w"> </span>the<span class="w"> </span>gift!<span class="nt">&lt;/p&gt;</span>
 
 <span class="w">   </span>${sign(from_)}
@@ -639,11 +630,11 @@ For instance, consider the following template “parent.xml”:</p>
 </pre></div>
 </div>
 <p>Now we can extend “parent.xml” with “child.xml”:</p>
-<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;py:extends</span><span class="w"> </span><span class="na">href=</span><span class="s">&quot;parent.xml&quot;</span><span class="nt">&gt;</span>
-<span class="w">   </span><span class="nt">&lt;py:def</span><span class="w"> </span><span class="na">function=</span><span class="s">&quot;greet(name)&quot;</span>
+<div class="highlight-xml notranslate"><div class="highlight"><pre><span></span><span class="nt">&lt;py:extends</span><span class="w"> </span><span class="na">href=</span><span class="s">"parent.xml"</span><span class="nt">&gt;</span>
+<span class="w">   </span><span class="nt">&lt;py:def</span><span class="w"> </span><span class="na">function=</span><span class="s">"greet(name)"</span>
 <span class="w">   </span><span class="nt">&gt;</span>Dear<span class="w"> </span>$name:<span class="nt">&lt;/py:def&gt;</span>
-<span class="w">   </span><span class="nt">&lt;py:block</span><span class="w"> </span><span class="na">name=</span><span class="s">&quot;body&quot;</span><span class="nt">&gt;</span>${parent_block()}
-<span class="w">   </span><span class="nt">&lt;p&gt;</span>And<span class="w"> </span>don&#39;t<span class="w"> </span>forget<span class="w"> </span>you<span class="w"> </span>owe<span class="w"> </span>me<span class="w"> </span>money!<span class="nt">&lt;/p&gt;</span>
+<span class="w">   </span><span class="nt">&lt;py:block</span><span class="w"> </span><span class="na">name=</span><span class="s">"body"</span><span class="nt">&gt;</span>${parent_block()}
+<span class="w">   </span><span class="nt">&lt;p&gt;</span>And<span class="w"> </span>don't<span class="w"> </span>forget<span class="w"> </span>you<span class="w"> </span>owe<span class="w"> </span>me<span class="w"> </span>money!<span class="nt">&lt;/p&gt;</span>
 <span class="w">   </span><span class="nt">&lt;/py:block&gt;</span>
 <span class="nt">&lt;/py:extends&gt;</span>
 </pre></div>
@@ -654,7 +645,7 @@ For instance, consider the following template “parent.xml”:</p>
 
 <span class="w">   </span><span class="nt">&lt;p&gt;</span>It<span class="w"> </span>was<span class="w"> </span>good<span class="w"> </span>seeing<span class="w"> </span>you<span class="w"> </span>last<span class="w"> </span>friday.
 <span class="w">   </span>Thanks<span class="w"> </span>for<span class="w"> </span>the<span class="w"> </span>gift!<span class="nt">&lt;/p&gt;</span>
-<span class="w">   </span><span class="nt">&lt;p&gt;</span>And<span class="w"> </span>don&#39;t<span class="w"> </span>forget<span class="w"> </span>you<span class="w"> </span>owe<span class="w"> </span>me<span class="w"> </span>money!<span class="nt">&lt;/p&gt;</span>
+<span class="w">   </span><span class="nt">&lt;p&gt;</span>And<span class="w"> </span>don't<span class="w"> </span>forget<span class="w"> </span>you<span class="w"> </span>owe<span class="w"> </span>me<span class="w"> </span>money!<span class="nt">&lt;/p&gt;</span>
 
 <span class="w">   </span>Sincerely,<span class="w"> </span><span class="nt">&lt;br/&gt;</span>
 <span class="w">   </span>Rick
@@ -671,34 +662,34 @@ available.  Kajiki also provides the special variables <cite>local</cite> (the t
 currently being defined) and <cite>self</cite> (the child-most template of an inheritance
 chain).  The following example illustrates these variables in a 3-level
 inheritance hierarchy:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">parent</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;&lt;div</span>
-<span class="gp">... </span><span class="s1">&gt;&lt;h1 py:def=&quot;header()&quot;&gt;Header name=$name&lt;/h1</span>
-<span class="gp">... </span><span class="s1">&gt;&lt;h6 py:def=&quot;footer()&quot;&gt;Footer&lt;/h6</span>
-<span class="gp">... </span><span class="s1">&gt;&lt;div py:def=&quot;body()&quot;&gt;</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">parent</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'''&lt;div</span>
+<span class="gp">... </span><span class="s1">&gt;&lt;h1 py:def="header()"&gt;Header name=$name&lt;/h1</span>
+<span class="gp">... </span><span class="s1">&gt;&lt;h6 py:def="footer()"&gt;Footer&lt;/h6</span>
+<span class="gp">... </span><span class="s1">&gt;&lt;div py:def="body()"&gt;</span>
 <span class="gp">... </span><span class="s1">id() = ${id()}</span>
 <span class="gp">... </span><span class="s1">local.id() = ${local.id()}</span>
 <span class="gp">... </span><span class="s1">self.id() = ${self.id()}</span>
 <span class="gp">... </span><span class="s1">child.id() = ${child.id()}</span>
-<span class="gp">... </span><span class="s1">&lt;/div&gt;&lt;span py:def=&quot;id()&quot;&gt;parent&lt;/span&gt;</span>
+<span class="gp">... </span><span class="s1">&lt;/div&gt;&lt;span py:def="id()"&gt;parent&lt;/span&gt;</span>
 <span class="gp">... </span><span class="s1">${header()}</span>
 <span class="gp">... </span><span class="s1">${body()}</span>
 <span class="gp">... </span><span class="s1">${footer()}</span>
-<span class="gp">... </span><span class="s1">&lt;/div&gt;&#39;&#39;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">mid</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;&lt;py:extends href=&quot;parent.html&quot;</span>
-<span class="gp">... </span><span class="s1">&gt;&lt;span py:def=&quot;id()&quot;&gt;mid&lt;/span</span>
-<span class="gp">... </span><span class="s1">&gt;&lt;/py:extends&gt;&#39;&#39;&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">child</span><span class="o">=</span><span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">&#39;&#39;&#39;&lt;py:extends href=&quot;mid.html&quot;</span>
-<span class="gp">... </span><span class="s1">&gt;&lt;span py:def=&quot;id()&quot;&gt;child&lt;/span</span>
-<span class="gp">... </span><span class="s1">&gt;&lt;div py:def=&quot;body()&quot;&gt;</span>
+<span class="gp">... </span><span class="s1">&lt;/div&gt;'''</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">mid</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'''&lt;py:extends href="parent.html"</span>
+<span class="gp">... </span><span class="s1">&gt;&lt;span py:def="id()"&gt;mid&lt;/span</span>
+<span class="gp">... </span><span class="s1">&gt;&lt;/py:extends&gt;'''</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">child</span><span class="o">=</span><span class="n">kajiki</span><span class="o">.</span><span class="n">XMLTemplate</span><span class="p">(</span><span class="s1">'''&lt;py:extends href="mid.html"</span>
+<span class="gp">... </span><span class="s1">&gt;&lt;span py:def="id()"&gt;child&lt;/span</span>
+<span class="gp">... </span><span class="s1">&gt;&lt;div py:def="body()"&gt;</span>
 <span class="gp">... </span><span class="s1">&lt;h2&gt;Child Body&lt;/h2&gt;</span>
 <span class="gp">... </span><span class="s1">${parent.body()}</span>
-<span class="gp">... </span><span class="s1">&lt;/div&gt;&lt;/py:extends&gt;&#39;&#39;&#39;</span><span class="p">)</span>
+<span class="gp">... </span><span class="s1">&lt;/div&gt;&lt;/py:extends&gt;'''</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">loader</span> <span class="o">=</span> <span class="n">kajiki</span><span class="o">.</span><span class="n">MockLoader</span><span class="p">({</span>
-<span class="gp">... </span><span class="s1">&#39;parent.html&#39;</span><span class="p">:</span><span class="n">parent</span><span class="p">,</span>
-<span class="gp">... </span><span class="s1">&#39;mid.html&#39;</span><span class="p">:</span><span class="n">mid</span><span class="p">,</span>
-<span class="gp">... </span><span class="s1">&#39;child.html&#39;</span><span class="p">:</span><span class="n">child</span><span class="p">})</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">loader</span><span class="o">.</span><span class="n">import_</span><span class="p">(</span><span class="s1">&#39;child.html&#39;</span><span class="p">)</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">&#39;Rick&#39;</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
+<span class="gp">... </span><span class="s1">'parent.html'</span><span class="p">:</span><span class="n">parent</span><span class="p">,</span>
+<span class="gp">... </span><span class="s1">'mid.html'</span><span class="p">:</span><span class="n">mid</span><span class="p">,</span>
+<span class="gp">... </span><span class="s1">'child.html'</span><span class="p">:</span><span class="n">child</span><span class="p">})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Template</span> <span class="o">=</span> <span class="n">loader</span><span class="o">.</span><span class="n">import_</span><span class="p">(</span><span class="s1">'child.html'</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">Template</span><span class="p">(</span><span class="nb">dict</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s1">'Rick'</span><span class="p">))</span><span class="o">.</span><span class="n">render</span><span class="p">())</span>
 <span class="go">&lt;div&gt;</span>
 <span class="go">&lt;h1&gt;Header name=Rick&lt;/h1&gt;</span>
 <span class="go">&lt;div&gt;</span>
@@ -858,7 +849,7 @@ synonym, too.</p>
 if such a variable is defined, and returns the value of the default parameter
 if no such variable is defined.</p>
 <p>Genshi has this, too. Example:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>&lt;div py:if=&quot;value_of(&#39;explanation&#39;)&quot;&gt;${explanation}&lt;/div&gt;
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>&lt;div py:if="value_of('explanation')"&gt;${explanation}&lt;/div&gt;
 </pre></div>
 </div>
 <p>In the above example, the div will only appear in the output if the
@@ -883,7 +874,7 @@ these tags in order to escape characters that are illegal in XML, such as
     html &gt; body { display: none; }
 ]]&gt;&lt;/style&gt;
 &lt;script&gt;&lt;![CDATA[
-    if (1 &lt; 2) { document.write(&quot;&lt;p&gt;Albatross!!!&lt;/p&gt;&quot;); }
+    if (1 &lt; 2) { document.write("&lt;p&gt;Albatross!!!&lt;/p&gt;"); }
 ]]&gt;&lt;/script&gt;
 </pre></div>
 </div>
@@ -995,8 +986,8 @@ Kajiki takes XML as input.</p>
     </aside>
   </div>
 </div><script src="_static/documentation_options.js?v=1ed6394b"></script>
-    <script src="_static/doctools.js?v=9bcbadda"></script>
-    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
-    <script src="_static/scripts/furo.js?v=5fa4622c"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/scripts/furo.js?v=46bd48cc"></script>
     </body>
 </html>
