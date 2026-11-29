@@ -1,6 +1,13 @@
 CHANGES
 =======
 
+1.0.3 (2026-11-29)
+------------------
+
+* Fixed `{%include%}` and `{%import%}` raising `TypeError` for `.txt` text
+  templates.  `TextTemplate` now accepts the `is_fragment` keyword passed by
+  the loader.
+
 1.0.2 (2025-05-04)
 ------------------
 
