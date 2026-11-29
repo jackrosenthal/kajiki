@@ -41,9 +41,16 @@ _pattern = r"""
 _re_pattern = re.compile(_pattern, re.VERBOSE | re.IGNORECASE | re.MULTILINE)
 
 
-def TextTemplate(source=None, filename=None, autoescape=False, encoding="utf-8"):  # noqa: FBT002, N802
+def TextTemplate(  # noqa: N802
+    source=None,
+    filename=None,
+    autoescape=False,  # noqa: FBT002
+    encoding="utf-8",
+    is_fragment=False,  # noqa: FBT002, ARG001
+):
+    """*is_fragment* is accepted and ignored, as only XML templates have a doctype to suppress."""
     assert source or filename, (  # noqa: S101
-        "You must either provide a *source* argument " "or a *filename* argument to TextTemplate()."
+        "You must either provide a *source* argument or a *filename* argument to TextTemplate()."
     )
     if source is None:
         with codecs.open(filename, encoding=encoding) as f:

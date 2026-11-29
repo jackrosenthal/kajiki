@@ -8,6 +8,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Install Hatch
         uses: pypa/hatch@257e27e51a6a5616ed08a39a408a21c35c9931bc
+        with:
+          version: "1.18.2"
       - run: hatch run docs:build
       - run: touch docs/_build/html/.nojekyll
       - name: Upload Artifacts

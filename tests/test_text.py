@@ -121,7 +121,7 @@ Nevermore $n\\
 %end"""
         )
         rsp = tpl({"name": "Rick"}).render()
-        assert rsp == 'Quoth the raven, "Nevermore 0."\n' 'Quoth the raven, "Nevermore 1."\n', rsp
+        assert rsp == 'Quoth the raven, "Nevermore 0."\nQuoth the raven, "Nevermore 1."\n', rsp
 
 
 class TestImport(TestCase):
@@ -198,6 +198,26 @@ b
         tpl = loader.import_("tpl.txt")
         rsp = tpl({"name": "Rick"}).render()
         assert rsp == "a\n# header\nb\n", rsp
+
+
+def test_include_and_import_with_file_loader(tmp_path):
+    (tmp_path / "hdr.txt").write_text("# header\n")
+    (tmp_path / "lib.txt").write_text(
+        """%def greet(name)
+hello, $name\\
+%end
+"""
+    )
+    (tmp_path / "tpl.txt").write_text(
+        """%import "lib.txt" as lib
+%include "hdr.txt"
+${lib.greet("world")}
+"""
+    )
+
+    tpl = FileLoader(str(tmp_path)).import_("tpl.txt")
+
+    assert tpl({}).render() == "# header\nhello, world\n"
 
 
 class TestExtends(TestCase):

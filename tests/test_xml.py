@@ -96,12 +96,12 @@ class TestSimple(TestCase):
         )
 
     def test_pre_whitespace(self):
-        src = '<pre name="foo">\nHey there.  \n\n    I am indented.\n' "</pre>"
+        src = '<pre name="foo">\nHey there.  \n\n    I am indented.\n</pre>'
         perform(src, src, mode="html")
         perform(src, src, mode="xml")
 
     def test_textarea_whitespace(self):
-        src = '<textarea name="foo">\nHey there.  \n\n    I am indented.\n' "</textarea>"
+        src = '<textarea name="foo">\nHey there.  \n\n    I am indented.\n</textarea>'
         perform(src, src, mode="html")
         perform(src, src, mode="xml")
 
@@ -305,10 +305,6 @@ $i is <py:switch test="i % 4">
 
 
 class TestMatch:
-    def setup_class(self):
-        if sys.version_info < (3, 10):
-            pytest.skip("pep622 unavailable before python3.10")
-
     def test_match(self):
         perform(
             """<div py:for="i in range(2)">
@@ -582,7 +578,7 @@ class TestImport(TestCase):
                     '${value_of("name")}</p>\n'
                 ),
                 "tpl.html": XMLTemplate(
-                    "<html><body><p>This is the body</p>\n" '<py:include href="included.html"/></body></html>'
+                    '<html><body><p>This is the body</p>\n<py:include href="included.html"/></body></html>'
                 ),
             }
         )
@@ -618,7 +614,7 @@ class TestImport(TestCase):
                 "included.html": "<p>The included template must also "
                 "access Kajiki globals and the template context: "
                 '${value_of("name")}</p>\n',
-                "tpl.html": "<html><body><p>This is the body</p>\n" '<py:include href="included.html"/></body></html>',
+                "tpl.html": '<html><body><p>This is the body</p>\n<py:include href="included.html"/></body></html>',
             }
         )
         tpl = loader.import_("tpl.html")
@@ -920,7 +916,7 @@ import os
 class TestComment(TestCase):
     def test_basic(self):
         perform(
-            "<div><!-- This comment is preserved. -->" "<!--! This comment is stripped. --></div>",
+            "<div><!-- This comment is preserved. --><!--! This comment is stripped. --></div>",
             "<div><!--  This comment is preserved.  --></div>",
         )
 
@@ -983,7 +979,7 @@ class TestAttributes(TestCase):
         """Escape static and dynamic attribute values."""
         context = {"url": "https://domain.com/path?a=1&b=2"}
         source = """<a title='"Ha!"' href="$url">Link</a>"""
-        output = '<a href="https://domain.com/path?a=1&amp;b=2" ' 'title="&quot;Ha!&quot;">Link</a>'
+        output = '<a href="https://domain.com/path?a=1&amp;b=2" title="&quot;Ha!&quot;">Link</a>'
         perform(source, output, context, mode="html")
         perform(source, output, context, mode="xml")
 
@@ -1039,7 +1035,7 @@ class TestBuiltinFunctions(TestCase):
 
 class TestTranslation(TestCase):
     def test_scripts_non_translatable(self):
-        src = "<xml><div>Hi</div><script>hello world</script>" "<style>hello style</style></xml>"
+        src = "<xml><div>Hi</div><script>hello world</script><style>hello style</style></xml>"
         doc = _Parser("<string>", src).parse()
 
         for n in _Compiler("<string>", doc).compile():
@@ -1156,7 +1152,7 @@ class TestDOMTransformations(TestCase):
         doc = kajiki.xml_template._Parser("<string>", """<span>  text  </span>""").parse()
         doc = kajiki.xml_template._DomTransformer(doc, strip_text=False).transform()
         text_data = [n.data for n in doc.firstChild.childNodes]
-        assert ["  ", "text", "  "] == text_data
+        assert text_data == ["  ", "text", "  "]
 
     def test_empty_text_extraction_lineno(self):
         doc = kajiki.xml_template._Parser(
@@ -1169,7 +1165,7 @@ class TestDOMTransformations(TestCase):
         ).parse()
         doc = kajiki.xml_template._DomTransformer(doc, strip_text=False).transform()
         linenos = [n.lineno for n in doc.firstChild.childNodes]
-        assert [1, 3, 3] == linenos  # Last node starts on same line as it starts with \n
+        assert linenos == [1, 3, 3]  # Last node starts on same line as it starts with \n
 
 
 class TestErrorReporting(TestCase):
@@ -1210,7 +1206,7 @@ class TestBracketsInExpression(TestCase):
 
     def test_complex(self):
         perform(
-            "<xml><div>${'ciao {  } {' + \"a {} b {{{{} w}}rar\"}${'sd{}'}" " ${1+1}</div></xml>",
+            "<xml><div>${'ciao {  } {' + \"a {} b {{{{} w}}rar\"}${'sd{}'} ${1+1}</div></xml>",
             "<xml><div>ciao {  } {a {} b {{{{} w}}rarsd{} 2</div></xml>",
         )
 
@@ -1278,8 +1274,8 @@ class TestExtendsWithImport(TestCase):
     def test_extends_with_import(self):
         loader = MockLoader(
             {
-                "parent.html": XMLTemplate("<div>" '<py:import href="lib.html"/>' "${lib.foo()}" "</div>"),
-                "lib.html": XMLTemplate("<div>" '<py:def function="foo()"><b>foo</b></py:def>' "</div>"),
+                "parent.html": XMLTemplate('<div><py:import href="lib.html"/>${lib.foo()}</div>'),
+                "lib.html": XMLTemplate('<div><py:def function="foo()"><b>foo</b></py:def></div>'),
                 "child.html": XMLTemplate('<py:extends href="parent.html"/>'),
             }
         )
