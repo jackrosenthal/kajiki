@@ -1,7 +1,4 @@
-import sys
 from unittest import TestCase
-
-import pytest
 
 import kajiki
 from kajiki import ir
@@ -54,9 +51,6 @@ class TestSwitch(TestCase):
 
 class TestMatch:
     def setup_class(self):
-        if sys.version_info < (3, 10):
-            pytest.skip("pep622 unavailable before python3.10")
-
         self.tpl = ir.TemplateNode(
             defs=[
                 ir.DefNode(
@@ -139,7 +133,7 @@ class TestCall(TestCase):
     def test_basic(self):
         tpl = kajiki.template.from_ir(self.tpl)
         rsp = tpl({"name": "Rick"}).render()
-        assert rsp == 'Quoth the raven, "Nevermore 0."\n' 'Quoth the raven, "Nevermore 1."\n', rsp
+        assert rsp == 'Quoth the raven, "Nevermore 0."\nQuoth the raven, "Nevermore 1."\n', rsp
 
 
 class TestImport(TestCase):

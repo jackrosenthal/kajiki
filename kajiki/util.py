@@ -11,7 +11,7 @@ def expose(func):
 
 class flattener:  # noqa: N801
     def __init__(self, iterator):
-        while type(iterator) == flattener:
+        while type(iterator) is flattener:
             iterator = iterator.iterator
         self.iterator = iterator
 
@@ -23,7 +23,7 @@ class flattener:  # noqa: N801
         return inner
 
     def accumulate_str(self):
-        if type(self.iterator) == flattener:
+        if type(self.iterator) is flattener:
             return self.iterator.accumulate_str()
         s = ""
         iter_stack = [self.iterator]
@@ -33,7 +33,7 @@ class flattener:  # noqa: N801
             except StopIteration:
                 iter_stack.pop()
                 continue
-            if type(x) == flattener:
+            if type(x) is flattener:
                 iter_stack.append(x.iterator)
             elif x is None:
                 pass
@@ -43,7 +43,7 @@ class flattener:  # noqa: N801
 
     def __iter__(self):
         for x in self.iterator:
-            if type(x) == flattener:
+            if type(x) is flattener:
                 for xx in x:
                     if xx is not None:
                         yield xx
@@ -70,7 +70,7 @@ class NameGen:
     def _gen(self, hint):
         r = hint
         while r in self.names:
-            r = "%s_%d" % (hint, randint(0, len(self.names) * 10))  # noqa: S311
+            r = f"{hint}_{randint(0, len(self.names) * 10)}"  # noqa: S311
         self.names.add(r)
         return r
 

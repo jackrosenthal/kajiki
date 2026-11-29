@@ -447,7 +447,7 @@ class PythonNode(Node):
 def optimize(iter_node):
     last_node = None
     for node in iter_node:
-        if type(node) == TextNode and type(last_node) == TextNode and last_node.guard == node.guard:
+        if type(node) is TextNode and type(last_node) is TextNode and last_node.guard == node.guard:
             last_node.text += node.text
             # Erase this node by not yielding it.
             continue
@@ -471,7 +471,7 @@ class PyLine:
     def __str__(self):
         return (" " * self._indent) + self._text
         if self._lineno:
-            return (" " * self._indent) + self._text + "\t# %s:%d" % (self._filename, self._lineno)
+            return f"{' ' * self._indent}{self._text}\t# {self._filename}:{self._lineno}"
         return (" " * self._indent) + self._text
 
     def __repr__(self):

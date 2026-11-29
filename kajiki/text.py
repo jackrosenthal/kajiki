@@ -50,7 +50,7 @@ def TextTemplate(  # noqa: N802
 ):
     """*is_fragment* is accepted and ignored, as only XML templates have a doctype to suppress."""
     assert source or filename, (  # noqa: S101
-        "You must either provide a *source* argument " "or a *filename* argument to TextTemplate()."
+        "You must either provide a *source* argument or a *filename* argument to TextTemplate()."
     )
     if source is None:
         with codecs.open(filename, encoding=encoding) as f:

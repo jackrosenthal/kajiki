@@ -4,7 +4,6 @@ import html
 import io
 import re
 from codecs import open
-from sys import version_info
 from xml import sax
 from xml.dom import minidom as dom
 from xml.sax import SAXParseException
@@ -176,7 +175,7 @@ class _Compiler:
         if node.hasAttribute("py:autoblock"):
             guard = node.getAttribute("py:autoblock").lower()
             if guard not in ("false", "true"):
-                msg = "py:autoblock is evaluated at compile time " "and only accepts True/False constants"
+                msg = "py:autoblock is evaluated at compile time and only accepts True/False constants"
                 raise ValueError(msg)
             if guard == "false":
                 # We throw away the attribute so it doesn't remain in rendered nodes.
@@ -421,7 +420,7 @@ class _Compiler:
             if isinstance(n, ir.TextNode) and not n.text.strip():
                 continue
             elif not isinstance(n, (ir.CaseNode, ir.ElseNode)):
-                msg = "py:switch directive can only contain py:case and py:else nodes " "and cannot be placed on a tag."
+                msg = "py:switch directive can only contain py:case and py:else nodes and cannot be placed on a tag."
                 raise XMLTemplateCompileError(
                     msg,
                     doc=self.doc,
@@ -435,14 +434,6 @@ class _Compiler:
     @annotate
     def _compile_match(self, node):
         """Convert py:match nodes to their IR."""
-        if version_info < (3, 10):
-            msg = "At least Python 3.10 is required to use the py:match directive"
-            raise XMLTemplateCompileError(
-                msg,
-                doc=self.doc,
-                filename=self.filename,
-                linen=node.lineno,
-            )
         body = []
 
         # Filter out empty text nodes and report unsupported nodes
@@ -491,8 +482,7 @@ class _Compiler:
             and getattr(node.previousSibling, "tagName", "") != "py:if"
         ):
             msg = (
-                "py:else directive must be inside a py:switch or directly after py:if "
-                "without text or spaces in between"
+                "py:else directive must be inside a py:switch or directly after py:if without text or spaces in between"
             )
             raise XMLTemplateCompileError(
                 msg,
