@@ -920,6 +920,15 @@ class TestComment(TestCase):
             "<div><!--  This comment is preserved.  --></div>",
         )
 
+    def test_before_root_with_else(self):
+        tpl = """<!-- comment -->
+<div><py:switch test="val"><py:case value="1">one</py:case><py:else>other</py:else></py:switch></div>"""
+        perform(tpl, "<div>one</div>", {"val": 1})
+        perform(tpl, "<div>other</div>", {"val": 2})
+
+    def test_before_root_with_attribute_directive(self):
+        perform('<!-- comment --><div py:if="False"/>', "")
+
 
 class TestAttributes(TestCase):
     def test_basic(self):
