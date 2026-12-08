@@ -143,6 +143,9 @@ whereas in the `PackageLoader` you would use
 
     %include package1.package2.base
 
+Functions defined with `%def` in the included template are not available to
+the including template.  To call them, use `%import` instead.
+
 %import
 ^^^^^^^^^^^^^^^^^^^^^^
 
