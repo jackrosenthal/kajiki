@@ -41,9 +41,11 @@ Let's start with a hello world template:
 
 This converts to the equivalent Python::
 
-    @kajiki.expose
-    def __call__():
-        yield 'Hello, World!\n'
+    class template:
+        @kajiki.expose
+        def __main__():
+            yield 'Hello, World!\n'
+    template = kajiki.Template(template)
 
 Slightly more verbose "hello_name.txt":
 
@@ -53,11 +55,13 @@ Slightly more verbose "hello_name.txt":
 
 This converts to the equivalent Python::
 
-    @kajiki.expose
-    def __call__():
-         yield 'Hello, '
-         yield name
-         yield '!\n'
+    class template:
+        @kajiki.expose
+        def __main__():
+            yield 'Hello, '
+            yield name
+            yield '!\n'
+    template = kajiki.Template(template)
 
 By default, the $-syntax picks up any identifiers following it, as well as any
 periods.  If you want something more explicit, use the extended expression form
@@ -69,11 +73,13 @@ as in "hello_arithmetic.txt":
 
 This converts to::
 
-    @kajiki.expose
-    def __call__():
-        yield 'Hello, 2 + 2 is '
-        yield 2+2
-        yield '!'
+    class template:
+        @kajiki.expose
+        def __main__():
+            yield 'Hello, 2 + 2 is '
+            yield 2+2
+            yield '!\n'
+    template = kajiki.Template(template)
 
 If you wish to include a literal $, simply prefix it with a backslash.
 
@@ -96,51 +102,56 @@ following template "control_flow.txt" illustrates:
 
 This yields the following Python::
 
-    @kajiki.expose
-    def __call__():
-        yield 'A\n' # from the {%for... line
-        for i in range(10):
-            yield '\n        ' # from the newline and initial indent of next line
-            if i < 2:
-                yield 'Low'
-            elif i < 4:
-                yield 'Mid'
-            else:
-                yield 'High'
-            yield i
-            yield '\n        ' # from the {%if... newline and next indent
-            local.__kj__.push_switch(i%2)
-            # whitespace after {%switch is always stripped
-            if local.__kj__.case(0):
-                yield '\n            even\n        '
-            else:
-                yield '\n            odd\n        '
-            local.__kj__.pop_switch()
+    class template:
+        @kajiki.expose
+        def __main__():
+            yield 'A'
+            for i in range(5):
+                yield '\n    '
+                if i < 2:
+                    yield 'Low'
+                else:
+                    if i < 4:
+                        yield 'Mid'
+                    else:
+                        yield 'High'
+                yield i
+                yield '\n    '
+                local.__kj__.push_switch(i % 2)
+                if False: pass
+                elif local.__kj__.case(0):
+                    yield '\n            even\n        '
+                else:
+                    yield '\n            odd\n        '
+                local.__kj__.pop_switch()
+            yield '\n'
+    template = kajiki.Template(template)
 
-Which would in turn generate the following text:
+Whitespace between ``{%switch%}`` and its first ``{%case%}`` is always
+stripped.  The template generates the following text:
 
 .. code-block:: none
 
     A
         Low0
 
-            even
+                even
 
         Low1
 
-            odd
+                odd
 
         Mid2
 
-            even
+                even
 
         Mid3
 
-            odd
+                odd
 
         High4
 
-            even
+                even
 
 If you want to strip whitespace before or after a tag, just replace
 ``{%`` with ``{%-`` (for stripping leading whitespace) or ``%}`` with
@@ -254,36 +265,36 @@ or even more succinctly:
 
 all of which will generate the following Python::
 
-    def __call__():
-        yield 'Prefix'
-        yield 'Body'
+    class template:
+        @kajiki.expose
+        def __main__():
+            yield 'Prefix'
+            yield 'Body\n'
+    template = kajiki.Template(template)
 
 Note in particular that the Python block can have any indentation, as long as it
  is consistent (the amount of leading whitespace in the first non-empty line of
  the block is stripped from all lines within the block).  You can insert
- module-level Python (imports, etc.) by using the %py% directive (or {%py%%} as in
+ module-level Python (imports, etc.) by using the %py% directive (or {%py%%}) as in
  "module_py_block.txt":
 
 .. code-block:: none
 
-    %py%
-        import sys
-        import re
-    %end
+    %py% import sys
+    %py% import re
     Hello
     %py% import os
-    %end
 
 This yields the following Python::
 
     import sys
     import re
-
     import os
-
-    @kajiki.expose
-    def __call__():
-        yield 'Hello'
+    class template:
+        @kajiki.expose
+        def __main__():
+            yield 'Hello\n'
+    template = kajiki.Template(template)
 
 Functions and Imports
 ====================================
@@ -306,19 +317,21 @@ see %def in action in "simple_function.txt":
 
 This compiles to the following Python::
 
-    @kajiki.expose
-    def evenness(n):
-        if n % 2:
-            yield 'even'
-        else:
-            yield 'odd'
-
-    @kajiki.expose
-    def __call__():
-        for i in range(5):
-            yield i
-            yield ' is '
-            yield evenness(i)
+    class template:
+        @kajiki.expose
+        def __main__():
+            for i in range(5):
+                yield i
+                yield ' is '
+                yield evenness(i)
+                yield '\n'
+        @kajiki.expose
+        def evenness(n):
+            if n % 2 == 0:
+                yield '        even'
+            else:
+                yield '        odd'
+    template = kajiki.Template(template)
 
 The %import directive allows you to package up your functions for reuse in
 another template file (or even in a Python package).  For instance, consider the
@@ -333,13 +346,16 @@ following file "import_test.txt":
 
 This would then compile to the following Python::
 
-    @kajiki.expose
-    def __call__():
-        simple_function = local.__kj__.import_("simple_function.txt")
-        for i in range(5):
-            yield i
-            yield ' is '
-            yield simple_function.evenness(i)
+    class template:
+        @kajiki.expose
+        def __main__():
+            simple_function = local.__kj__.import_('simple_function.txt', 'simple_function', self.__globals__)
+            for i in range(5):
+                yield i
+                yield ' is '
+                yield simple_function.evenness(i)
+                yield '\n'
+    template = kajiki.Template(template)
 
 Note that when using the %import directive, any "body" in the imported template
 is ignored and only functions are imported.  If you actually wanted to insert the
@@ -356,39 +372,40 @@ case, you can use the %call directive as shown in "call.txt":
     Quoth $speaker, "${caller(i)}."
         %end
     %end
-    %call(n) quote('the raven')
+    %call(n) quote(%caller, 'the raven')
     Nevermore $n\
     %end
 
 This results in the following Python::
 
-    @kajiki.expose
-    def quote(caller, speaker):
-        for i in range(5):
-            yield 'Quoth '
-            yield speaker
-            yield ', "'
-            yield caller(i)
-            yield '."'
-
-    @kajiki.expose
-    def __call__():
+    class template:
         @kajiki.expose
-        def _fpt_lambda(n):
-            yield 'Nevermore '
-            yield n
-        yield quote(_fpt_lambda, 'the raven')
-        del _fpt_lambda
+        def __main__():
+            @__kj__.flattener.decorate
+            def _kj_(n):
+                yield 'Nevermore '
+                yield n
+                yield ''
+            yield quote(_kj_, 'the raven')
+        @kajiki.expose
+        def quote(caller, speaker):
+            for i in range(5):
+                yield 'Quoth '
+                yield speaker
+                yield ', "'
+                yield caller(i)
+                yield '."\n'
+    template = kajiki.Template(template)
 
 Which in turn yields the following output:
 
 .. code-block:: none
 
-       Quoth the raven, "Nevermore 0."
-       Quoth the raven, "Nevermore 1."
-       Quoth the raven, "Nevermore 2."
-       Quoth the raven, "Nevermore 3."
-       Quoth the raven, "Nevermore 4."
+    Quoth the raven, "Nevermore 0."
+    Quoth the raven, "Nevermore 1."
+    Quoth the raven, "Nevermore 2."
+    Quoth the raven, "Nevermore 3."
+    Quoth the raven, "Nevermore 4."
 
 Includes
 ===============
@@ -404,11 +421,13 @@ verbatim.  For this, you use the %include directive as in "include_example.txt":
 
 which yields the following Python::
 
-    @kajiki.expose
-    def __call__():
-        yield 'This is my story:\n'
-        yield _fpt.import("simple_function.txt")()
-        yield 'Isn't it good?\n'
+    class template:
+        @kajiki.expose
+        def __main__():
+            yield 'This is my story:\n'
+            yield local.__kj__.import_('call.txt', None, self.__globals__).__main__()
+            yield "Isn't it good?\n"
+    template = kajiki.Template(template)
 
 Which of course yields:
 
@@ -444,32 +463,33 @@ For instance, consider the following template "parent.txt":
     It was good seeing you last Friday.  Thanks for the gift!
     %end
 
-    ${sign(from)}
+    ${sign(sender)}
 
 This would generate the following Python::
 
-    @kajiki.expose
-    def greet(name):
-        yield 'Hello, '
-        yield name
-        yield '!'
-
-    @kajiki.expose
-    def sign(name):
-        yield 'Sincerely,\n'
-        yield name
-
-    @kajiki.expose
-    def _fpt_block_body():
-        yield 'It was good seeing you last Friday! Thanks for the gift!\n'
-
-    @kajiki.expose
-    def __call__():
-        yield greet(to)
-        yield '\n\n'
-        yield self._fpt_block_body()
-        yield '\n\n'
-        yield sign(from)
+    class template:
+        @kajiki.expose
+        def __main__():
+            yield greet(to)
+            yield '\n'
+            yield self.__kj__.escape(_kj_block_body())
+            yield '\n'
+            yield sign(sender)
+            yield '\n'
+        @kajiki.expose
+        def greet(name):
+            yield 'Hello, '
+            yield name
+            yield '!'
+        @kajiki.expose
+        def sign(name):
+            yield 'Sincerely,\n'
+            yield name
+            yield ''
+        @kajiki.expose
+        def _kj_block_body():
+            yield 'It was good seeing you last Friday.  Thanks for the gift!\n'
+    template = kajiki.Template(template)
 
 Here is the corresponding "child.txt":
 
@@ -480,39 +500,37 @@ Here is the corresponding "child.txt":
     Dear $name:\
     %end
     %block body
-    ${parent_block()}\\
+    ${parent_block()}\
 
     And don't forget you owe me money!
     %end
 
 This would then yield the following Python::
 
-    @kajiki.expose
-    def greet(name):
-        yield 'Dear '
-        yield name
-        yield ':'
+    class template:
+        @kajiki.expose
+        def __main__():
+            yield local.__kj__.extend('parent.txt').__main__()
+        @kajiki.expose
+        def greet(name):
+            yield 'Dear '
+            yield name
+            yield ':'
+        @kajiki.expose
+        def _kj_block_body():
+            parent_block=parent._kj_block_body
+            yield parent_block()
+            yield "\nAnd don't forget you owe me money!\n"
+    template = kajiki.Template(template)
 
-    @kajiki.expose
-    def _fpt_block_body():
-        yield parent._fpt_block_body()
-        yield '\n\n'
-        yield 'And don\'t forget you owe me money!\n'
-
-    @kajiki.expose
-    def __call__():
-        yield local.__kj__.extend(local.__kj__.import_('parent.txt')).__call__()
-
-The final text would be (assuming context had to='Mark' and from='Rick':
+The final text would be (assuming context had to='Mark' and sender='Rick'):
 
 .. code-block:: none
 
     Dear Mark:
-
-    It was good seeing you last Friday! Thanks for the gift!
+    It was good seeing you last Friday.  Thanks for the gift!
 
     And don't forget you owe me money!
 
     Sincerely,
     Rick
-

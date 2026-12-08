@@ -257,11 +257,22 @@ class _Parser:
         return ir.CallNode(f"$caller{arglist}", call.replace("%caller", "$caller"), *body[:-1])
 
     def _parse_if(self, token):
-        body = list(self._parse_body("end", "else"))
+        body = list(self._parse_body("end", "else", "elif"))
         stoptok = body[-1]
-        if stoptok.tagname == "else":
+        if stoptok.tagname in ("else", "elif"):
             self.push_tok(stoptok)
         return ir.IfNode(token.body, *body[:-1])
+
+    def _parse_elif(self, token):
+        """Parse as an %else whose body is an %if, so the chain shares one %end."""
+        body = list(self._parse_body("end", "else", "elif"))
+        stoptok = body[-1]
+        branches = [ir.IfNode(token.body, *body[:-1])]
+        if stoptok.tagname == "else":
+            branches.append(self._parse_else(stoptok))
+        elif stoptok.tagname == "elif":
+            branches.append(self._parse_elif(stoptok))
+        return ir.ElseNode(*branches)
 
     def _parse_for(self, token):
         body = list(self._parse_body("end"))
@@ -269,10 +280,12 @@ class _Parser:
 
     def _parse_switch(self, token):
         body = list(self._parse_body("end"))
+        if body and isinstance(body[0], ir.TextNode) and not body[0].text.strip():
+            body.pop(0)
         return ir.SwitchNode(token.body, *body[:-1])
 
     def _parse_case(self, token):
-        body = list(self._parse_body("case", "else", "end"))
+        body = list(self._parse_body("case", "else", "default", "end"))
         stoptok = body[-1]
         self.push_tok(stoptok)
         return ir.CaseNode(token.body, *body[:-1])
@@ -280,6 +293,8 @@ class _Parser:
     def _parse_else(self, token):  # noqa: ARG002
         body = list(self._parse_body("end"))
         return ir.ElseNode(*body[:-1])
+
+    _parse_default = _parse_else
 
     def _parse_extends(self, token):
         parts = shlex.split(token.body)

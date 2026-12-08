@@ -57,6 +57,34 @@ class TestBasic(TestCase):
         assert rsp == "Hello, Rick", (rsp, "Hello, Rick")
 
 
+class TestIf(TestCase):
+    def test_elif(self):
+        tpl = TextTemplate(source="{%if i == 1%}One{%elif i == 2%}Two{%elif i == 3%}Three{%else%}Many{%end%}")
+        rsp = [tpl({"i": i}).render() for i in range(1, 5)]
+        assert rsp == ["One", "Two", "Three", "Many"], rsp
+
+    def test_elif_without_else(self):
+        tpl = TextTemplate(source="{%if i == 1%}One{%elif i == 2%}Two{%end%}.")
+        rsp = [tpl({"i": i}).render() for i in range(1, 4)]
+        assert rsp == ["One.", "Two.", "."], rsp
+
+    def test_elif_short(self):
+        tpl = TextTemplate(
+            """%for i in range(3)
+%if i == 0
+zero
+%elif i == 1
+one
+%else
+other
+%end
+%end
+"""
+        )
+        rsp = tpl().render()
+        assert rsp == "zero\none\nother\n", rsp
+
+
 class TestSwitch(TestCase):
     def test_switch(self):
         tpl = TextTemplate(
@@ -66,6 +94,14 @@ $i is {%switch i % 2 %}{%case 0%}even\n{%else%}odd\n{%end%}\\
         )
         rsp = tpl({"name": "Rick"}).render()
         assert rsp == "0 is even\n1 is odd\n", rsp
+
+    def test_default(self):
+        tpl = TextTemplate(
+            """{%switch i%}
+    {%case 0%}zero{%case 1%}one{%default%}other{%end%}{%end%}"""
+        )
+        rsp = [tpl({"i": i}).render() for i in range(3)]
+        assert rsp == ["zero", "one", "other"], rsp
 
     def test_ljust(self):
         tpl = TextTemplate(
