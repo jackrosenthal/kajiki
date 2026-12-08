@@ -1,0 +1,10 @@
+{
+  "name": "kajiki-docs",
+  "account_id": "e04cf60b10a62da7079bc09146e1cea6",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "docs/_build/html"
+  },
+  "routes": [{ "pattern": "docs.kajiki.io", "custom_domain": true }],
+  "workers_dev": false
+}

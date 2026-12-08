@@ -52,3 +52,6 @@ pypyenv3
 \#*\#
 .\#*
 flycheck_*
+
+# wrangler
+.wrangler/
