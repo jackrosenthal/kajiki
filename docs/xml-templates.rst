@@ -129,6 +129,14 @@ You can also include expressions in template attributes:
 >>> print(Template(dict(foo='baz')).render())
 <div id="baz">Bar</div>
 
+Attribute values follow XML escaping rules, including attributes holding
+expressions, such as ``py:if``.  Write ``<`` as ``&lt;`` and ``&`` as
+``&amp;``; ``>`` needs no escaping:
+
+>>> Template = kajiki.XMLTemplate('<div><span py:if="x &lt; 2">low</span></div>')
+>>> print(Template(dict(x=1)).render())
+<div><span>low</span></div>
+
 Control Flow
 ============
 
