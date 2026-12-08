@@ -850,7 +850,7 @@ class _DomTransformer:
         Any other node (including CDATA TextNodes) splits runs of TextNodes.
         """
         if isinstance(tree, dom.Document):
-            cls._merge_text_nodes(tree.firstChild)
+            cls._merge_text_nodes(tree.documentElement)
             return tree
         if not isinstance(getattr(tree, "tagName", None), str):
             return tree
@@ -959,7 +959,7 @@ class _DomTransformer:
         receive the latter.
         """
         if isinstance(tree, dom.Document):
-            cls._expand_directives(tree.firstChild, tree)
+            cls._expand_directives(tree.documentElement, tree)
             return tree
         if not isinstance(getattr(tree, "tagName", None), str):
             return tree
