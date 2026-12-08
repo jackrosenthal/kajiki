@@ -33,6 +33,8 @@ class Loader:
 
 
 class MockLoader(Loader):
+    """Serve templates from *modules*, a dict mapping names to template classes."""
+
     def __init__(self, modules):
         super().__init__()
         self.modules.update(modules)
@@ -41,6 +43,20 @@ class MockLoader(Loader):
 
 
 class FileLoader(Loader):
+    """Load templates by file name from a list of directories.
+
+    :param path: Directories to search, in order.  A string is split on ``;``.
+    :param reload: Re-read the file on every :meth:`import_` instead of caching.
+    :param force_mode: ``"text"`` loads every file as a text template.
+        ``"xml"``, ``"html"``, or ``"html5"`` loads every file as an XML
+        template in that mode.  Unset, the file extension picks the template
+        type.
+    :param autoescape_text: Passed as ``autoescape`` to text templates.
+    :param xml_autoblocks: Passed as ``autoblocks`` to XML templates, only
+        when *force_mode* is set.
+    :param template_options: Passed to every template constructor.
+    """
+
     def __init__(
         self,
         path,
@@ -125,6 +141,11 @@ class FileLoader(Loader):
 
 
 class PackageLoader(FileLoader):
+    """Load templates by dotted name from importable packages.
+
+    *reload* and *force_mode* behave as in :class:`FileLoader`.
+    """
+
     def __init__(self, reload=False, force_mode=None):  # noqa: FBT002
         super().__init__(None, reload=reload, force_mode=force_mode)
 
