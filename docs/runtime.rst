@@ -156,18 +156,17 @@ stripped.  The template generates the following text:
 If you want to strip whitespace before or after a tag, just replace
 ``{%`` with ``{%-`` (for stripping leading whitespace) or ``%}`` with
 ``-%}`` (for stripping trailing whitespace).  If you would like to remove
-newlines, just end a line with a backslash.  Here is the equivalent template
-with whitespace removed, "control_flow_ws.txt":
+newlines, just end a line with a backslash.  Text on a line of its own keeps
+its indentation.  Here is the equivalent template with whitespace removed,
+"control_flow_ws.txt":
 
 .. code-block:: none
 
     A{%-for i in range(5) -%}\
         {%-if i < 2%}Low{%elif i < 4%}Mid{%else%}High{%end%}$i
         {%-switch i % 2%}\
-            {%-case 0%}\
-                even
-            {%-default%}\
-                odd
+            {%-case 0%}even
+            {%-default%}odd
             {%-end%}\
         {%-end%}\
     {%-end%}\
@@ -217,22 +216,24 @@ that allows for line-oriented control flow as seen in
     A\
     %for i in range(5)
         %if i < 2
-            Low\
+    Low\
         %elif i < 4
-            Mid\
+    Mid\
         %else
-            High\
+    High\
         {%-end%}$i
         %switch i % 2
             %case 0
-                even
+    even
             %default
-                odd
+    odd
             %end
         %end
     %end
 
 This syntax yields exactly the same results as "control_flow_ws.txt" above.
+Lines with a ``%`` directive produce no output, but the text lines between them
+keep their indentation.
 
 Python Blocks
 ==============

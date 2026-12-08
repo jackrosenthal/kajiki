@@ -119,6 +119,11 @@ $i is {%switch i % 2 %}{%case 0%}even{%else%}odd{%end%}
         rsp = tpl({"name": "Rick"}).render()
         assert rsp == "0 is even\n1 is odd\n", rsp
 
+    def test_ljust_midline(self):
+        tpl = TextTemplate("A{%-if True%}B{%end%} \t{%-if True%}C{%end%}\n")
+        rsp = tpl().render()
+        assert rsp == "ABC\n", rsp
+
     def test_rstrip(self):
         tpl = TextTemplate(
             """     %for i in range(2)
