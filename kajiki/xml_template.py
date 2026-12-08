@@ -5,6 +5,7 @@ import io
 import re
 from codecs import open
 from xml import sax
+from xml.dom import XML_NAMESPACE, XMLNS_NAMESPACE
 from xml.dom import minidom as dom
 from xml.sax import SAXParseException
 
@@ -665,6 +666,10 @@ class _Parser(sax.ContentHandler):
             msg = "The template source must be a unicode string."
             raise TypeError(msg)
         self._els = []
+        # Prefix to namespace URI mappings in scope, None being the default
+        # namespace.  Namespace processing is off in the SAX parser so that
+        # undeclared prefixes (e.g., "py:") are accepted.
+        self._nsmaps = [{"xml": XML_NAMESPACE, "xmlns": XMLNS_NAMESPACE}]
         self._doc = dom.Document()
         self._filename = filename
         # Store the original DTD in the document for the compiler to use later
@@ -704,14 +709,28 @@ class _Parser(sax.ContentHandler):
         self._els.append(self._doc)
 
     def startElement(self, name, attrs):  # noqa: N802
-        el = self._doc.createElement(name)
+        nsmap = self._nsmaps[-1]
+        for k, v in attrs.items():
+            if k == "xmlns" or k.startswith("xmlns:"):
+                if nsmap is self._nsmaps[-1]:
+                    nsmap = dict(nsmap)
+                nsmap[k.partition(":")[2] or None] = v
+        self._nsmaps.append(nsmap)
+
+        uri = nsmap.get(name.rpartition(":")[0] or None)
+        el = self._doc.createElementNS(uri, name) if uri else self._doc.createElement(name)
         el.lineno = self._parser.getLineNumber()
         for k, v in attrs.items():
-            el.setAttribute(k, v)
+            uri = nsmap.get("xmlns" if k == "xmlns" else k.rpartition(":")[0])
+            if uri:
+                el.setAttributeNS(uri, k, v)
+            else:
+                el.setAttribute(k, v)
         self._els[-1].appendChild(el)
         self._els.append(el)
 
     def endElement(self, name):  # noqa: N802
+        self._nsmaps.pop()
         popped = self._els.pop()
         assert name == popped.tagName  # noqa: S101
 
