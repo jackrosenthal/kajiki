@@ -265,6 +265,9 @@ whereas in the `PackageLoader` you would use
 
     <py:include href="package1.package2.base"/>
 
+Functions defined with `py:def` in the included template are not available to
+the including template.  To call them, use `py:import` instead.
+
 py:import
 ^^^^^^^^^^^^^^^^^^^^^^
 
